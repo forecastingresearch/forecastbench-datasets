@@ -1,761 +1,761 @@
 Rank,Team,Model Organization,Model,Dataset,N dataset,Dataset 95% CI,Supers > Forecaster?,p-val Supers > Forecaster?,Forecaster > Public?,p-val Forecaster > Public?,Pct times № 1,Pct times top 5%,Peer,BSS
-,NeuroFusion,NeuroFusion,ensemble 1,65.1,730,"[63.5, 66.7]",No,0.96,Yes,<0.001,29.515,99.65,0.049,0.139
-,Anonymous 34,Anonymous 34,Wolverine,65.1,441,"[63.4, 66.7]",No,0.95,Yes,<0.001,26.763,99.8,0.043,0.098
-,Anonymous 34,Anonymous 34,Cuttlefish,65.0,441,"[63.4, 66.7]",No,0.95,Yes,<0.001,1.001,99.75,0.043,0.097
-,Anonymous 34,Anonymous 34,Okapi,65.0,441,"[63.4, 66.7]",No,0.95,Yes,<0.001,0.0,99.75,0.043,0.097
-,Anonymous 22,Anonymous 22,ant-batch,64.9,730,"[63.6, 66.4]",No,0.96,Yes,<0.001,15.008,99.9,0.048,0.138
-,Anonymous 45,Anonymous 45,chorus-dunsinane,64.6,441,"[63.2, 66.0]",No,0.91,Yes,<0.001,5.653,99.5,0.039,0.094
-1,Ryso AI,Ryso AI,Basalt,64.6,441,"[62.7, 66.5]",No,0.88,Yes,<0.001,15.308,95.598,0.039,0.094
-,Anonymous 113,Anonymous 113,green-banana,64.2,441,"[62.8, 65.5]",No,0.84,Yes,<0.001,0.2,96.948,0.037,0.091
-2,Torchcast AI,Torchcast AI,whippet-nano,64.2,441,"[62.8, 65.5]",No,0.84,Yes,<0.001,0.2,96.798,0.037,0.091
-3,Google DeepMind,Google DeepMind,big green leaf,64.1,964,"[63.1, 65.1]",No,0.85,Yes,<0.001,0.25,98.749,0.061,0.124
-3,Google DeepMind,Google DeepMind,blue croc,64.1,964,"[63.1, 65.2]",No,0.86,Yes,<0.001,1.051,99.1,0.061,0.125
-3,Seldon,Seldon,Seldon,64.1,730,"[62.6, 65.6]",No,0.78,Yes,<0.001,1.001,92.746,0.042,0.131
-3,ForecastBench,Google DeepMind,gemini-4-carbon-high-web-search-32k,64.1,441,"[62.9, 65.3]",No,0.84,Yes,<0.001,0.25,97.299,0.036,0.091
-,Google DeepMind,Google DeepMind,fire hedgehog,64.0,964,"[62.9, 65.1]",No,0.80,Yes,<0.001,0.75,96.648,0.06,0.124
-7,NeuroFusion,NeuroFusion,hybrid ensemble 1,64.0,637,"[62.7, 65.2]",No,0.78,Yes,<0.001,1.451,94.897,0.044,0.174
-,Torchcast AI,Torchcast AI,rice-demon,63.7,964,"[62.7, 64.8]",No,0.73,Yes,<0.001,0.1,94.197,0.058,0.122
-,Torchcast AI,Torchcast AI,orion-nano,63.7,637,"[62.5, 64.9]",No,0.69,Yes,<0.001,0.45,88.244,0.042,0.172
-,Anonymous 156,Anonymous 156,Gemini 4 Hydrogen Agent,63.7,441,"[62.2, 65.2]",No,0.66,Yes,<0.001,0.2,82.491,0.033,0.088
-,Torchcast AI,Torchcast AI,captain-jack,63.6,964,"[62.5, 64.6]",No,0.65,Yes,<0.001,0.05,87.044,0.057,0.121
-,Torchcast AI,Torchcast AI,dragon-brother,63.6,964,"[62.7, 64.6]",No,0.67,Yes,<0.001,0.0,90.095,0.057,0.121
-8,Hunchfox,Hunchfox,hunchfox_ensemble_lite,63.5,736,"[62.5, 64.4]",No,0.63,Yes,<0.001,0.1,85.693,0.057,0.153
-,Anonymous 22,Anonymous 22,ant-onto,63.5,730,"[62.0, 64.9]",No,0.61,Yes,<0.001,0.05,76.288,0.038,0.127
-,Torchcast AI,Torchcast AI,skullpanda-nano,63.5,730,"[62.4, 64.6]",No,0.63,Yes,<0.001,0.05,82.041,0.038,0.127
-,Anonymous 156,Anonymous 156,Gemini 4 Hydrogen Agent (blend),63.5,441,"[62.3, 64.8]",No,0.62,Yes,<0.001,0.0,82.291,0.032,0.087
-,Anonymous 22,Anonymous 22,ant-batch-ra-chuseok,63.4,637,"[62.4, 64.5]",No,0.60,Yes,<0.001,0.0,81.191,0.041,0.171
-,Google DeepMind,Google DeepMind,silver-anchor,63.3,964,"[62.2, 64.5]",No,0.54,Yes,<0.001,0.15,71.436,0.055,0.119
-,Cassi-AI,Cassi-AI,Cassi-2026-08-30,63.3,730,"[62.4, 64.2]",No,0.53,Yes,<0.001,0.0,73.537,0.037,0.126
-9,Ryso AI,Ryso AI,RSO-F ST Lotus,63.3,487,"[62.1, 64.4]",No,0.53,Yes,<0.001,0.0,71.636,0.033,0.067
-,Google DeepMind,Google DeepMind,green tree,63.2,967,"[62.3, 64.2]",No,0.49,Yes,<0.001,0.0,66.883,0.072,0.135
-10,ForecastBench,ForecastBench,Superforecaster median forecast,63.2,521,"[62.0, 64.5]",—,—,Yes,<0.001,0.25,63.932,0.093,0.158
-,Voicetree,Voicetree,voicetree-axiom-0,63.1,964,"[62.4, 63.9]",No,0.45,Yes,<0.001,0.0,62.331,0.054,0.117
-,Torchcast AI,Torchcast AI,beagle-nano,63.1,495,"[61.8, 64.5]",No,0.46,Yes,<0.001,0.2,59.88,0.038,0.084
-11,Torchcast AI,Torchcast AI,poodle-nano,63.1,487,"[61.9, 64.4]",No,0.41,Yes,<0.001,0.0,56.328,0.031,0.065
-,Torchcast AI,Torchcast AI,nova-nano,63.0,637,"[62.0, 64.2]",No,0.42,Yes,<0.001,0.0,53.577,0.038,0.168
-12,Torchcast AI,Torchcast AI,samoyed-nano,63.0,487,"[61.9, 64.3]",No,0.40,Yes,<0.001,0.0,54.027,0.031,0.065
-,NeuroFusion,NeuroFusion,new ensemble 1,62.9,681,"[62.0, 63.9]",No,0.35,Yes,<0.001,0.0,45.123,0.046,0.164
-,Torchcast AI,Torchcast AI,hirono-nano,62.9,681,"[61.9, 63.9]",No,0.34,Yes,<0.001,0.0,42.171,0.046,0.164
-,Torchcast AI,Torchcast AI,shiba-nano,62.9,495,"[61.7, 64.2]",No,0.37,Yes,<0.001,0.0,45.073,0.036,0.082
-,Torchcast AI,Torchcast AI,malamute-nano,62.9,487,"[61.7, 64.1]",No,0.33,Yes,<0.001,0.0,38.969,0.03,0.064
-,Anonymous 42,Anonymous 42,harness-v3.0 (qavg K.001 P.001 logit yld up Yes.7 dw6f8e),62.9,441,"[61.8, 64.2]",No,0.40,Yes,<0.001,0.0,50.075,0.028,0.082
-,Anonymous 22,Anonymous 22,ant-batch-rs-chuseok,62.8,637,"[61.6, 64.0]",No,0.31,Yes,<0.001,0.0,35.318,0.036,0.166
-13,NeuroFusion,NeuroFusion,simple ensemble 1,62.8,495,"[61.6, 64.2]",No,0.34,Yes,<0.001,0.0,40.47,0.036,0.082
-,Anonymous 49,Anonymous 49,Rasgulla,62.8,487,"[61.7, 63.9]",No,0.32,Yes,<0.001,0.0,36.268,0.029,0.063
-13,CortexAlpha,OpenAI,CortexAlpha Meridian 3,62.8,487,"[61.7, 64.0]",No,0.33,Yes,<0.001,0.0,38.769,0.029,0.064
-13,ForecastBench,Anthropic,claude-fable-5-2-high-web-search-128k,62.8,441,"[61.6, 64.0]",No,0.32,Yes,<0.001,0.0,37.919,0.026,0.081
-,Google DeepMind,Google DeepMind,ceramic-kettle,62.7,964,"[61.6, 63.9]",No,0.30,Yes,<0.001,0.0,34.167,0.051,0.115
-16,yarrow,yarrow,eaziym,62.7,928,"[61.9, 63.6]",No,0.28,Yes,<0.001,0.0,24.312,0.027,0.071
-17,Google DeepMind,Google DeepMind,Gemini,62.6,3412,"[61.9, 63.2]",No,0.20,Yes,<0.001,0.0,11.656,0.057,0.132
-17,Eternis,Eternis,axion-v1,62.6,1913,"[62.0, 63.3]",No,0.21,Yes,<0.001,0.0,10.005,0.029,0.082
-,Google DeepMind,Google DeepMind,iron-compass,62.6,964,"[61.4, 63.9]",No,0.26,Yes,<0.001,0.0,28.114,0.05,0.114
-17,ForecastBench,OpenAI,gpt-6.1-terra-standard-max-web-search,62.6,928,"[61.7, 63.7]",No,0.24,Yes,<0.001,0.0,22.861,0.027,0.071
-,Torchcast AI,Torchcast AI,molly-nano,62.6,730,"[61.5, 63.7]",No,0.22,Yes,<0.001,0.0,23.462,0.031,0.121
-,Torchcast AI,Torchcast AI,dimoo-nano,62.6,681,"[61.7, 63.6]",No,0.23,Yes,<0.001,0.0,18.809,0.043,0.162
-,Torchcast AI,Torchcast AI,corgi-nano,62.6,495,"[61.4, 64.0]",No,0.28,Yes,<0.001,0.0,28.514,0.034,0.081
-,Anonymous 34,Anonymous 34,Pangolin,62.6,487,"[61.3, 64.1]",No,0.27,Yes,<0.001,0.0,29.515,0.028,0.062
-,Anonymous 130,Anonymous 130,early_closer_v2,62.5,964,"[61.7, 63.3]",No,0.16,Yes,<0.001,0.0,9.755,0.049,0.113
-,FutureSearch,FutureSearch,fb_forecaster_v2,62.5,964,"[61.7, 63.3]",No,0.16,Yes,<0.001,0.0,9.755,0.049,0.113
-,Anthral Labs,Ensemble,anthral-2026-07-19,62.5,736,"[61.6, 63.5]",No,0.20,Yes,<0.001,0.0,18.009,0.049,0.146
-,Anonymous 22,Anonymous 22,ant-batch-ra,62.5,681,"[61.7, 63.5]",No,0.20,Yes,<0.001,0.0,13.907,0.043,0.161
-,xAI,xAI,"Grok 4.20 (Beta, C)",62.4,926,"[61.5, 63.3]",No,0.15,Yes,<0.001,0.0,12.106,0.064,0.167
-,Anthral Labs,Ensemble,anthral-2026-09-27,62.4,637,"[61.5, 63.2]",No,0.13,Yes,<0.001,0.0,5.403,0.033,0.163
-,Anthral Labs,Ensemble,anthral-2026-09-27-cq,62.4,637,"[61.5, 63.2]",No,0.14,Yes,<0.001,0.0,6.053,0.033,0.163
-,Anonymous 42,Anonymous 42,harness-v3.0 (quote avg K.001 P.001 logit dw6f8e),62.4,441,"[61.4, 63.4]",No,0.15,Yes,<0.01,0.0,9.755,0.023,0.078
-,xAI,xAI,"Grok 4.20 (Beta, D)",62.3,926,"[61.4, 63.2]",No,0.13,Yes,<0.001,0.0,8.854,0.064,0.167
-,Anonymous 22,Anonymous 22,ant-batch-hades,62.3,490,"[61.0, 63.6]",No,0.15,Yes,<0.01,0.0,14.207,0.025,0.101
-20,Ithil,Anthropic,Orrery,62.3,441,"[61.3, 63.2]",No,0.12,Yes,<0.001,0.0,6.053,0.023,0.077
-21,Yhat Labs,Yhat Labs,kaal2,62.2,1418,"[61.6, 62.9]",Likely,0.08,Yes,<0.001,0.0,0.2,0.024,0.079
-,Ryso AI,Ryso AI,RSO-F-ST,62.2,730,"[61.2, 63.1]",Likely,0.09,Yes,<0.01,0.0,4.402,0.028,0.118
-,Torchcast AI,Torchcast AI,lyra-nano,62.2,637,"[61.0, 63.4]",No,0.12,Yes,<0.001,0.0,7.554,0.031,0.161
-22,ForecastBench,OpenAI,gpt-5.5-2026-04-23-high-web-search,62.1,1952,"[61.5, 62.8]",Likely,0.07,Yes,<0.01,0.0,0.65,0.041,0.125
-,Torchcast AI,Torchcast AI,carb-bomb-nano,62.1,876,"[61.2, 63.1]",Likely,0.09,Yes,<0.001,0.0,4.252,0.055,0.131
-,Torchcast AI,Torchcast AI,dragon-brother-nano,62.1,736,"[61.0, 63.1]",Likely,0.10,Yes,<0.001,0.0,5.103,0.046,0.142
-,Torchcast AI,Torchcast AI,labubu-nano,62.1,730,"[61.0, 63.2]",Likely,0.09,Yes,<0.01,0.0,4.352,0.027,0.117
-,Torchcast AI,Torchcast AI,hacipupu-nano,62.1,681,"[61.1, 63.0]",Likely,0.08,Yes,<0.01,0.0,1.951,0.039,0.157
-,Google DeepMind,Google DeepMind,yellow mouse,62.0,967,"[61.2, 62.8]",Likely,0.05,Yes,<0.001,0.0,0.95,0.063,0.126
-,Anonymous 54,Anonymous 54,auric-1,62.0,931,"[61.2, 62.8]",Likely,0.05,Yes,<0.01,0.0,0.45,0.022,0.088
-,Anonymous 54,Anonymous 54,auric-1 (extremized),62.0,931,"[61.2, 62.8]",Likely,0.05,Yes,<0.01,0.0,0.45,0.022,0.088
-,Torchcast AI,Torchcast AI,wyrm-warlord-nano,62.0,876,"[61.2, 62.9]",Likely,0.06,Yes,<0.001,0.0,1.901,0.054,0.131
-,Anonymous 53,Anonymous 53,Lens-1-fred,61.9,928,"[61.1, 62.7]",Likely,0.04,Yes,<0.01,0.0,0.25,0.021,0.065
-,Anonymous 67,Anonymous 67,Sol 6.1 default swarm (3 agents),61.9,928,"[61.0, 62.8]",Likely,0.05,Yes,<0.01,0.0,0.45,0.021,0.065
-,Torchcast AI,Torchcast AI,skipper-morgan-nano,61.9,876,"[61.0, 62.8]",Likely,0.04,Yes,<0.001,0.0,0.85,0.053,0.129
-23,Knowable,Knowable,anteater,61.9,736,"[61.0, 62.7]",Likely,0.04,Yes,<0.01,0.0,0.55,0.044,0.141
-23,Knowable,Knowable,detergent,61.9,736,"[61.0, 62.7]",Likely,0.04,Yes,<0.01,0.0,0.55,0.044,0.141
-23,Knowable,Knowable,ensemble,61.9,736,"[61.0, 62.7]",Likely,0.04,Yes,<0.01,0.0,0.55,0.044,0.141
-,Anonymous 31,Anonymous 31,qwen36-sft,61.9,730,"[60.3, 63.5]",Likely,0.10,Yes,<0.01,0.0,8.704,0.026,0.115
-,Anonymous 40,Anonymous 40,ghost_2,61.9,495,"[60.8, 63.1]",Likely,0.08,Yes,<0.01,0.0,2.851,0.029,0.075
-,Anonymous 130,Anonymous 130,early_closer,61.8,982,"[60.4, 63.2]",Likely,0.08,Yes,<0.01,0.0,5.753,0.053,0.126
-,FutureSearch,FutureSearch,FB_forecaster,61.8,982,"[60.4, 63.2]",Likely,0.08,Yes,<0.01,0.0,5.753,0.053,0.126
-,Anonymous 54,Anonymous 54,auric-1.1 (extremized),61.8,931,"[60.9, 62.6]",Likely,0.04,Yes,<0.01,0.0,0.05,0.02,0.086
-26,Ainvest.com,OpenAI,ainvest-horizon,61.8,928,"[61.0, 62.5]",Likely,0.03,Yes,<0.01,0.0,0.0,0.02,0.064
-,Anonymous 130,Anonymous 130,bull_v4,61.8,739,"[60.8, 62.9]",Likely,0.05,Yes,<0.01,0.0,1.301,0.039,0.128
-,Ryso AI,Ryso AI,RSO-F Design,61.8,637,"[60.7, 63.0]",Likely,0.06,Yes,<0.01,0.0,2.051,0.029,0.159
-,Anonymous 40,Anonymous 40,ghost_6,61.8,490,"[60.4, 63.4]",Likely,0.08,Yes,<0.01,0.0,6.703,0.021,0.098
-26,NeuroFusion,NeuroFusion,adaptive ensemble 1,61.8,490,"[60.5, 63.1]",Likely,0.06,Yes,<0.01,0.0,2.801,0.021,0.097
-,Anonymous 100,Anonymous 100,Polaris v2,61.8,441,"[61.0, 62.5]",Likely,0.03,Yes,<0.01,0.0,0.05,0.019,0.073
-,Anonymous 156,Anonymous 156,Gemini 4 Hydrogen Agent (crowd),61.8,441,"[60.6, 63.0]",Likely,0.06,Yes,<0.01,0.0,3.102,0.019,0.074
-,Anonymous 34,Anonymous 34,Kinkajou,61.7,1622,"[61.0, 62.4]",Likely,0.02,Yes,<0.01,0.0,0.0,0.025,0.113
-,Anonymous 34,Anonymous 34,Vesper,61.7,1132,"[60.7, 62.6]",Likely,0.03,Yes,<0.01,0.0,0.4,0.027,0.121
-,Google DeepMind,Google DeepMind,steel-feather,61.7,982,"[60.0, 63.4]",Likely,0.08,Yes,<0.01,0.0,7.004,0.052,0.125
-28,CortexAlpha,OpenAI,CortexAlpha Meridian 2,61.7,977,"[60.8, 62.5]",Likely,0.03,Yes,<0.01,0.0,0.0,0.02,0.076
-,Anthral Labs,Ensemble,anthral-2026-08-30,61.7,730,"[60.7, 62.8]",Likely,0.04,Yes,<0.01,0.0,1.001,0.025,0.114
-,Anonymous 22,Anonymous 22,ant-batch-pa,61.7,681,"[60.6, 62.8]",Likely,0.03,Yes,<0.01,0.0,0.6,0.036,0.155
-28,yarrow,Agentese Labs,Yarrow Roujiamo,61.7,637,"[60.8, 62.7]",Likely,0.03,Yes,<0.01,0.0,0.3,0.028,0.158
-28,ForecastBench,Anthropic,claude-opus-5-5-max-web-search-128k,61.7,490,"[60.7, 62.8]",Likely,0.04,Yes,<0.01,0.0,0.65,0.021,0.097
-,Anonymous 100,Anonymous 100,Polaris v3,61.7,441,"[60.7, 62.7]",Likely,0.03,Yes,<0.01,0.0,0.0,0.018,0.073
-31,ForecastBench,OpenAI,gpt-6-astra-standard-high-web-search,61.6,1171,"[60.9, 62.4]",Likely,0.01,Yes,<0.01,0.0,0.0,0.029,0.13
+,NeuroFusion,NeuroFusion,ensemble 1,65.1,730,"[63.6, 66.7]",No,0.97,Yes,<0.001,27.864,99.6,0.049,0.139
+,Anonymous 34,Anonymous 34,Wolverine,65.1,441,"[63.5, 66.7]",No,0.96,Yes,<0.001,27.214,99.65,0.043,0.098
+,Anonymous 34,Anonymous 34,Cuttlefish,65.0,441,"[63.5, 66.7]",No,0.95,Yes,<0.001,1.251,99.6,0.043,0.097
+,Anonymous 34,Anonymous 34,Okapi,65.0,441,"[63.5, 66.7]",No,0.95,Yes,<0.001,0.0,99.6,0.043,0.097
+,Anonymous 22,Anonymous 22,ant-batch,64.9,730,"[63.7, 66.3]",No,0.97,Yes,<0.001,15.758,99.85,0.048,0.138
+,Anonymous 45,Anonymous 45,chorus-dunsinane,64.6,441,"[63.3, 65.9]",No,0.92,Yes,<0.001,4.452,99.7,0.039,0.094
+1,Ryso AI,Ryso AI,Basalt,64.6,441,"[62.7, 66.5]",No,0.87,Yes,<0.001,16.608,95.148,0.039,0.094
+,Anonymous 113,Anonymous 113,green-banana,64.2,441,"[62.9, 65.5]",No,0.84,Yes,<0.001,0.05,97.699,0.037,0.091
+2,Torchcast AI,Torchcast AI,whippet-nano,64.2,441,"[62.9, 65.6]",No,0.84,Yes,<0.001,0.15,97.799,0.037,0.091
+3,Google DeepMind,Google DeepMind,big green leaf,64.1,964,"[63.1, 65.1]",No,0.84,Yes,<0.001,0.45,98.799,0.061,0.124
+3,Google DeepMind,Google DeepMind,blue croc,64.1,964,"[63.1, 65.1]",No,0.86,Yes,<0.001,1.101,99.25,0.061,0.125
+3,Seldon,Seldon,Seldon,64.1,730,"[62.6, 65.5]",No,0.81,Yes,<0.001,1.701,92.796,0.042,0.131
+3,ForecastBench,Google DeepMind,gemini-4-carbon-high-web-search-32k,64.1,441,"[63.0, 65.4]",No,0.84,Yes,<0.001,0.3,97.699,0.036,0.091
+,Google DeepMind,Google DeepMind,fire hedgehog,64.0,964,"[62.8, 65.1]",No,0.80,Yes,<0.001,0.4,96.648,0.06,0.124
+7,NeuroFusion,NeuroFusion,hybrid ensemble 1,64.0,637,"[62.8, 65.2]",No,0.80,Yes,<0.001,1.551,96.698,0.045,0.175
+,Torchcast AI,Torchcast AI,orion-nano,63.8,637,"[62.6, 65.0]",No,0.72,Yes,<0.001,0.35,91.146,0.043,0.173
+,Torchcast AI,Torchcast AI,rice-demon,63.7,964,"[62.8, 64.7]",No,0.73,Yes,<0.001,0.0,94.947,0.058,0.122
+,Anonymous 156,Anonymous 156,Gemini 4 Hydrogen Agent,63.7,441,"[62.2, 65.3]",No,0.67,Yes,<0.001,0.1,82.841,0.033,0.088
+,Torchcast AI,Torchcast AI,captain-jack,63.6,964,"[62.5, 64.6]",No,0.64,Yes,<0.001,0.05,86.793,0.057,0.121
+,Torchcast AI,Torchcast AI,dragon-brother,63.6,964,"[62.6, 64.5]",No,0.66,Yes,<0.001,0.0,91.396,0.057,0.121
+8,Hunchfox,Hunchfox,hunchfox_ensemble_lite,63.5,736,"[62.6, 64.5]",No,0.63,Yes,<0.001,0.0,85.293,0.057,0.153
+,Anonymous 22,Anonymous 22,ant-onto,63.5,730,"[62.0, 65.0]",No,0.60,Yes,<0.001,0.0,74.587,0.038,0.127
+,Torchcast AI,Torchcast AI,skullpanda-nano,63.5,730,"[62.4, 64.6]",No,0.63,Yes,<0.001,0.0,81.341,0.038,0.127
+,Anonymous 156,Anonymous 156,Gemini 4 Hydrogen Agent (blend),63.5,441,"[62.4, 64.8]",No,0.63,Yes,<0.001,0.0,82.141,0.032,0.087
+,Anonymous 22,Anonymous 22,ant-batch-ra-chuseok,63.4,637,"[62.4, 64.5]",No,0.58,Yes,<0.001,0.05,79.29,0.04,0.171
+,Google DeepMind,Google DeepMind,silver-anchor,63.3,964,"[62.1, 64.5]",No,0.54,Yes,<0.001,0.1,69.385,0.055,0.119
+,Cassi-AI,Cassi-AI,Cassi-2026-08-30,63.3,730,"[62.4, 64.3]",No,0.52,Yes,<0.001,0.0,71.986,0.037,0.126
+9,Ryso AI,Ryso AI,RSO-F ST Lotus,63.3,487,"[62.1, 64.4]",No,0.51,Yes,<0.001,0.0,72.186,0.033,0.067
+,Google DeepMind,Google DeepMind,green tree,63.2,967,"[62.3, 64.1]",No,0.49,Yes,<0.001,0.0,64.532,0.072,0.135
+,Torchcast AI,Torchcast AI,nova-nano,63.2,637,"[62.1, 64.3]",No,0.47,Yes,<0.001,0.0,63.732,0.039,0.169
+10,ForecastBench,ForecastBench,Superforecaster median forecast,63.2,521,"[61.9, 64.5]",—,—,Yes,<0.001,0.15,63.532,0.093,0.158
+,Voicetree,Voicetree,voicetree-axiom-0,63.1,964,"[62.3, 63.9]",No,0.45,Yes,<0.001,0.0,62.231,0.054,0.117
+,Torchcast AI,Torchcast AI,beagle-nano,63.1,495,"[61.9, 64.5]",No,0.46,Yes,<0.001,0.15,58.679,0.038,0.084
+11,Torchcast AI,Torchcast AI,poodle-nano,63.1,487,"[61.9, 64.3]",No,0.43,Yes,<0.001,0.05,57.379,0.031,0.065
+11,Torchcast AI,Torchcast AI,samoyed-nano,63.1,487,"[61.8, 64.3]",No,0.42,Yes,<0.001,0.05,55.228,0.031,0.065
+,Anonymous 42,Anonymous 42,harness-v3.0 (qavg K.001 P.001 logit yld up Yes.7 dw6f8e),63.0,441,"[61.8, 64.2]",No,0.39,Yes,<0.001,0.0,48.174,0.028,0.082
+,NeuroFusion,NeuroFusion,new ensemble 1,62.9,681,"[62.0, 63.9]",No,0.38,Yes,<0.001,0.0,47.624,0.046,0.164
+,Torchcast AI,Torchcast AI,hirono-nano,62.9,681,"[62.0, 63.9]",No,0.36,Yes,<0.001,0.0,44.172,0.046,0.164
+13,NeuroFusion,NeuroFusion,simple ensemble 1,62.9,495,"[61.6, 64.2]",No,0.36,Yes,<0.001,0.0,41.071,0.036,0.082
+,Torchcast AI,Torchcast AI,shiba-nano,62.9,495,"[61.7, 64.2]",No,0.36,Yes,<0.001,0.0,43.572,0.036,0.082
+,Torchcast AI,Torchcast AI,malamute-nano,62.9,487,"[61.7, 64.0]",No,0.34,Yes,<0.001,0.0,40.52,0.03,0.064
+14,yarrow,yarrow,eaziym,62.8,928,"[62.0, 63.6]",No,0.28,Yes,<0.001,0.0,26.063,0.027,0.071
+,Anonymous 49,Anonymous 49,Rasgulla,62.8,487,"[61.7, 63.9]",No,0.31,Yes,<0.001,0.0,36.418,0.029,0.063
+14,CortexAlpha,OpenAI,CortexAlpha Meridian 3,62.8,487,"[61.7, 64.0]",No,0.33,Yes,<0.001,0.0,37.919,0.029,0.064
+14,ForecastBench,Anthropic,claude-fable-5-2-high-web-search-128k,62.8,441,"[61.6, 64.0]",No,0.33,Yes,<0.001,0.0,37.669,0.026,0.081
+17,Eternis,Eternis,axion-v1,62.7,1913,"[62.0, 63.3]",No,0.22,Yes,<0.001,0.0,8.854,0.029,0.082
+,Google DeepMind,Google DeepMind,ceramic-kettle,62.7,964,"[61.5, 63.9]",No,0.30,Yes,<0.001,0.0,33.067,0.051,0.115
+17,ForecastBench,OpenAI,gpt-6.1-terra-standard-max-web-search,62.7,928,"[61.7, 63.6]",No,0.26,Yes,<0.001,0.0,19.86,0.027,0.071
+,Anonymous 22,Anonymous 22,ant-batch-rs-chuseok,62.7,637,"[61.7, 64.0]",No,0.29,Yes,<0.001,0.0,30.215,0.035,0.166
+,Torchcast AI,Torchcast AI,corgi-nano,62.7,495,"[61.4, 64.0]",No,0.28,Yes,<0.001,0.1,27.864,0.034,0.081
+,Anonymous 34,Anonymous 34,Pangolin,62.7,487,"[61.3, 64.1]",No,0.29,Yes,<0.001,0.0,30.065,0.028,0.062
+19,Google DeepMind,Google DeepMind,Gemini,62.6,3412,"[61.9, 63.3]",No,0.21,Yes,<0.001,0.0,13.457,0.057,0.132
+,Google DeepMind,Google DeepMind,iron-compass,62.6,964,"[61.3, 63.9]",No,0.26,Yes,<0.001,0.0,27.214,0.05,0.114
+,Torchcast AI,Torchcast AI,molly-nano,62.6,730,"[61.5, 63.7]",No,0.23,Yes,<0.001,0.0,23.462,0.031,0.121
+,Torchcast AI,Torchcast AI,dimoo-nano,62.6,681,"[61.7, 63.5]",No,0.24,Yes,<0.001,0.0,20.91,0.043,0.162
+,Anonymous 130,Anonymous 130,early_closer_v2,62.5,964,"[61.7, 63.3]",No,0.18,Yes,<0.001,0.0,9.805,0.049,0.113
+,FutureSearch,FutureSearch,fb_forecaster_v2,62.5,964,"[61.7, 63.3]",No,0.18,Yes,<0.001,0.0,9.805,0.049,0.113
+,Anthral Labs,Ensemble,anthral-2026-07-19,62.5,736,"[61.5, 63.5]",No,0.20,Yes,<0.001,0.0,16.558,0.049,0.146
+,Anonymous 22,Anonymous 22,ant-batch-ra,62.5,681,"[61.7, 63.4]",No,0.19,Yes,<0.001,0.0,13.407,0.043,0.161
+,xAI,xAI,"Grok 4.20 (Beta, C)",62.4,926,"[61.4, 63.3]",No,0.15,Yes,<0.001,0.0,9.905,0.064,0.167
+,Anonymous 42,Anonymous 42,harness-v3.0 (quote avg K.001 P.001 logit dw6f8e),62.4,441,"[61.3, 63.4]",No,0.15,Yes,<0.001,0.0,9.955,0.023,0.078
+,xAI,xAI,"Grok 4.20 (Beta, D)",62.3,926,"[61.4, 63.2]",No,0.14,Yes,<0.001,0.0,7.804,0.064,0.167
+,Anthral Labs,Ensemble,anthral-2026-09-27,62.3,637,"[61.5, 63.2]",No,0.13,Yes,<0.001,0.0,4.102,0.032,0.163
+,Anthral Labs,Ensemble,anthral-2026-09-27-cq,62.3,637,"[61.5, 63.2]",No,0.13,Yes,<0.001,0.0,4.752,0.032,0.163
+,Torchcast AI,Torchcast AI,lyra-nano,62.3,637,"[61.1, 63.4]",No,0.15,Yes,<0.001,0.0,8.854,0.032,0.162
+,Anonymous 22,Anonymous 22,ant-batch-hades,62.3,490,"[61.1, 63.5]",No,0.16,Yes,<0.001,0.0,13.207,0.025,0.101
+20,Ithil,Anthropic,Orrery,62.3,441,"[61.4, 63.3]",No,0.13,Yes,<0.001,0.0,6.153,0.023,0.077
+21,Yhat Labs,Yhat Labs,kaal2,62.2,1418,"[61.6, 62.8]",Likely,0.09,Yes,<0.001,0.0,0.15,0.024,0.079
+,Ryso AI,Ryso AI,RSO-F-ST,62.2,730,"[61.2, 63.2]",No,0.10,Yes,<0.001,0.0,4.302,0.028,0.118
+22,ForecastBench,OpenAI,gpt-5.5-2026-04-23-high-web-search,62.1,1952,"[61.4, 62.8]",Likely,0.07,Yes,<0.001,0.0,0.55,0.041,0.125
+,Torchcast AI,Torchcast AI,carb-bomb-nano,62.1,876,"[61.2, 63.0]",Likely,0.09,Yes,<0.001,0.0,3.302,0.055,0.131
+,Torchcast AI,Torchcast AI,dragon-brother-nano,62.1,736,"[61.1, 63.1]",Likely,0.09,Yes,<0.001,0.0,4.002,0.046,0.142
+,Torchcast AI,Torchcast AI,labubu-nano,62.1,730,"[61.0, 63.2]",Likely,0.09,Yes,<0.01,0.0,5.003,0.027,0.117
+,Torchcast AI,Torchcast AI,hacipupu-nano,62.1,681,"[61.2, 63.0]",Likely,0.09,Yes,<0.01,0.0,2.201,0.039,0.157
+,Google DeepMind,Google DeepMind,yellow mouse,62.0,967,"[61.2, 62.8]",Likely,0.06,Yes,<0.001,0.0,1.201,0.063,0.126
+,Anonymous 54,Anonymous 54,auric-1,62.0,931,"[61.2, 62.8]",Likely,0.06,Yes,<0.001,0.0,0.4,0.022,0.088
+,Anonymous 54,Anonymous 54,auric-1 (extremized),62.0,931,"[61.2, 62.8]",Likely,0.06,Yes,<0.001,0.0,0.4,0.022,0.088
+,Torchcast AI,Torchcast AI,wyrm-warlord-nano,62.0,876,"[61.1, 62.8]",Likely,0.06,Yes,<0.01,0.0,1.601,0.054,0.131
+,Anonymous 53,Anonymous 53,Lens-1-fred,61.9,928,"[61.2, 62.7]",Likely,0.05,Yes,<0.001,0.0,0.1,0.021,0.065
+,Anonymous 67,Anonymous 67,Sol 6.1 default swarm (3 agents),61.9,928,"[61.0, 62.8]",Likely,0.05,Yes,<0.01,0.0,0.35,0.021,0.065
+,Torchcast AI,Torchcast AI,skipper-morgan-nano,61.9,876,"[60.9, 62.7]",Likely,0.05,Yes,<0.01,0.0,0.75,0.053,0.129
+23,Knowable,Knowable,anteater,61.9,736,"[60.9, 62.7]",Likely,0.05,Yes,<0.01,0.0,0.45,0.044,0.141
+23,Knowable,Knowable,detergent,61.9,736,"[60.9, 62.7]",Likely,0.05,Yes,<0.01,0.0,0.45,0.044,0.141
+23,Knowable,Knowable,ensemble,61.9,736,"[60.9, 62.7]",Likely,0.05,Yes,<0.01,0.0,0.45,0.044,0.141
+,Anonymous 31,Anonymous 31,qwen36-sft,61.9,730,"[60.2, 63.5]",Likely,0.10,Yes,<0.01,0.0,8.954,0.026,0.115
+,Anonymous 40,Anonymous 40,ghost_2,61.9,495,"[60.8, 63.1]",Likely,0.08,Yes,<0.01,0.0,2.901,0.029,0.075
+,Anonymous 40,Anonymous 40,ghost_6,61.9,490,"[60.4, 63.3]",Likely,0.10,Yes,<0.01,0.0,5.803,0.021,0.098
+,Anonymous 130,Anonymous 130,early_closer,61.8,982,"[60.4, 63.3]",Likely,0.10,Yes,<0.01,0.0,6.103,0.053,0.126
+,FutureSearch,FutureSearch,FB_forecaster,61.8,982,"[60.4, 63.3]",Likely,0.10,Yes,<0.01,0.0,6.103,0.053,0.126
+,Anonymous 54,Anonymous 54,auric-1.1 (extremized),61.8,931,"[60.9, 62.7]",Likely,0.04,Yes,<0.001,0.0,0.1,0.02,0.086
+26,Ainvest.com,OpenAI,ainvest-horizon,61.8,928,"[61.0, 62.5]",Likely,0.03,Yes,<0.001,0.0,0.0,0.02,0.064
+,Anonymous 130,Anonymous 130,bull_v4,61.8,739,"[60.7, 63.0]",Likely,0.05,Yes,<0.01,0.0,2.401,0.039,0.128
+,Ryso AI,Ryso AI,RSO-F Design,61.8,637,"[60.8, 63.0]",Likely,0.06,Yes,<0.01,0.0,1.501,0.029,0.159
+26,ForecastBench,Anthropic,claude-opus-5-5-max-web-search-128k,61.8,490,"[60.7, 62.9]",Likely,0.05,Yes,<0.01,0.0,1.251,0.021,0.097
+26,NeuroFusion,NeuroFusion,adaptive ensemble 1,61.8,490,"[60.6, 63.1]",Likely,0.07,Yes,<0.01,0.0,2.701,0.021,0.097
+,Anonymous 100,Anonymous 100,Polaris v2,61.8,441,"[61.0, 62.6]",Likely,0.03,Yes,<0.01,0.0,0.0,0.019,0.073
+,Anonymous 156,Anonymous 156,Gemini 4 Hydrogen Agent (crowd),61.8,441,"[60.6, 63.1]",Likely,0.07,Yes,<0.01,0.0,3.352,0.019,0.074
+,Anonymous 34,Anonymous 34,Kinkajou,61.7,1622,"[61.0, 62.4]",Likely,0.03,Yes,<0.01,0.0,0.0,0.025,0.114
+,Anonymous 34,Anonymous 34,Vesper,61.7,1132,"[60.8, 62.7]",Likely,0.04,Yes,<0.001,0.0,0.5,0.028,0.121
+,Google DeepMind,Google DeepMind,steel-feather,61.7,982,"[60.0, 63.4]",Likely,0.10,Yes,<0.01,0.0,7.454,0.052,0.125
+29,CortexAlpha,OpenAI,CortexAlpha Meridian 2,61.7,977,"[60.8, 62.5]",Likely,0.03,Yes,<0.01,0.0,0.0,0.02,0.076
+,Anthral Labs,Ensemble,anthral-2026-08-30,61.7,730,"[60.7, 62.8]",Likely,0.03,Yes,<0.01,0.0,0.9,0.025,0.114
+,Anonymous 22,Anonymous 22,ant-batch-pa,61.7,681,"[60.6, 62.8]",Likely,0.04,Yes,<0.01,0.0,0.55,0.036,0.155
+29,yarrow,Agentese Labs,Yarrow Roujiamo,61.7,637,"[60.8, 62.7]",Likely,0.04,Yes,<0.01,0.0,0.45,0.028,0.158
+,Ryso AI,Ryso AI,RSO-F ST Peregrine,61.7,495,"[60.6, 62.7]",Likely,0.03,Yes,<0.01,0.0,0.4,0.027,0.073
+,Anonymous 100,Anonymous 100,Polaris v3,61.7,441,"[60.7, 62.7]",Likely,0.04,Yes,<0.01,0.0,0.25,0.018,0.073
+31,ForecastBench,OpenAI,gpt-6-astra-standard-high-web-search,61.6,1171,"[61.0, 62.4]",Likely,0.02,Yes,<0.001,0.0,0.0,0.029,0.13
 ,Cassi-AI,Cassi-AI,Cassi-2026-05-10,61.6,979,"[61.0, 62.2]",Likely,0.01,Yes,<0.01,0.0,0.0,0.056,0.138
-31,ForecastBench,Google DeepMind,gemini-4-argon-high-web-search-32k,61.6,931,"[60.7, 62.6]",Likely,0.03,Yes,<0.01,0.0,0.1,0.019,0.085
-,Ryso AI,Ryso AI,RSO-F-ST Euclid,61.6,730,"[60.6, 62.5]",Likely,0.02,Yes,<0.01,0.0,0.2,0.024,0.113
-,Ryso AI,Ryso AI,RSO-F-ST Needle,61.6,730,"[60.6, 62.5]",Likely,0.02,Yes,<0.01,0.0,0.2,0.024,0.113
-,Ryso AI,Ryso AI,RSO-F ST Peregrine,61.6,495,"[60.6, 62.7]",Likely,0.03,Yes,<0.01,0.0,0.7,0.027,0.073
-31,ForecastBench,OpenAI,gpt-6.1-sol-pro-max-web-search,61.6,490,"[60.5, 62.7]",Likely,0.02,Yes,<0.01,0.0,0.25,0.019,0.096
-31,Ainvest.com,Ainvest.com,ainvest-compass,61.6,487,"[60.5, 62.7]",Likely,0.03,Yes,<0.01,0.0,0.35,0.02,0.054
-,Google DeepMind,Google DeepMind,brass-apple,61.5,982,"[59.7, 63.2]",Likely,0.05,Likely,0.02,0.0,4.252,0.05,0.123
-35,FutureSearch,FutureSearch,futuresearch_v4,61.5,739,"[60.5, 62.6]",Likely,0.02,Yes,<0.01,0.0,0.4,0.037,0.126
-,Torchcast AI,Torchcast AI,pooh-bear-nano,61.5,739,"[60.4, 62.6]",Likely,0.02,Yes,<0.01,0.0,0.35,0.036,0.126
-,Anonymous 23,Anonymous 23,undertow (gpt-5.6-sol),61.5,732,"[60.5, 62.4]",Likely,0.01,Yes,<0.01,0.0,0.05,0.033,0.119
-,Anonymous 45,Anonymous 45,chorus-arden,61.5,495,"[60.5, 62.5]",Likely,0.02,Yes,<0.01,0.0,0.1,0.025,0.072
-35,Yhat Labs,Yhat Labs,kaal2h,61.5,487,"[60.5, 62.5]",Likely,0.02,Yes,<0.01,0.0,0.1,0.02,0.054
-,Yhat Labs,Yhat Labs,kaal,61.4,3033,"[60.9, 61.8]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.025,0.12
-,Google Cloud,Google Cloud,NanoForecaster_C,61.4,739,"[60.3, 62.4]",Likely,0.02,Yes,<0.01,0.0,0.1,0.035,0.125
-,Torchcast AI,Torchcast AI,jerry-mouse-nano,61.4,739,"[60.4, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.1,0.036,0.125
-,Anonymous 23,Anonymous 23,undertow-steer (gpt-5.6-sol),61.4,732,"[60.4, 62.3]",Yes,<0.01,Yes,<0.01,0.0,0.05,0.033,0.118
-37,Google Cloud,Google Cloud,NanoForecaster-MTV-0830,61.4,730,"[60.6, 62.2]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.022,0.112
-,Anonymous 130,Anonymous 130,v6_dem_lean,61.4,490,"[60.6, 62.3]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.018,0.095
-,Anonymous 130,Anonymous 130,v6_gop_lean,61.4,490,"[60.6, 62.3]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.018,0.095
-,Anonymous 45,Anonymous 45,chorus-elsinore,61.4,490,"[60.6, 62.2]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.018,0.094
+31,ForecastBench,Google DeepMind,gemini-4-argon-high-web-search-32k,61.6,931,"[60.7, 62.6]",Likely,0.03,Yes,<0.01,0.0,0.05,0.019,0.085
+,Ryso AI,Ryso AI,RSO-F-ST Euclid,61.6,730,"[60.6, 62.6]",Likely,0.03,Yes,<0.01,0.0,0.45,0.024,0.113
+,Ryso AI,Ryso AI,RSO-F-ST Needle,61.6,730,"[60.6, 62.6]",Likely,0.03,Yes,<0.01,0.0,0.45,0.024,0.113
+31,ForecastBench,OpenAI,gpt-6.1-sol-pro-max-web-search,61.6,490,"[60.5, 62.7]",Likely,0.03,Yes,<0.01,0.0,0.7,0.019,0.096
+31,Ainvest.com,Ainvest.com,ainvest-compass,61.6,487,"[60.5, 62.7]",Likely,0.04,Yes,<0.01,0.0,0.25,0.02,0.054
+,Google DeepMind,Google DeepMind,brass-apple,61.5,982,"[59.8, 63.3]",Likely,0.07,Likely,0.01,0.0,5.403,0.05,0.123
+35,FutureSearch,FutureSearch,futuresearch_v4,61.5,739,"[60.5, 62.6]",Likely,0.03,Yes,<0.01,0.0,0.4,0.037,0.126
+,Torchcast AI,Torchcast AI,pooh-bear-nano,61.5,739,"[60.4, 62.6]",Likely,0.02,Yes,<0.01,0.0,0.2,0.036,0.126
+,Anonymous 23,Anonymous 23,undertow (gpt-5.6-sol),61.5,732,"[60.5, 62.4]",Likely,0.02,Yes,<0.01,0.0,0.2,0.033,0.119
+,Anonymous 45,Anonymous 45,chorus-arden,61.5,495,"[60.5, 62.4]",Likely,0.02,Yes,<0.01,0.0,0.2,0.025,0.072
+35,Yhat Labs,Yhat Labs,kaal2h,61.5,487,"[60.5, 62.5]",Likely,0.02,Yes,<0.01,0.0,0.25,0.02,0.054
+37,ForecastBench,Google DeepMind,gemini-3.7-flash-high-web-search-code-execution,61.4,2780,"[60.8, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.028,0.133
+,Google Cloud,Google Cloud,NanoForecaster_C,61.4,739,"[60.3, 62.4]",Likely,0.01,Yes,<0.01,0.0,0.1,0.035,0.125
+,Torchcast AI,Torchcast AI,jerry-mouse-nano,61.4,739,"[60.4, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.0,0.036,0.125
+,Anonymous 23,Anonymous 23,undertow-steer (gpt-5.6-sol),61.4,732,"[60.4, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.0,0.033,0.118
+37,Google Cloud,Google Cloud,NanoForecaster-MTV-0830,61.4,730,"[60.6, 62.2]",Likely,0.01,Yes,<0.01,0.0,0.0,0.022,0.112
+,Anonymous 130,Anonymous 130,v6_dem_lean,61.4,490,"[60.6, 62.2]",Likely,0.01,Yes,<0.01,0.0,0.0,0.018,0.095
+,Anonymous 130,Anonymous 130,v6_gop_lean,61.4,490,"[60.6, 62.2]",Likely,0.01,Yes,<0.01,0.0,0.0,0.018,0.095
+,Anonymous 45,Anonymous 45,chorus-elsinore,61.4,490,"[60.6, 62.2]",Likely,0.02,Yes,<0.01,0.0,0.0,0.018,0.094
 37,ForecastBench,Anthropic,claude-haiku-5-5-max-web-search-128k,61.4,490,"[60.6, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.0,0.018,0.095
-37,ForecastBench,OpenAI,gpt-6-astra-standard-max-web-search,61.4,490,"[60.4, 62.4]",Likely,0.01,Yes,<0.01,0.0,0.15,0.018,0.095
-37,FutureSearch,FutureSearch,futuresearch_v6,61.4,490,"[60.6, 62.3]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.018,0.095
+37,ForecastBench,Anthropic,claude-opus-5-5-xhigh-web-search-128k,61.4,490,"[60.5, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.0,0.018,0.094
+37,ForecastBench,OpenAI,gpt-6-astra-standard-max-web-search,61.4,490,"[60.4, 62.5]",Likely,0.02,Yes,<0.01,0.0,0.2,0.018,0.095
+37,FutureSearch,FutureSearch,futuresearch_v6,61.4,490,"[60.6, 62.2]",Likely,0.01,Yes,<0.01,0.0,0.0,0.018,0.095
 ,Anonymous 42,Anonymous 42,harness-v3.0 (quote avg Kvol P.4 logit dw6f8e),61.4,487,"[60.6, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.018,0.053
 ,Anonymous 26,Anonymous 26,TRACES,61.3,3275,"[60.8, 61.8]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.027,0.123
-41,ForecastBench,Meta,muse-spark-1.3-max-web-search,61.3,3231,"[60.8, 61.8]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.023,0.105
-41,Artificial Judgement,Artificial Judgement,aj-v1.5,61.3,2937,"[60.9, 61.7]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.032,0.122
-41,ForecastBench,Google DeepMind,gemini-3.7-flash-high-web-search-code-execution,61.3,2780,"[60.7, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.028,0.133
-41,ForecastBench,Anthropic,claude-opus-5-adaptive-thinking-max-web-search-code-execution-128k,61.3,1471,"[60.6, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.05,0.034,0.121
+43,ForecastBench,Meta,muse-spark-1.3-max-web-search,61.3,3231,"[60.8, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.023,0.105
+,Yhat Labs,Yhat Labs,kaal,61.3,3033,"[60.9, 61.8]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.025,0.12
+43,Artificial Judgement,Artificial Judgement,aj-v1.5,61.3,2937,"[60.8, 61.7]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.032,0.122
+43,ForecastBench,Anthropic,claude-opus-5-adaptive-thinking-max-web-search-code-execution-128k,61.3,1471,"[60.6, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.034,0.121
 ,Anonymous 53,Anonymous 53,Lens-1-web,61.3,1418,"[60.6, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.017,0.072
 ,Anonymous 45,Anonymous 45,puck-arden,61.3,985,"[60.6, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.02,0.082
-,Torchcast AI,Torchcast AI,tom-cat-nano,61.3,739,"[60.2, 62.3]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.035,0.124
-41,Google DeepMind,Google DeepMind,orange chick,61.3,732,"[60.3, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.1,0.032,0.117
-41,limeforecast,limeforecast,superpuper,61.3,681,"[60.2, 62.3]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.033,0.151
-,Anonymous 11,Anonymous 11,spf,61.3,490,"[60.5, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.017,0.094
-,Anonymous 11,Anonymous 11,spf-market,61.3,490,"[60.5, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.017,0.094
-,Anonymous 11,Anonymous 11,spf-market-lite,61.3,490,"[60.5, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.017,0.094
-41,ForecastBench,Anthropic,claude-opus-5-5-xhigh-web-search-128k,61.3,490,"[60.5, 62.3]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.018,0.094
-41,Google DeepMind,Google DeepMind,slate-abacus,61.3,490,"[60.2, 62.4]",Likely,0.01,Yes,<0.01,0.0,0.1,0.017,0.094
-,Torchcast AI,Torchcast AI,akita-nano,61.3,490,"[60.3, 62.4]",Likely,0.01,Yes,<0.01,0.0,0.05,0.017,0.094
-,Torchcast AI,Torchcast AI,collie-nano,61.3,490,"[60.3, 62.3]",Yes,<0.01,Yes,<0.01,0.0,0.05,0.017,0.094
-,Torchcast AI,Torchcast AI,husky-nano,61.3,490,"[60.3, 62.4]",Likely,0.01,Likely,0.01,0.0,0.05,0.017,0.094
+,Torchcast AI,Torchcast AI,tom-cat-nano,61.3,739,"[60.2, 62.4]",Likely,0.01,Yes,<0.01,0.0,0.0,0.035,0.124
+43,Google DeepMind,Google DeepMind,orange chick,61.3,732,"[60.3, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.1,0.032,0.117
+43,limeforecast,limeforecast,superpuper,61.3,681,"[60.2, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.05,0.033,0.151
+,Anonymous 11,Anonymous 11,spf,61.3,490,"[60.5, 62.2]",Likely,0.01,Yes,<0.01,0.0,0.0,0.017,0.094
+,Anonymous 11,Anonymous 11,spf-market,61.3,490,"[60.5, 62.2]",Likely,0.01,Yes,<0.01,0.0,0.0,0.017,0.094
+,Anonymous 11,Anonymous 11,spf-market-lite,61.3,490,"[60.5, 62.2]",Likely,0.01,Yes,<0.01,0.0,0.0,0.017,0.094
+43,Google DeepMind,Google DeepMind,slate-abacus,61.3,490,"[60.3, 62.4]",Likely,0.01,Yes,<0.01,0.0,0.15,0.017,0.094
+,Torchcast AI,Torchcast AI,akita-nano,61.3,490,"[60.3, 62.3]",Likely,0.02,Yes,<0.01,0.0,0.0,0.017,0.094
+,Torchcast AI,Torchcast AI,collie-nano,61.3,490,"[60.3, 62.2]",Likely,0.01,Yes,<0.01,0.0,0.0,0.017,0.094
+,Torchcast AI,Torchcast AI,husky-nano,61.3,490,"[60.3, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.0,0.017,0.094
 ,Anthral Labs,Ensemble,blf-ensemble-opus45-gpt55,61.2,2924,"[60.7, 61.7]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.033,0.12
-49,ForecastBench,Anthropic,claude-opus-5-5-high-web-search-128k,61.2,2550,"[60.7, 61.6]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.019,0.091
-,Anonymous 53,Anonymous 53,Lens-1,61.2,1418,"[60.6, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.071
-,Anonymous 34,Anonymous 34,Cadiz,61.2,1132,"[60.3, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.023,0.117
-49,GoogleResearch,GoogleResearch,IcedLatte,61.2,985,"[60.2, 62.4]",Likely,0.01,Yes,<0.01,0.0,0.15,0.02,0.081
-,xAI,xAI,"Grok 4.20 (Beta, A)",61.2,981,"[60.6, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.056,0.107
-,Google DeepMind,Google DeepMind,green-plant,61.2,951,"[60.2, 62.1]",Yes,<0.01,Likely,0.01,0.0,0.0,0.057,0.135
-49,ForecastBench,Meta,muse-wonder-1.0-max-web-search-128k,61.2,931,"[60.4, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.082
+49,ForecastBench,Anthropic,claude-opus-5-5-high-web-search-128k,61.2,2550,"[60.7, 61.7]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.019,0.091
+,Anonymous 53,Anonymous 53,Lens-1,61.2,1418,"[60.5, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.071
+49,GoogleResearch,GoogleResearch,IcedLatte,61.2,985,"[60.2, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.0,0.02,0.081
+,xAI,xAI,"Grok 4.20 (Beta, A)",61.2,981,"[60.7, 61.8]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.056,0.107
+,Google DeepMind,Google DeepMind,green-plant,61.2,951,"[60.2, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.05,0.057,0.135
+49,ForecastBench,Meta,muse-wonder-1.0-max-web-search-128k,61.2,931,"[60.5, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.082
 49,ForecastBench,OpenAI,gpt-6.1-terra-standard-xhigh-web-search,61.2,928,"[60.3, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.015,0.059
 ,yarrow,Agentese Labs,yarrow-kestrel-20260913,61.2,681,"[60.5, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.033,0.151
-,Anonymous 29,Anonymous 29,Jianbing,61.2,495,"[60.2, 62.2]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.023,0.07
-,Anonymous 51,Anonymous 51,fc-v3-blend,61.2,495,"[60.2, 62.2]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.023,0.069
-53,Anthral Labs,Ensemble,Anton,61.1,4546,"[60.7, 61.5]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.028,0.116
-,Google DeepMind,Google DeepMind,glass-lantern,61.1,982,"[59.3, 62.9]",Likely,0.03,Likely,0.03,0.0,1.901,0.047,0.12
+,Anonymous 29,Anonymous 29,Jianbing,61.2,495,"[60.2, 62.2]",Yes,<0.01,Yes,<0.01,0.0,0.15,0.023,0.07
+,Anonymous 51,Anonymous 51,fc-v3-blend,61.2,495,"[60.2, 62.2]",Yes,<0.01,Yes,<0.01,0.0,0.05,0.023,0.069
+49,Afterflow,Afterflow,Frost,61.2,490,"[60.5, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.093
+49,Metaculus,Metaculus,metac-azimuth,61.2,490,"[60.0, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.0,0.016,0.093
+55,Anthral Labs,Ensemble,Anton,61.1,4546,"[60.7, 61.5]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.028,0.116
+,Anonymous 34,Anonymous 34,Cadiz,61.1,1132,"[60.3, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.023,0.117
+,Google DeepMind,Google DeepMind,glass-lantern,61.1,982,"[59.4, 62.8]",Likely,0.03,Likely,0.03,0.0,1.701,0.047,0.12
 ,sirbayes,sirbayes,open-flash-med-search05-tools11-data,61.1,981,"[60.5, 61.7]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.055,0.106
-,Vaticinus,Vaticinus,vati-2.0-raw-market,61.1,876,"[60.0, 62.3]",Yes,<0.01,Likely,0.01,0.0,0.1,0.047,0.124
-,Vaticinus,Vaticinus,vati-2.0-soft-market,61.1,876,"[60.0, 62.3]",Yes,<0.01,Likely,0.01,0.0,0.1,0.047,0.124
-53,ForecastBench,Google DeepMind,gemini-3.6-flash-medium-web-search-code-execution,61.1,739,"[60.3, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.033,0.123
-,Anonymous 23,Anonymous 23,undertow-mix (statbase x gpt-5.6-sol),61.1,732,"[60.0, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.0,0.031,0.116
+,Vaticinus,Vaticinus,vati-2.0-raw-market,61.1,876,"[60.0, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.05,0.047,0.124
+,Vaticinus,Vaticinus,vati-2.0-soft-market,61.1,876,"[60.0, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.05,0.047,0.124
+55,ForecastBench,Google DeepMind,gemini-3.6-flash-medium-web-search-code-execution,61.1,739,"[60.3, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.033,0.123
+,Anonymous 23,Anonymous 23,undertow-mix (statbase x gpt-5.6-sol),61.1,732,"[60.0, 62.2]",Yes,<0.01,Yes,<0.01,0.0,0.05,0.031,0.116
 ,Anonymous 29,Anonymous 29,ensemble-v1,61.1,730,"[60.4, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.02,0.11
-,Anonymous 130,Anonymous 130,ec_v3,61.1,726,"[60.2, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.039,0.116
-53,FutureSearch,FutureSearch,futuresearch_v3,61.1,726,"[60.2, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.039,0.116
-,Anonymous 33,Anonymous 33,Nathan,61.1,681,"[59.9, 62.3]",Yes,<0.01,Likely,0.02,0.0,0.0,0.032,0.15
-,Ryso AI,Ryso AI,RSO-F Culture,61.1,637,"[60.1, 62.2]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.023,0.153
-,Anonymous 42,Anonymous 42,baseline-v1.3.0,61.1,495,"[60.1, 62.1]",Yes,<0.01,Likely,0.01,0.0,0.0,0.022,0.069
-53,Afterflow,Afterflow,Aeven,61.1,490,"[60.4, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.092
-53,Afterflow,Afterflow,Frost,61.1,490,"[60.5, 61.8]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.093
-,Anonymous 34,Anonymous 34,Cygnet,61.1,490,"[59.8, 62.5]",Likely,0.01,Likely,0.01,0.0,0.1,0.016,0.092
-,Anonymous 34,Anonymous 34,Octopus,61.1,490,"[60.0, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.0,0.016,0.093
-53,ForecastBench,OpenAI,gpt-6-astra-pro-high-web-search,61.1,490,"[60.1, 62.1]",Yes,<0.01,Likely,0.01,0.0,0.0,0.016,0.092
-53,ForecastBench,OpenAI,gpt-6-astra-pro-max-web-search,61.1,490,"[60.0, 62.3]",Yes,<0.01,Likely,0.01,0.0,0.0,0.016,0.092
-53,Google DeepMind,Google DeepMind,moss-capybara,61.1,490,"[60.0, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.1,0.015,0.092
-53,Metaculus,Metaculus,metac-azimuth,61.1,490,"[60.0, 62.3]",Yes,<0.01,Likely,0.01,0.0,0.05,0.016,0.093
-62,ForecastBench,Anthropic,claude-opus-4-8-adaptive-thinking-max-web-search-128000,61.0,1462,"[60.5, 61.5]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.038,0.124
-62,ForecastBench,OpenAI,gpt-6.1-sol-pro-low-web-search,61.0,1418,"[60.5, 61.6]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.014,0.07
-,xAI,xAI,Grok 4.20 (Preview),61.0,1220,"[60.4, 61.7]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.05,0.098
+,Anonymous 130,Anonymous 130,ec_v3,61.1,726,"[60.2, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.039,0.116
+55,FutureSearch,FutureSearch,futuresearch_v3,61.1,726,"[60.2, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.039,0.116
+,Anonymous 33,Anonymous 33,Nathan,61.1,681,"[59.8, 62.3]",Likely,0.01,Likely,0.01,0.0,0.1,0.032,0.15
+,Ryso AI,Ryso AI,RSO-F Culture,61.1,637,"[60.1, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.0,0.023,0.154
+,Anonymous 42,Anonymous 42,baseline-v1.3.0,61.1,495,"[60.1, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.05,0.022,0.069
+55,Afterflow,Afterflow,Aeven,61.1,490,"[60.4, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.092
+,Anonymous 34,Anonymous 34,Cygnet,61.1,490,"[59.9, 62.5]",Likely,0.01,Likely,0.01,0.0,0.2,0.016,0.092
+,Anonymous 34,Anonymous 34,Octopus,61.1,490,"[60.1, 62.2]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.093
+55,ForAllAxioms,ForAllAxioms,axioms-kolmogorov,61.1,490,"[60.0, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.0,0.015,0.092
+55,ForAllAxioms,ForAllAxioms,axioms-solomonoff,61.1,490,"[60.0, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.0,0.015,0.092
+55,ForecastBench,OpenAI,gpt-6-astra-pro-high-web-search,61.1,490,"[60.2, 62.1]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.092
+55,ForecastBench,OpenAI,gpt-6-astra-pro-max-web-search,61.1,490,"[60.0, 62.3]",Likely,0.01,Yes,<0.01,0.0,0.1,0.016,0.092
+55,Google DeepMind,Google DeepMind,cobalt-ephemeris,61.1,490,"[60.2, 61.9]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.015,0.092
+55,Google DeepMind,Google DeepMind,moss-capybara,61.1,490,"[59.9, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.0,0.015,0.092
+65,ForecastBench,Anthropic,claude-opus-4-8-adaptive-thinking-max-web-search-128000,61.0,1462,"[60.5, 61.5]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.038,0.124
+65,ForecastBench,OpenAI,gpt-6.1-sol-pro-low-web-search,61.0,1418,"[60.4, 61.6]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.014,0.07
+,xAI,xAI,Grok 4.20 (Preview),61.0,1220,"[60.4, 61.6]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.05,0.098
 ,xAI,xAI,"Grok 4.20 (Beta, B)",61.0,981,"[60.5, 61.6]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.054,0.106
-62,ForecastBench,xAI,grok-4.7-medium-web-x-search,61.0,931,"[59.8, 62.1]",Yes,<0.01,Likely,0.02,0.0,0.0,0.014,0.08
-,Anonymous 130,Anonymous 130,gec_v3,61.0,726,"[60.1, 61.9]",Yes,<0.01,Likely,0.01,0.0,0.0,0.039,0.115
-,Anonymous 51,Anonymous 51,fc-v3-v3,61.0,495,"[59.8, 62.3]",Yes,<0.01,Likely,0.02,0.0,0.05,0.022,0.068
-62,Afterflow,Afterflow,Lotus,61.0,490,"[60.2, 62.0]",Yes,<0.01,Likely,0.01,0.0,0.0,0.015,0.092
-62,ForAllAxioms,ForAllAxioms,axioms-kolmogorov,61.0,490,"[60.0, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.05,0.015,0.092
-62,ForAllAxioms,ForAllAxioms,axioms-solomonoff,61.0,490,"[60.0, 62.2]",Yes,<0.01,Likely,0.01,0.0,0.05,0.015,0.092
-62,Google DeepMind,Google DeepMind,cobalt-ephemeris,61.0,490,"[60.2, 62.0]",Yes,<0.01,Likely,0.01,0.0,0.0,0.015,0.092
-62,Ainvest.com,Ainvest.com,ainvest-beacon,61.0,487,"[59.6, 62.4]",Likely,0.01,Likely,0.03,0.0,0.4,0.015,0.05
-70,Elementary Deduction,Elementary Deduction,Zeus,60.9,1808,"[60.3, 61.6]",Yes,<0.01,Likely,0.01,0.0,0.0,0.023,0.134
-70,ForecastBench,Google DeepMind,gemini-2.5-pro-preview-03-25,60.9,1467,"[60.3, 61.5]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.059,0.114
-70,ForecastBench,OpenAI,gpt-6.1-sol-standard-low-web-search,60.9,1418,"[60.3, 61.4]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.013,0.069
-,Anonymous 47,Anonymous 47,ensemble-b,60.9,982,"[60.0, 61.7]",Yes,<0.01,Likely,0.01,0.0,0.0,0.017,0.058
-,sirbayes,sirbayes,BLF,60.9,968,"[59.5, 62.3]",Yes,<0.01,Likely,0.03,0.0,0.25,0.051,0.113
-,Google DeepMind,Google DeepMind,blue-turtle,60.9,951,"[60.2, 61.7]",Yes,<0.01,Likely,0.01,0.0,0.0,0.055,0.133
-70,ForecastBench,OpenAI,gpt-6.1-terra-non-reasoning-web-search,60.9,928,"[60.1, 61.6]",Yes,<0.01,Likely,0.01,0.0,0.0,0.013,0.057
-,Anonymous 130,Anonymous 130,bear_v4,60.9,739,"[59.8, 62.0]",Yes,<0.01,Likely,0.02,0.0,0.0,0.032,0.121
-70,Vaticinus,Vaticinus,vaticinus-3.0-research,60.9,739,"[60.1, 61.8]",Yes,<0.01,Likely,0.01,0.0,0.0,0.032,0.121
-,Torchcast AI,Torchcast AI,butch-cat-nano,60.9,732,"[60.1, 61.9]",Yes,<0.01,Likely,0.02,0.0,0.0,0.029,0.115
-,Ryso AI,Ryso AI,RSO-F Dome,60.9,637,"[59.9, 62.0]",Yes,<0.01,Likely,0.01,0.0,0.0,0.022,0.152
-70,Cassi-AI,Cassi-AI,Cassi-V2-2026-10-25,60.9,490,"[60.1, 61.6]",Yes,<0.01,Likely,0.01,0.0,0.0,0.014,0.09
-70,Cassi-AI,Cassi-AI,Cassi-V2-2026-10-25_unadj,60.9,490,"[60.1, 61.6]",Yes,<0.01,Likely,0.01,0.0,0.0,0.014,0.09
+65,ForecastBench,xAI,grok-4.7-medium-web-x-search,61.0,931,"[59.9, 62.1]",Yes,<0.01,Likely,0.02,0.0,0.0,0.014,0.08
+,Anonymous 130,Anonymous 130,gec_v3,61.0,726,"[60.1, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.039,0.115
+,Anonymous 51,Anonymous 51,fc-v3-v3,61.0,495,"[59.8, 62.3]",Yes,<0.01,Likely,0.01,0.0,0.1,0.022,0.068
+65,Afterflow,Afterflow,Lotus,61.0,490,"[60.2, 62.0]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.015,0.092
+65,Ainvest.com,Ainvest.com,ainvest-beacon,61.0,487,"[59.6, 62.4]",Yes,<0.01,Likely,0.03,0.0,0.1,0.015,0.05
+70,Elementary Deduction,Elementary Deduction,Zeus,60.9,1808,"[60.3, 61.6]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.023,0.134
+70,ForecastBench,Google DeepMind,gemini-2.5-pro-preview-03-25,60.9,1467,"[60.3, 61.5]",Yes,<0.001,Yes,<0.01,0.0,0.0,0.059,0.114
+70,ForecastBench,OpenAI,gpt-6.1-sol-standard-low-web-search,60.9,1418,"[60.3, 61.5]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.013,0.069
+,Anonymous 47,Anonymous 47,ensemble-b,60.9,982,"[60.1, 61.7]",Yes,<0.01,Likely,0.01,0.0,0.0,0.017,0.058
+,sirbayes,sirbayes,BLF,60.9,968,"[59.6, 62.3]",Yes,<0.01,Likely,0.03,0.0,0.3,0.051,0.113
+,Google DeepMind,Google DeepMind,blue-turtle,60.9,951,"[60.1, 61.7]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.055,0.133
+70,ForecastBench,OpenAI,gpt-6.1-terra-non-reasoning-web-search,60.9,928,"[60.1, 61.6]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.013,0.057
+,Anonymous 130,Anonymous 130,bear_v4,60.9,739,"[59.8, 62.1]",Yes,<0.01,Likely,0.02,0.0,0.0,0.032,0.121
+70,Vaticinus,Vaticinus,vaticinus-3.0-research,60.9,739,"[60.1, 61.7]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.032,0.121
+,Torchcast AI,Torchcast AI,butch-cat-nano,60.9,732,"[60.0, 61.9]",Yes,<0.01,Likely,0.01,0.0,0.0,0.029,0.115
+,Ryso AI,Ryso AI,RSO-F Dome,60.9,637,"[59.9, 62.0]",Yes,<0.01,Likely,0.02,0.0,0.0,0.022,0.152
+70,Cassi-AI,Cassi-AI,Cassi-V2-2026-10-25,60.9,490,"[60.1, 61.6]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.014,0.09
+70,Cassi-AI,Cassi-AI,Cassi-V2-2026-10-25_unadj,60.9,490,"[60.1, 61.6]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.014,0.09
 70,ForAllAxioms,ForAllAxioms,axioms-euclid,60.9,490,"[59.8, 62.0]",Yes,<0.01,Likely,0.02,0.0,0.0,0.014,0.09
-70,ForecastBench,Google DeepMind,gemini-3.8-flash-medium-web-search,60.9,490,"[59.9, 61.8]",Yes,<0.01,Likely,0.02,0.0,0.0,0.014,0.09
-70,ForecastBench,OpenAI,gpt-6-astra-pro-xhigh-web-search,60.9,490,"[59.9, 62.0]",Yes,<0.01,Likely,0.02,0.0,0.0,0.014,0.091
-70,ForecastBench,OpenAI,gpt-6.1-sol-pro-high-web-search,60.9,490,"[59.9, 61.9]",Yes,<0.01,Likely,0.02,0.0,0.0,0.014,0.091
-70,ForecastBench,OpenAI,gpt-6.1-sol-standard-max-web-search,60.9,490,"[59.8, 62.1]",Yes,<0.01,Likely,0.02,0.0,0.0,0.014,0.091
-70,ForecastBench,Meta,muse-ember-1.0-max-web-search-512k,60.9,441,"[59.8, 62.0]",Yes,<0.01,Likely,0.02,0.0,0.0,0.012,0.067
-83,Artificial Judgement,Artificial Judgement,aj-v1,60.8,8432,"[60.5, 61.1]",Yes,<0.001,Likely,0.01,0.0,0.0,0.038,0.117
-83,ForecastBench,xAI,grok-4.6-xhigh-web-x-search,60.8,4693,"[60.3, 61.2]",Yes,<0.001,Likely,0.01,0.0,0.0,0.02,0.104
-83,ForecastBench,OpenAI,gpt-4.5-preview-2025-02-27-scratchpad-with-freeze-values,60.8,2885,"[60.4, 61.2]",Yes,<0.01,Likely,0.01,0.0,0.0,0.072,0.12
-83,ForecastBench,OpenAI,gpt-6-sol-standard-high-web-search,60.8,2550,"[60.2, 61.3]",Yes,<0.01,Likely,0.02,0.0,0.0,0.016,0.088
-83,ForecastBench,xAI,grok-4.7-low-web-x-search,60.8,1418,"[60.1, 61.5]",Yes,<0.01,Likely,0.01,0.0,0.0,0.013,0.068
-83,ForecastBench,xAI,grok-4.5-high-web-x-search,60.8,1229,"[60.2, 61.5]",Yes,<0.01,Likely,0.01,0.0,0.0,0.024,0.108
+70,ForecastBench,Google DeepMind,gemini-3.8-flash-medium-web-search,60.9,490,"[60.0, 61.8]",Yes,<0.01,Likely,0.01,0.0,0.0,0.014,0.09
+70,ForecastBench,OpenAI,gpt-6-astra-pro-xhigh-web-search,60.9,490,"[59.9, 62.0]",Yes,<0.01,Likely,0.01,0.0,0.0,0.014,0.091
+70,ForecastBench,OpenAI,gpt-6.1-sol-pro-high-web-search,60.9,490,"[59.9, 61.9]",Yes,<0.01,Likely,0.01,0.0,0.0,0.014,0.091
+70,ForecastBench,OpenAI,gpt-6.1-sol-standard-max-web-search,60.9,490,"[59.8, 62.1]",Yes,<0.01,Likely,0.01,0.0,0.05,0.014,0.091
+70,ForecastBench,Meta,muse-ember-1.0-max-web-search-512k,60.9,441,"[59.9, 62.0]",Yes,<0.01,Likely,0.02,0.0,0.0,0.012,0.067
+83,Artificial Judgement,Artificial Judgement,aj-v1,60.8,8432,"[60.5, 61.1]",Yes,<0.001,Yes,<0.01,0.0,0.0,0.038,0.117
+83,ForecastBench,xAI,grok-4.6-xhigh-web-x-search,60.8,4693,"[60.3, 61.2]",Yes,<0.001,Yes,<0.01,0.0,0.0,0.02,0.104
+83,ForecastBench,OpenAI,gpt-4.5-preview-2025-02-27-scratchpad-with-freeze-values,60.8,2885,"[60.3, 61.2]",Yes,<0.001,Yes,<0.01,0.0,0.0,0.072,0.12
+83,ForecastBench,OpenAI,gpt-6-sol-standard-high-web-search,60.8,2550,"[60.2, 61.4]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.016,0.088
+83,ForecastBench,xAI,grok-4.7-low-web-x-search,60.8,1418,"[60.2, 61.5]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.013,0.068
+83,ForecastBench,xAI,grok-4.5-high-web-x-search,60.8,1229,"[60.2, 61.5]",Yes,<0.01,Yes,<0.01,0.0,0.0,0.024,0.108
 83,ForecastBench,OpenAI,gpt-6.1-terra-standard-low-web-search,60.8,928,"[60.1, 61.4]",Yes,<0.01,Likely,0.01,0.0,0.0,0.012,0.056
-83,Kerem Delikoyun,none,f5-live+llm,60.8,928,"[60.1, 61.6]",Yes,<0.01,Likely,0.02,0.0,0.0,0.013,0.057
-,yarrow,Agentese Labs,yarrow-router-v1-solo,60.8,739,"[60.4, 61.2]",Yes,<0.001,Likely,0.01,0.0,0.0,0.031,0.12
-,Gougu,OpenAI,Gougu GPT-6 Astra Category Evidence v3,60.8,637,"[59.9, 61.8]",Yes,<0.01,Likely,0.02,0.0,0.0,0.021,0.151
-,Anonymous 22,Anonymous 22,ant-batch-center,60.8,495,"[59.4, 62.2]",Yes,<0.01,Likely,0.04,0.0,0.05,0.02,0.066
-,Anonymous 40,Anonymous 40,ghost_4,60.8,490,"[59.6, 62.1]",Yes,<0.01,Likely,0.03,0.0,0.05,0.013,0.09
-83,ForecastBench,OpenAI,gpt-6.1-sol-pro-xhigh-web-search,60.8,490,"[59.7, 61.9]",Yes,<0.01,Likely,0.03,0.0,0.0,0.013,0.09
-,Anonymous 122,Anonymous 122,ensemble (Poly US-5),60.8,441,"[60.0, 61.5]",Yes,<0.01,Likely,0.02,0.0,0.0,0.011,0.066
-,Anonymous 124,Anonymous 124,ainvest-compass,60.8,441,"[60.2, 61.4]",Yes,<0.001,Likely,0.02,0.0,0.0,0.011,0.066
+83,Kerem Delikoyun,none,f5-live+llm,60.8,928,"[60.0, 61.5]",Yes,<0.001,Likely,0.01,0.0,0.0,0.013,0.057
+,yarrow,Agentese Labs,yarrow-router-v1-solo,60.8,739,"[60.4, 61.2]",Yes,<0.001,Yes,<0.01,0.0,0.0,0.031,0.12
+,Gougu,OpenAI,Gougu GPT-6 Astra Category Evidence v3,60.8,637,"[59.9, 61.7]",Yes,<0.01,Likely,0.02,0.0,0.0,0.021,0.151
+,Anonymous 22,Anonymous 22,ant-batch-center,60.8,495,"[59.4, 62.3]",Yes,<0.01,Likely,0.03,0.0,0.2,0.02,0.066
+,Anonymous 40,Anonymous 40,ghost_4,60.8,490,"[59.5, 62.0]",Yes,<0.01,Likely,0.03,0.0,0.0,0.013,0.09
+83,ForecastBench,OpenAI,gpt-6.1-sol-pro-xhigh-web-search,60.8,490,"[59.7, 61.9]",Yes,<0.01,Likely,0.02,0.0,0.0,0.013,0.09
+,Anonymous 122,Anonymous 122,ensemble (Poly US-5),60.8,441,"[60.0, 61.6]",Yes,<0.01,Likely,0.01,0.0,0.0,0.011,0.066
+,Anonymous 124,Anonymous 124,ainvest-compass,60.8,441,"[60.2, 61.4]",Yes,<0.001,Likely,0.01,0.0,0.0,0.011,0.066
 ,Cassi-AI,Cassi-AI,Cassi ensemble_2,60.7,2428,"[60.3, 61.2]",Yes,<0.001,Likely,0.01,0.0,0.0,0.046,0.109
 ,Cassi-AI,Cassi-AI,Cassi ensemble_2_crowdadj,60.7,2428,"[60.3, 61.2]",Yes,<0.001,Likely,0.01,0.0,0.0,0.046,0.109
-92,ForecastBench,OpenAI,gpt-6.1-sol-standard-high-web-search,60.7,1913,"[60.0, 61.3]",Yes,<0.001,Likely,0.02,0.0,0.0,0.014,0.067
-92,ForecastBench,Anthropic,claude-fable-5-max-web-search-code-execution-128k,60.7,1471,"[59.9, 61.4]",Yes,<0.001,Likely,0.02,0.0,0.0,0.029,0.116
-92,ForecastBench,OpenAI,gpt-6-astra-standard-low-web-search,60.7,1418,"[60.1, 61.3]",Yes,<0.001,Likely,0.02,0.0,0.0,0.012,0.067
-92,ForecastBench,OpenAI,gpt-6-sol-standard-xhigh-web-search,60.7,1418,"[59.9, 61.5]",Yes,<0.01,Likely,0.03,0.0,0.0,0.012,0.067
-92,ForecastBench,OpenAI,gpt-6.1-sol-pro-medium-web-search,60.7,1418,"[60.1, 61.3]",Yes,<0.001,Likely,0.02,0.0,0.0,0.012,0.067
-92,Gougu,OpenAI,Polaris v1,60.7,936,"[60.1, 61.3]",Yes,<0.001,Likely,0.02,0.0,0.0,0.015,0.066
-,Anonymous 22,Anonymous 22,gpt-5.6-sol-1,60.7,732,"[59.8, 61.6]",Yes,<0.01,Likely,0.02,0.0,0.0,0.028,0.113
-,Anonymous 24,Anonymous 24,model-2,60.7,732,"[59.9, 61.6]",Yes,<0.01,Likely,0.02,0.0,0.0,0.028,0.113
-,Gougu,Gougu,Gougu GPT-6 Astra Category Ensemble v3,60.7,637,"[59.8, 61.6]",Yes,<0.01,Likely,0.02,0.0,0.0,0.02,0.15
-,Anonymous 51,Anonymous 51,fc-v3-price,60.7,495,"[59.7, 61.7]",Yes,<0.001,Likely,0.03,0.0,0.0,0.019,0.066
-92,ForecastBench,Google DeepMind,gemini-4-argon-medium-web-search-32k,60.7,490,"[59.8, 61.6]",Yes,<0.01,Likely,0.02,0.0,0.0,0.012,0.089
-92,ForecastBench,OpenAI,gpt-6.2-astra-standard-medium-web-search,60.7,441,"[59.6, 61.9]",Yes,<0.01,Likely,0.04,0.0,0.0,0.011,0.065
-92,ForecastBench,OpenAI,gpt-6.2-sol-standard-medium-web-search,60.7,441,"[59.6, 61.8]",Yes,<0.01,Likely,0.04,0.0,0.0,0.01,0.065
-101,ForecastBench,Anthropic,claude-fable-5-1-medium-web-search-64k,60.6,2303,"[60.2, 61.1]",Yes,<0.001,Likely,0.02,0.0,0.0,0.02,0.118
-101,ForecastBench,OpenAI,gpt-5.6-sol-pro-max-web-search-code-execution-128k-cost-optimized,60.6,1471,"[59.8, 61.5]",Yes,<0.01,Likely,0.03,0.0,0.0,0.028,0.116
+92,ForecastBench,Anthropic,claude-fable-5-1-medium-web-search-64k,60.7,2303,"[60.2, 61.1]",Yes,<0.001,Likely,0.01,0.0,0.0,0.021,0.118
+92,ForecastBench,OpenAI,gpt-6.1-sol-standard-high-web-search,60.7,1913,"[60.0, 61.3]",Yes,<0.01,Likely,0.02,0.0,0.0,0.014,0.067
+92,ForecastBench,Anthropic,claude-fable-5-max-web-search-code-execution-128k,60.7,1471,"[60.0, 61.4]",Yes,<0.01,Likely,0.02,0.0,0.0,0.029,0.116
+92,ForecastBench,OpenAI,gpt-6-astra-standard-low-web-search,60.7,1418,"[60.1, 61.3]",Yes,<0.001,Likely,0.01,0.0,0.0,0.012,0.067
+92,ForecastBench,OpenAI,gpt-6-sol-standard-xhigh-web-search,60.7,1418,"[59.9, 61.5]",Yes,<0.01,Likely,0.02,0.0,0.0,0.012,0.067
+92,ForecastBench,OpenAI,gpt-6.1-sol-pro-medium-web-search,60.7,1418,"[60.1, 61.3]",Yes,<0.001,Likely,0.01,0.0,0.0,0.012,0.067
+92,Gougu,OpenAI,Polaris v1,60.7,936,"[60.1, 61.4]",Yes,<0.001,Likely,0.01,0.0,0.0,0.015,0.066
+,Anonymous 22,Anonymous 22,gpt-5.6-sol-1,60.7,732,"[59.9, 61.7]",Yes,<0.01,Likely,0.02,0.0,0.0,0.028,0.113
+,Anonymous 24,Anonymous 24,model-2,60.7,732,"[59.8, 61.6]",Yes,<0.01,Likely,0.02,0.0,0.0,0.028,0.113
+,Gougu,Gougu,Gougu GPT-6 Astra Category Ensemble v3,60.7,637,"[59.9, 61.6]",Yes,<0.01,Likely,0.02,0.0,0.0,0.02,0.151
+,Anonymous 51,Anonymous 51,fc-v3-price,60.7,495,"[59.7, 61.7]",Yes,<0.01,Likely,0.02,0.0,0.0,0.019,0.066
+92,ForecastBench,Google DeepMind,gemini-4-argon-medium-web-search-32k,60.7,490,"[59.8, 61.6]",Yes,<0.01,Likely,0.03,0.0,0.0,0.012,0.089
+92,ForecastBench,xAI,grok-4.7-high-web-x-search,60.7,490,"[59.2, 62.1]",Yes,<0.01,Likely,0.05,0.0,0.05,0.012,0.089
+,Anonymous 122,Anonymous 122,ensemble (Poly China-5),60.7,441,"[59.9, 61.5]",Yes,<0.01,Likely,0.02,0.0,0.0,0.01,0.065
+92,ForecastBench,OpenAI,gpt-6.2-astra-standard-medium-web-search,60.7,441,"[59.6, 61.9]",Yes,<0.01,Likely,0.03,0.0,0.0,0.011,0.065
+92,ForecastBench,OpenAI,gpt-6.2-sol-standard-medium-web-search,60.7,441,"[59.6, 61.8]",Yes,<0.01,Likely,0.03,0.0,0.0,0.01,0.065
+103,ForecastBench,OpenAI,gpt-5.6-sol-pro-max-web-search-code-execution-128k-cost-optimized,60.6,1471,"[59.8, 61.5]",Yes,<0.01,Likely,0.03,0.0,0.0,0.028,0.116
 ,yarrow,Agentese Labs,yarrow-router-v1,60.6,1462,"[59.9, 61.4]",Yes,<0.001,Likely,0.02,0.0,0.0,0.022,0.109
-101,ForecastBench,OpenAI,gpt-6.1-sol-standard-xhigh-web-search,60.6,1418,"[59.7, 61.4]",Yes,<0.01,Likely,0.03,0.0,0.0,0.011,0.066
-101,ForecastBench,Anthropic,claude-opus-5-5-medium-web-search-128k,60.6,931,"[60.0, 61.2]",Yes,<0.001,Likely,0.03,0.0,0.0,0.011,0.077
-,Google Cloud,Google Cloud,NanoForecaster_B,60.6,739,"[59.5, 61.6]",Yes,<0.01,Likely,0.04,0.0,0.0,0.029,0.119
-,Anonymous 22,Anonymous 22,gpt-5.6-sol-0,60.6,732,"[59.8, 61.4]",Yes,<0.001,Likely,0.03,0.0,0.0,0.026,0.112
-,Google DeepMind,Google DeepMind,denim-shears,60.6,726,"[59.0, 62.2]",Yes,<0.01,Likely,0.07,0.0,0.35,0.035,0.112
-,Anonymous 37,Anonymous 37,ensemble,60.6,495,"[59.8, 61.4]",Yes,<0.001,Likely,0.03,0.0,0.0,0.019,0.065
-,Anonymous 59,Anonymous 59,Anonymous 59-3,60.6,490,"[59.5, 61.8]",Yes,<0.01,Likely,0.04,0.0,0.05,0.012,0.089
-101,Anthral Labs,Ensemble,anthral-2026-10-25,60.6,490,"[59.9, 61.3]",Yes,<0.01,Likely,0.03,0.0,0.0,0.012,0.088
-101,Anthral Labs,Ensemble,anthral-2026-10-25-cq,60.6,490,"[59.9, 61.3]",Yes,<0.01,Likely,0.03,0.0,0.0,0.012,0.088
-101,Cassi-AI,Cassi-AI,Cassi-2026-10-25,60.6,490,"[60.0, 61.3]",Yes,<0.001,Likely,0.02,0.0,0.0,0.012,0.088
-101,ForecastBench,OpenAI,gpt-6-sol-standard-max-web-search,60.6,490,"[59.4, 61.8]",Yes,<0.001,Likely,0.05,0.0,0.0,0.011,0.088
-101,ForecastBench,xAI,grok-4.7-high-web-x-search,60.6,490,"[59.1, 62.1]",Yes,<0.01,Likely,0.06,0.0,0.05,0.012,0.089
-,Anonymous 32,Anonymous 32,Elijah Newshaw TS 0.4 (Astra),60.6,487,"[59.6, 61.6]",Yes,<0.001,Likely,0.04,0.0,0.0,0.012,0.046
-101,Kerem Delikoyun,none,f5-live+llm+news@2026-11-08,60.6,487,"[59.7, 61.6]",Yes,<0.01,Likely,0.03,0.0,0.0,0.013,0.047
-101,Kerem Delikoyun,none,f5-live+llm@2026-11-08,60.6,487,"[59.7, 61.6]",Yes,<0.01,Likely,0.03,0.0,0.0,0.013,0.047
-,Anonymous 122,Anonymous 122,ensemble (Poly China-5),60.6,441,"[59.9, 61.4]",Yes,<0.001,Likely,0.03,0.0,0.0,0.01,0.065
-,Anonymous 42,Anonymous 42,harness-v3.0 (qavg K.001 P.001 logit yld dn Yes.7 dw6f8e),60.6,441,"[59.4, 61.8]",Yes,<0.01,Likely,0.04,0.0,0.0,0.009,0.064
-101,garcia42,garcia42,T&R,60.6,441,"[60.0, 61.1]",Yes,<0.001,Likely,0.03,0.0,0.0,0.009,0.064
-113,ForecastBench,Anthropic,claude-fable-5-high-web-search-code-execution-128k,60.5,1471,"[59.9, 61.2]",Yes,<0.001,Likely,0.03,0.0,0.0,0.028,0.115
-113,ForecastBench,OpenAI,gpt-6-sol-standard-medium-web-search,60.5,1418,"[59.8, 61.2]",Yes,<0.001,Likely,0.04,0.0,0.0,0.011,0.066
+103,ForecastBench,OpenAI,gpt-6.1-sol-standard-xhigh-web-search,60.6,1418,"[59.8, 61.4]",Yes,<0.001,Likely,0.03,0.0,0.0,0.011,0.066
+103,ForecastBench,Anthropic,claude-opus-5-5-medium-web-search-128k,60.6,931,"[60.0, 61.2]",Yes,<0.01,Likely,0.02,0.0,0.0,0.011,0.077
+,Google Cloud,Google Cloud,NanoForecaster_B,60.6,739,"[59.6, 61.6]",Yes,<0.01,Likely,0.03,0.0,0.0,0.029,0.119
+,Anonymous 22,Anonymous 22,gpt-5.6-sol-0,60.6,732,"[59.7, 61.4]",Yes,<0.01,Likely,0.03,0.0,0.0,0.026,0.112
+,Google DeepMind,Google DeepMind,denim-shears,60.6,726,"[59.0, 62.1]",Yes,<0.01,Likely,0.07,0.0,0.05,0.035,0.112
+,Anonymous 37,Anonymous 37,ensemble,60.6,495,"[59.9, 61.5]",Yes,<0.001,Likely,0.02,0.0,0.0,0.019,0.065
+,Anonymous 59,Anonymous 59,Anonymous 59-3,60.6,490,"[59.5, 61.9]",Yes,<0.01,Likely,0.04,0.0,0.0,0.012,0.089
+103,Anthral Labs,Ensemble,anthral-2026-10-25,60.6,490,"[59.9, 61.3]",Yes,<0.01,Likely,0.02,0.0,0.0,0.012,0.088
+103,Anthral Labs,Ensemble,anthral-2026-10-25-cq,60.6,490,"[59.9, 61.3]",Yes,<0.01,Likely,0.02,0.0,0.0,0.012,0.088
+103,Cassi-AI,Cassi-AI,Cassi-2026-10-25,60.6,490,"[60.0, 61.3]",Yes,<0.001,Likely,0.02,0.0,0.0,0.012,0.088
+103,ForecastBench,OpenAI,gpt-6-sol-standard-max-web-search,60.6,490,"[59.4, 61.8]",Yes,<0.01,Likely,0.04,0.0,0.0,0.011,0.088
+,Anonymous 32,Anonymous 32,Elijah Newshaw TS 0.4 (Astra),60.6,487,"[59.6, 61.6]",Yes,<0.001,Likely,0.03,0.0,0.0,0.012,0.046
+103,Kerem Delikoyun,none,f5-live+llm+news@2026-11-08,60.6,487,"[59.7, 61.6]",Yes,<0.001,Likely,0.03,0.0,0.0,0.013,0.047
+103,Kerem Delikoyun,none,f5-live+llm@2026-11-08,60.6,487,"[59.7, 61.6]",Yes,<0.001,Likely,0.03,0.0,0.0,0.013,0.047
+,Anonymous 42,Anonymous 42,harness-v3.0 (qavg K.001 P.001 logit yld dn Yes.7 dw6f8e),60.6,441,"[59.3, 61.8]",Yes,<0.01,Likely,0.04,0.0,0.0,0.009,0.064
+103,garcia42,garcia42,T&R,60.6,441,"[60.0, 61.1]",Yes,<0.001,Likely,0.02,0.0,0.0,0.009,0.064
+113,ForecastBench,Anthropic,claude-fable-5-high-web-search-code-execution-128k,60.5,1471,"[59.9, 61.2]",Yes,<0.01,Likely,0.02,0.0,0.0,0.028,0.115
+113,ForecastBench,OpenAI,gpt-6-sol-standard-medium-web-search,60.5,1418,"[59.8, 61.2]",Yes,<0.001,Likely,0.03,0.0,0.0,0.011,0.066
 113,ForecastBench,Meta,muse-wonder-1.0-high-web-search-128k,60.5,931,"[59.8, 61.2]",Yes,<0.001,Likely,0.04,0.0,0.0,0.01,0.076
-113,ForecastBench,OpenAI,gpt-6.1-terra-standard-high-web-search,60.5,928,"[59.8, 61.2]",Yes,<0.01,Likely,0.03,0.0,0.0,0.01,0.054
-,Anonymous 16,Anonymous 16,Meridian-1,60.5,736,"[59.5, 61.5]",Yes,<0.001,Likely,0.05,0.0,0.0,0.034,0.13
-,Ryso AI,Ryso AI,Linen,60.5,681,"[59.6, 61.4]",Yes,<0.01,Likely,0.04,0.0,0.0,0.027,0.145
+113,ForecastBench,OpenAI,gpt-6.1-terra-standard-high-web-search,60.5,928,"[59.8, 61.2]",Yes,<0.001,Likely,0.03,0.0,0.0,0.01,0.054
+,Anonymous 16,Anonymous 16,Meridian-1,60.5,736,"[59.4, 61.5]",Yes,<0.01,Likely,0.04,0.0,0.0,0.034,0.13
+,Ryso AI,Ryso AI,Linen,60.5,681,"[59.6, 61.4]",Yes,<0.01,Likely,0.03,0.0,0.0,0.027,0.145
 ,Anonymous 40,Anonymous 40,ghost_1,60.5,495,"[59.3, 61.7]",Yes,<0.01,Likely,0.06,0.0,0.0,0.018,0.064
-,Anonymous 59,Anonymous 59,Anonymous 59-1,60.5,490,"[59.1, 61.9]",Yes,<0.01,Likely,0.06,0.0,0.05,0.011,0.087
-113,ForecastBench,OpenAI,gpt-6-astra-pro-low-web-search,60.5,490,"[59.7, 61.3]",Yes,<0.001,Likely,0.04,0.0,0.0,0.011,0.088
-113,ForecastBench,OpenAI,gpt-6-astra-standard-xhigh-web-search,60.5,490,"[59.5, 61.5]",Yes,<0.001,Likely,0.04,0.0,0.0,0.011,0.087
-,Kerem Delikoyun,none,f5-live+llm-1,60.5,490,"[59.5, 61.4]",Yes,<0.001,Likely,0.05,0.0,0.0,0.011,0.087
-,Anonymous 32,Anonymous 32,Elijah Newshaw 0.4,60.5,487,"[59.5, 61.4]",Yes,<0.001,Likely,0.05,0.0,0.0,0.011,0.046
-119,ForecastBench,OpenAI,gpt-5-2025-08-07,60.4,3831,"[60.1, 60.8]",Yes,<0.001,Likely,0.03,0.0,0.0,0.052,0.107
-119,Vaticinus,Vaticinus,vaticinus-3.0,60.4,2882,"[60.0, 60.9]",Yes,<0.001,Likely,0.03,0.0,0.0,0.024,0.119
-119,Vaticinus,Vaticinus,vaticinus-3.0-raw,60.4,2882,"[60.0, 60.9]",Yes,<0.001,Likely,0.03,0.0,0.0,0.024,0.119
-119,ForecastBench,Google DeepMind,gemini-3.1-pro-preview-high-web-search,60.4,1952,"[59.7, 61.1]",Yes,<0.001,Likely,0.04,0.0,0.0,0.027,0.111
-119,ForecastBench,OpenAI,gpt-6-luna-standard-max-web-search,60.4,1418,"[59.5, 61.2]",Yes,<0.001,Likely,0.05,0.0,0.0,0.009,0.065
-119,ForecastBench,Anthropic,claude-opus-4-20250514-scratchpad-with-freeze-values,60.4,1415,"[59.8, 61.0]",Yes,<0.001,Likely,0.04,0.0,0.0,0.08,0.111
-,Google DeepMind,Google DeepMind,plastic-cactus,60.4,979,"[59.1, 61.8]",Yes,<0.01,Likely,0.07,0.0,0.0,0.047,0.13
-119,garcia42,Anthropic,T&R,60.4,977,"[59.9, 60.9]",Yes,<0.001,Likely,0.04,0.0,0.0,0.01,0.066
-,Google Cloud,Google Cloud,NanoForecaster_A,60.4,739,"[59.3, 61.4]",Yes,<0.01,Likely,0.06,0.0,0.0,0.028,0.117
+,Anonymous 59,Anonymous 59,Anonymous 59-1,60.5,490,"[59.2, 61.9]",Yes,<0.01,Likely,0.05,0.0,0.0,0.011,0.087
+113,ForecastBench,OpenAI,gpt-5.6-sol-standard-xhigh-web-search,60.5,490,"[58.8, 62.2]",Yes,<0.01,Likely,0.08,0.0,0.2,0.01,0.087
+113,ForecastBench,OpenAI,gpt-6-astra-pro-low-web-search,60.5,490,"[59.7, 61.4]",Yes,<0.01,Likely,0.03,0.0,0.0,0.011,0.088
+113,ForecastBench,OpenAI,gpt-6-astra-standard-xhigh-web-search,60.5,490,"[59.5, 61.5]",Yes,<0.01,Likely,0.04,0.0,0.0,0.011,0.087
+,Kerem Delikoyun,none,f5-live+llm-1,60.5,490,"[59.5, 61.4]",Yes,<0.01,Likely,0.04,0.0,0.0,0.011,0.087
+,Anonymous 32,Anonymous 32,Elijah Newshaw 0.4,60.5,487,"[59.5, 61.5]",Yes,<0.01,Likely,0.05,0.0,0.0,0.011,0.046
+113,Owen Carlsen,Anthropic,claude-opus-5-5 (platt),60.5,487,"[59.7, 61.1]",Yes,<0.001,Likely,0.04,0.0,0.0,0.011,0.045
+121,ForecastBench,OpenAI,gpt-5-2025-08-07,60.4,3831,"[60.1, 60.8]",Yes,<0.001,Likely,0.03,0.0,0.0,0.052,0.107
+121,Vaticinus,Vaticinus,vaticinus-3.0,60.4,2882,"[60.0, 60.9]",Yes,<0.001,Likely,0.03,0.0,0.0,0.024,0.119
+121,Vaticinus,Vaticinus,vaticinus-3.0-raw,60.4,2882,"[60.0, 60.9]",Yes,<0.001,Likely,0.03,0.0,0.0,0.024,0.119
+121,ForecastBench,Google DeepMind,gemini-3.1-pro-preview-high-web-search,60.4,1952,"[59.7, 61.2]",Yes,<0.01,Likely,0.04,0.0,0.0,0.027,0.111
+121,ForecastBench,OpenAI,gpt-6-luna-standard-max-web-search,60.4,1418,"[59.6, 61.2]",Yes,<0.001,Likely,0.04,0.0,0.0,0.009,0.065
+121,ForecastBench,Anthropic,claude-opus-4-20250514-scratchpad-with-freeze-values,60.4,1415,"[59.7, 61.0]",Yes,<0.001,Likely,0.03,0.0,0.0,0.08,0.111
+,Google DeepMind,Google DeepMind,plastic-cactus,60.4,979,"[59.0, 61.8]",Yes,<0.01,Likely,0.07,0.0,0.0,0.047,0.13
+121,garcia42,Anthropic,T&R,60.4,977,"[59.9, 60.9]",Yes,<0.001,Likely,0.03,0.0,0.0,0.01,0.066
+121,Owen Carlsen,Anthropic,claude-opus-5-5 (raw),60.4,928,"[59.8, 60.9]",Yes,<0.001,Likely,0.04,0.0,0.0,0.009,0.053
+,Google Cloud,Google Cloud,NanoForecaster_A,60.4,739,"[59.4, 61.3]",Yes,<0.01,Likely,0.05,0.0,0.0,0.028,0.117
 ,Anonymous 9,Anonymous 9,auric-llm-2026-07-19,60.4,736,"[59.5, 61.2]",Yes,<0.001,Likely,0.05,0.0,0.0,0.033,0.129
-119,ForecastBench,Anthropic,claude-opus-4-8-adaptive-thinking-max-web-search-128k,60.4,490,"[59.4, 61.3]",Yes,<0.001,Likely,0.06,0.0,0.0,0.01,0.087
-119,ForecastBench,Anthropic,claude-sonnet-5-high-web-search-128k,60.4,490,"[59.3, 61.4]",Yes,<0.001,Likely,0.06,0.0,0.0,0.01,0.087
-119,ForecastBench,Google DeepMind,gemini-4-argon-low-web-search-32k,60.4,490,"[59.6, 61.3]",Yes,<0.001,Likely,0.04,0.0,0.0,0.01,0.087
-119,ForecastBench,OpenAI,gpt-5.6-sol-standard-xhigh-web-search,60.4,490,"[58.8, 62.2]",Yes,<0.01,Likely,0.09,0.0,0.3,0.01,0.087
-,Kerem Delikoyun,none,f5-live+llm+news,60.4,490,"[59.4, 61.4]",Yes,<0.001,Likely,0.05,0.0,0.0,0.01,0.087
-,Kerem Delikoyun,none,f5-live+llm-2,60.4,490,"[59.4, 61.4]",Yes,<0.001,Likely,0.05,0.0,0.0,0.01,0.087
-119,Owen Carlsen,Anthropic,claude-opus-5-5 (platt),60.4,487,"[59.7, 61.1]",Yes,<0.001,Likely,0.04,0.0,0.0,0.011,0.045
+121,Advance Copy,Advance Copy,Helicon Sonnet 4.6 v1,60.4,495,"[59.6, 61.1]",Yes,<0.001,Likely,0.04,0.0,0.0,0.016,0.063
+121,ForecastBench,Anthropic,claude-opus-4-8-adaptive-thinking-max-web-search-128k,60.4,490,"[59.4, 61.3]",Yes,<0.01,Likely,0.06,0.0,0.0,0.01,0.087
+121,ForecastBench,Anthropic,claude-sonnet-5-high-web-search-128k,60.4,490,"[59.4, 61.3]",Yes,<0.001,Likely,0.05,0.0,0.0,0.01,0.087
+121,ForecastBench,Google DeepMind,gemini-4-argon-low-web-search-32k,60.4,490,"[59.6, 61.3]",Yes,<0.01,Likely,0.04,0.0,0.0,0.01,0.087
+,Kerem Delikoyun,none,f5-live+llm+news,60.4,490,"[59.5, 61.4]",Yes,<0.01,Likely,0.05,0.0,0.0,0.01,0.087
+,Kerem Delikoyun,none,f5-live+llm-2,60.4,490,"[59.5, 61.4]",Yes,<0.01,Likely,0.05,0.0,0.0,0.01,0.087
 ,Anonymous 106,Anonymous 106,claude-opus-5-5 (platt),60.4,441,"[59.6, 61.1]",Yes,<0.001,Likely,0.05,0.0,0.0,0.008,0.063
-131,ForecastBench,OpenAI,o4-mini-2025-04-16,60.3,5633,"[59.9, 60.7]",Yes,<0.001,Likely,0.04,0.0,0.0,0.073,0.117
-131,ForecastBench,OpenAI,gpt-5.6-sol-standard-medium-web-search-code-execution,60.3,5432,"[59.8, 60.8]",Yes,<0.001,Likely,0.05,0.0,0.0,0.018,0.102
-,Kerem Delikoyun,Anthropic,claude-fable-5,60.3,2201,"[59.7, 60.8]",Yes,<0.001,Likely,0.04,0.0,0.0,0.021,0.109
-131,ForecastBench,Anthropic,claude-sonnet-5-5-high-web-search-128k,60.3,1913,"[59.8, 60.7]",Yes,<0.001,Likely,0.05,0.0,0.0,0.011,0.064
-131,Elementary Deduction,Elementary Deduction,Apollo,60.3,1808,"[59.5, 61.0]",Yes,<0.001,Likely,0.06,0.0,0.0,0.018,0.129
-,Anonymous 47,Anonymous 47,ensemble,60.3,1472,"[59.6, 61.0]",Yes,<0.001,Likely,0.06,0.0,0.0,0.012,0.064
-131,ForecastBench,OpenAI,gpt-5.6-sol-standard-max-web-search-code-execution-128k,60.3,1471,"[59.4, 61.2]",Yes,<0.001,Likely,0.06,0.0,0.0,0.025,0.113
-131,ForecastBench,Google DeepMind,gemini-2.5-flash-preview-04-17-scratchpad-with-freeze-values,60.3,1467,"[59.5, 61.2]",Yes,<0.01,Likely,0.05,0.0,0.0,0.054,0.109
-131,ForecastBench,OpenAI,gpt-6.1-sol-standard-medium-web-search,60.3,1418,"[59.6, 60.9]",Yes,<0.001,Likely,0.06,0.0,0.0,0.009,0.064
-131,Owen Carlsen,Anthropic,claude-opus-5-5 (raw),60.3,928,"[59.8, 60.9]",Yes,<0.001,Likely,0.04,0.0,0.0,0.009,0.053
-,yarrow,Agentese Labs,yarrow-ensemble-v1,60.3,739,"[59.9, 60.7]",Yes,<0.001,Likely,0.05,0.0,0.0,0.027,0.116
-,yarrow,Agentese Labs,yarrow-hybrid-v1,60.3,739,"[59.9, 60.7]",Yes,<0.001,Likely,0.05,0.0,0.0,0.027,0.116
-131,Advance Copy,Advance Copy,Helicon Sonnet 4.6 v1,60.3,495,"[59.5, 61.2]",Yes,<0.001,Likely,0.05,0.0,0.0,0.016,0.063
-,Anonymous 62,Anonymous 62,loopy laplace,60.3,490,"[59.1, 61.4]",Yes,<0.001,Likely,0.08,0.0,0.0,0.009,0.086
-131,ForecastBench,Anthropic,claude-sonnet-5-5-xhigh-web-search-128k,60.3,490,"[59.6, 61.1]",Yes,<0.001,Likely,0.05,0.0,0.0,0.009,0.086
-131,ForecastBench,OpenAI,gpt-5.6-sol-standard-max-web-search,60.3,490,"[58.8, 62.0]",Yes,<0.01,Likely,0.10,0.0,0.0,0.009,0.086
-131,ForecastBench,OpenAI,gpt-6-astra-pro-medium-web-search,60.3,490,"[59.4, 61.2]",Yes,<0.001,Likely,0.07,0.0,0.0,0.009,0.086
-131,Ryso AI,Ryso AI,RSO-F ST Marlin,60.3,490,"[59.2, 61.4]",Yes,<0.001,Likely,0.07,0.0,0.0,0.009,0.086
-131,yarrow,Agentese Labs,Yarrow Shaomai,60.3,490,"[59.2, 61.5]",Yes,<0.01,Likely,0.06,0.0,0.0,0.01,0.086
-,Anonymous 154,Anonymous 154,ensemble v1,60.3,441,"[59.1, 61.4]",Yes,<0.01,Likely,0.08,0.0,0.0,0.007,0.062
-,Anonymous 154,Anonymous 154,stats baseline v1,60.3,441,"[59.1, 61.4]",Yes,<0.01,Likely,0.08,0.0,0.0,0.007,0.062
-145,Cenva Intelligence,Cenva Intelligence,norma-experimental-v2,60.2,1462,"[59.4, 61.0]",Yes,<0.001,Likely,0.07,0.0,0.0,0.018,0.106
-145,ForecastBench,Anthropic,claude-haiku-5-5-medium-web-search-128k,60.2,1418,"[59.7, 60.7]",Yes,<0.001,Likely,0.06,0.0,0.0,0.008,0.063
-,Lightning Rod Labs,Lightning Rod Labs,Foresight-32B,60.2,1208,"[59.4, 60.9]",Yes,<0.001,Likely,0.08,0.0,0.0,0.04,0.119
-,CortexAlpha,OpenAI,CortexAlpha v2 (GPT-6 Sol Medium / Luna Medium),60.2,1132,"[59.7, 60.8]",Yes,<0.001,Likely,0.05,0.0,0.0,0.016,0.109
-,Google DeepMind,Google DeepMind,red-lizard,60.2,951,"[59.4, 61.0]",Yes,<0.001,Likely,0.08,0.0,0.0,0.05,0.128
-,Anonymous 20,Anonymous 20,statistical-v1,60.2,739,"[59.1, 61.2]",Yes,<0.01,Likely,0.09,0.0,0.0,0.026,0.115
-,Torchcast AI,Torchcast AI,spike-dog-nano,60.2,732,"[59.2, 61.2]",Yes,<0.001,Likely,0.08,0.0,0.0,0.023,0.109
-,Anonymous 31,Qwen,qwen36_base,60.2,730,"[59.0, 61.3]",Yes,<0.001,Likely,0.09,0.0,0.0,0.013,0.102
-145,Google Cloud,Google Cloud,NanoForecaster-MTV-0913,60.2,681,"[59.4, 61.0]",Yes,<0.001,Likely,0.07,0.0,0.0,0.025,0.143
-,Ryso AI,Ryso AI,Apex,60.2,681,"[59.3, 61.1]",Yes,<0.01,Likely,0.08,0.0,0.0,0.025,0.143
-,Gougu,OpenAI,Gougu GPT-6 Astra Category Base-Rate v3,60.2,637,"[59.2, 61.1]",Yes,<0.001,Likely,0.09,0.0,0.0,0.016,0.146
-145,Advance Copy,Advance Copy,Helicon Opus 5 v1,60.2,495,"[59.3, 60.9]",Yes,<0.001,Likely,0.08,0.0,0.0,0.015,0.061
-145,CortexAlpha,OpenAI,Meridian,60.2,490,"[59.5, 61.0]",Yes,<0.001,Likely,0.07,0.0,0.0,0.009,0.085
-145,ForecastBench,Anthropic,claude-fable-5-1-low-web-search-64k,60.2,490,"[59.5, 60.9]",Yes,<0.001,Likely,0.06,0.0,0.0,0.009,0.085
-145,ForecastBench,Anthropic,claude-sonnet-5-xhigh-web-search-128k,60.2,490,"[59.1, 61.4]",Yes,<0.001,Likely,0.10,0.0,0.0,0.008,0.085
-145,Owen Carlsen,Anthropic,claude-opus-5-5 (control),60.2,487,"[59.5, 61.0]",Yes,<0.001,Likely,0.07,0.0,0.0,0.009,0.043
+133,ForecastBench,OpenAI,o4-mini-2025-04-16,60.3,5633,"[59.9, 60.7]",Yes,<0.001,Likely,0.04,0.0,0.0,0.073,0.117
+133,ForecastBench,OpenAI,gpt-5.6-sol-standard-medium-web-search-code-execution,60.3,5432,"[59.8, 60.8]",Yes,<0.001,Likely,0.04,0.0,0.0,0.018,0.102
+,Kerem Delikoyun,Anthropic,claude-fable-5,60.3,2201,"[59.7, 60.8]",Yes,<0.001,Likely,0.05,0.0,0.0,0.021,0.109
+133,ForecastBench,Anthropic,claude-sonnet-5-5-high-web-search-128k,60.3,1913,"[59.9, 60.7]",Yes,<0.001,Likely,0.04,0.0,0.0,0.011,0.064
+,Anonymous 47,Anonymous 47,ensemble,60.3,1472,"[59.6, 61.0]",Yes,<0.001,Likely,0.05,0.0,0.0,0.012,0.064
+133,ForecastBench,OpenAI,gpt-5.6-sol-standard-max-web-search-code-execution-128k,60.3,1471,"[59.4, 61.2]",Yes,<0.001,Likely,0.06,0.0,0.0,0.025,0.113
+133,ForecastBench,Google DeepMind,gemini-2.5-flash-preview-04-17-scratchpad-with-freeze-values,60.3,1467,"[59.5, 61.1]",Yes,<0.001,Likely,0.05,0.0,0.0,0.054,0.109
+133,ForecastBench,OpenAI,gpt-6.1-sol-standard-medium-web-search,60.3,1418,"[59.7, 60.9]",Yes,<0.001,Likely,0.06,0.0,0.0,0.009,0.064
+,yarrow,Agentese Labs,yarrow-ensemble-v1,60.3,739,"[59.9, 60.6]",Yes,<0.001,Likely,0.04,0.0,0.0,0.027,0.116
+,yarrow,Agentese Labs,yarrow-hybrid-v1,60.3,739,"[59.9, 60.6]",Yes,<0.001,Likely,0.04,0.0,0.0,0.027,0.116
+,Anonymous 62,Anonymous 62,loopy laplace,60.3,490,"[59.2, 61.5]",Yes,<0.01,Likely,0.08,0.0,0.0,0.009,0.086
+133,ForecastBench,Anthropic,claude-sonnet-5-5-xhigh-web-search-128k,60.3,490,"[59.5, 61.0]",Yes,<0.001,Likely,0.06,0.0,0.0,0.009,0.086
+133,ForecastBench,OpenAI,gpt-5.6-sol-standard-max-web-search,60.3,490,"[58.8, 61.9]",Yes,<0.01,Likely,0.09,0.0,0.05,0.009,0.086
+133,ForecastBench,OpenAI,gpt-6-astra-pro-medium-web-search,60.3,490,"[59.4, 61.2]",Yes,<0.01,Likely,0.06,0.0,0.0,0.009,0.086
+133,Ryso AI,Ryso AI,RSO-F ST Marlin,60.3,490,"[59.2, 61.4]",Yes,<0.01,Likely,0.07,0.0,0.0,0.009,0.086
+133,yarrow,Agentese Labs,Yarrow Shaomai,60.3,490,"[59.2, 61.5]",Yes,<0.01,Likely,0.07,0.0,0.0,0.01,0.086
+,Anonymous 154,Anonymous 154,ensemble v1,60.3,441,"[59.1, 61.5]",Yes,<0.001,Likely,0.08,0.0,0.0,0.007,0.062
+,Anonymous 154,Anonymous 154,stats baseline v1,60.3,441,"[59.1, 61.5]",Yes,<0.001,Likely,0.08,0.0,0.0,0.007,0.062
+144,Elementary Deduction,Elementary Deduction,Apollo,60.2,1808,"[59.5, 61.0]",Yes,<0.001,Likely,0.06,0.0,0.0,0.018,0.129
+144,Cenva Intelligence,Cenva Intelligence,norma-experimental-v2,60.2,1462,"[59.4, 61.0]",Yes,<0.001,Likely,0.06,0.0,0.0,0.018,0.106
+144,ForecastBench,Anthropic,claude-haiku-5-5-medium-web-search-128k,60.2,1418,"[59.7, 60.7]",Yes,<0.001,Likely,0.06,0.0,0.0,0.008,0.063
+,Lightning Rod Labs,Lightning Rod Labs,Foresight-32B,60.2,1208,"[59.4, 61.0]",Yes,<0.001,Likely,0.08,0.0,0.0,0.04,0.119
+,CortexAlpha,OpenAI,CortexAlpha v2 (GPT-6 Sol Medium / Luna Medium),60.2,1132,"[59.7, 60.8]",Yes,<0.001,Likely,0.06,0.0,0.0,0.016,0.109
+,Google DeepMind,Google DeepMind,red-lizard,60.2,951,"[59.4, 61.0]",Yes,<0.001,Likely,0.07,0.0,0.0,0.05,0.128
+,Anonymous 20,Anonymous 20,statistical-v1,60.2,739,"[59.1, 61.3]",Yes,<0.01,Likely,0.08,0.0,0.0,0.026,0.115
+,Torchcast AI,Torchcast AI,spike-dog-nano,60.2,732,"[59.2, 61.2]",Yes,<0.001,Likely,0.07,0.0,0.0,0.023,0.109
+,Anonymous 31,Qwen,qwen36_base,60.2,730,"[59.1, 61.3]",Yes,<0.001,Likely,0.10,0.0,0.0,0.013,0.102
+144,Google Cloud,Google Cloud,NanoForecaster-MTV-0913,60.2,681,"[59.4, 61.1]",Yes,<0.001,Likely,0.07,0.0,0.0,0.025,0.143
+,Ryso AI,Ryso AI,Apex,60.2,681,"[59.3, 61.1]",Yes,<0.001,Likely,0.07,0.0,0.0,0.025,0.143
+,Gougu,OpenAI,Gougu GPT-6 Astra Category Base-Rate v3,60.2,637,"[59.4, 61.1]",Yes,<0.01,Likely,0.06,0.0,0.0,0.016,0.147
+144,Advance Copy,Advance Copy,Helicon Opus 5 v1,60.2,495,"[59.4, 61.0]",Yes,<0.001,Likely,0.07,0.0,0.0,0.015,0.061
+144,CortexAlpha,OpenAI,Meridian,60.2,490,"[59.5, 61.1]",Yes,<0.001,Likely,0.06,0.0,0.0,0.009,0.085
+144,ForecastBench,Anthropic,claude-fable-5-1-low-web-search-64k,60.2,490,"[59.5, 60.9]",Yes,<0.001,Likely,0.06,0.0,0.0,0.009,0.085
+144,ForecastBench,Anthropic,claude-sonnet-5-xhigh-web-search-128k,60.2,490,"[59.0, 61.4]",Yes,<0.01,Likely,0.09,0.0,0.0,0.008,0.085
+144,Owen Carlsen,Anthropic,claude-opus-5-5 (control),60.2,487,"[59.4, 61.0]",Yes,<0.001,Likely,0.07,0.0,0.0,0.009,0.043
 ,Anonymous 131,Anonymous 131,beacon,60.2,441,"[59.0, 61.4]",Yes,<0.01,Likely,0.09,0.0,0.0,0.006,0.061
 ,Anonymous 131,Anonymous 131,beacon-ctl,60.2,441,"[59.0, 61.4]",Yes,<0.01,Likely,0.09,0.0,0.0,0.006,0.061
-153,ForecastBench,OpenAI,o4-mini-2025-04-16-scratchpad-with-freeze-values,60.1,5633,"[59.7, 60.5]",Yes,<0.001,Likely,0.08,0.0,0.0,0.071,0.115
-153,ForecastBench,Anthropic,claude-haiku-5-5-high-web-search-128k,60.1,1913,"[59.6, 60.6]",Yes,<0.001,Likely,0.07,0.0,0.0,0.009,0.062
-153,ForecastBench,Google DeepMind,gemini-2.5-flash-preview-04-17,60.1,1467,"[59.3, 61.1]",Yes,<0.001,Likely,0.07,0.0,0.0,0.053,0.108
+153,ForecastBench,OpenAI,o4-mini-2025-04-16-scratchpad-with-freeze-values,60.1,5633,"[59.7, 60.5]",Yes,<0.001,Likely,0.06,0.0,0.0,0.071,0.115
+153,ForecastBench,Anthropic,claude-haiku-5-5-high-web-search-128k,60.1,1913,"[59.7, 60.6]",Yes,<0.001,Likely,0.07,0.0,0.0,0.009,0.062
+153,ForecastBench,Google DeepMind,gemini-2.5-flash-preview-04-17,60.1,1467,"[59.2, 61.0]",Yes,<0.001,Likely,0.08,0.0,0.0,0.053,0.108
 153,ForecastBench,Anthropic,claude-sonnet-5-5-medium-web-search-128k,60.1,1418,"[59.6, 60.5]",Yes,<0.001,Likely,0.07,0.0,0.0,0.007,0.062
-153,ForecastBench,OpenAI,gpt-5.6-terra-standard-medium-web-search,60.1,1418,"[59.4, 60.7]",Yes,<0.001,Likely,0.09,0.0,0.0,0.007,0.062
+153,ForecastBench,OpenAI,gpt-5.6-terra-standard-medium-web-search,60.1,1418,"[59.4, 60.7]",Yes,<0.001,Likely,0.08,0.0,0.0,0.007,0.062
+,Yhat Labs,Yhat Labs,trikal,60.1,1132,"[59.4, 60.7]",Yes,<0.001,Likely,0.09,0.0,0.0,0.015,0.108
 153,LiveFuture,LiveFuture,ensemble (AI set 2),60.1,985,"[59.6, 60.6]",Yes,<0.001,Likely,0.07,0.0,0.0,0.011,0.073
 153,LiveFuture,LiveFuture,ensemble (AI set 3: Question blend),60.1,985,"[59.7, 60.6]",Yes,<0.001,Likely,0.07,0.0,0.0,0.011,0.073
 153,ForecastBench,OpenAI,gpt-6.1-terra-standard-medium-web-search,60.1,928,"[59.4, 60.7]",Yes,<0.001,Likely,0.08,0.0,0.0,0.007,0.051
-,Anonymous 29,Anonymous 29,solo-research-v1,60.1,730,"[59.1, 61.1]",Yes,<0.001,Likely,0.09,0.0,0.0,0.012,0.102
-,Ryso AI,Ryso AI,Frost,60.1,681,"[59.2, 61.0]",Yes,<0.001,Likely,0.09,0.0,0.0,0.024,0.142
-,Anonymous 29,Anonymous 29,debate-v1,60.1,637,"[59.4, 60.8]",Yes,<0.001,Likely,0.08,0.0,0.0,0.015,0.145
-,Anonymous 9,Anonymous 9,auric-llm-2026-10-25,60.1,490,"[59.3, 60.8]",Yes,<0.001,Likely,0.10,0.0,0.0,0.007,0.084
+,Anonymous 29,Anonymous 29,solo-research-v1,60.1,730,"[59.1, 61.1]",Yes,<0.01,Likely,0.09,0.0,0.0,0.012,0.102
+,Ryso AI,Ryso AI,Frost,60.1,681,"[59.2, 61.1]",Yes,<0.001,Likely,0.09,0.0,0.0,0.024,0.142
+,Anonymous 45,Anonymous 45,gloucester-arden,60.1,495,"[59.4, 60.8]",Yes,<0.001,Likely,0.08,0.0,0.0,0.014,0.06
+,Anonymous 9,Anonymous 9,auric-llm-2026-10-25,60.1,490,"[59.3, 60.9]",Yes,<0.001,Likely,0.09,0.0,0.0,0.007,0.084
 153,ForecastBench,Anthropic,claude-haiku-5-5-xhigh-web-search-128k,60.1,490,"[59.3, 61.0]",Yes,<0.001,Likely,0.08,0.0,0.0,0.008,0.085
-,Yhat Labs,Yhat Labs,trikal-2,60.1,490,"[59.3, 61.0]",Yes,<0.001,Likely,0.09,0.0,0.0,0.008,0.085
+,Yhat Labs,Yhat Labs,trikal-2,60.1,490,"[59.3, 61.0]",Yes,<0.01,Likely,0.08,0.0,0.0,0.008,0.085
 ,Anonymous 32,Anonymous 32,Elijah Newshaw TS 0.4 (Argon),60.1,487,"[58.9, 61.2]",Yes,<0.001,No,0.12,0.0,0.0,0.008,0.042
-162,ForecastBench,Google DeepMind,gemini-3.1-pro-preview,60.0,15499,"[59.7, 60.2]",Yes,<0.001,Likely,0.10,0.0,0.0,0.032,0.11
-162,ForecastBench,OpenAI,gpt-5.5-2026-04-23,60.0,9716,"[59.7, 60.2]",Yes,<0.001,Likely,0.09,0.0,0.0,0.023,0.104
-162,ForecastBench,Google DeepMind,gemini-3-pro-preview,60.0,8313,"[59.7, 60.3]",Yes,<0.001,Likely,0.09,0.0,0.0,0.051,0.111
-162,Cenva Intelligence,Cenva Intelligence,norma-market-v2,60.0,2143,"[59.3, 60.6]",Yes,<0.001,Likely,0.09,0.0,0.0,0.019,0.116
-162,Cenva Intelligence,Cenva Intelligence,norma-v2,60.0,2143,"[59.3, 60.6]",Yes,<0.001,Likely,0.09,0.0,0.0,0.019,0.116
-,Yhat Labs,Yhat Labs,vani,60.0,1813,"[59.5, 60.6]",Yes,<0.001,Likely,0.09,0.0,0.0,0.018,0.121
-162,ForecastBench,OpenAI,o3-2025-04-16-scratchpad-with-freeze-values,60.0,1467,"[59.4, 60.6]",Yes,<0.001,Likely,0.09,0.0,0.0,0.051,0.106
+162,ForecastBench,Google DeepMind,gemini-3.1-pro-preview,60.0,15499,"[59.7, 60.2]",Yes,<0.001,Likely,0.09,0.0,0.0,0.032,0.11
+162,ForecastBench,OpenAI,gpt-5.5-2026-04-23,60.0,9716,"[59.7, 60.3]",Yes,<0.001,Likely,0.09,0.0,0.0,0.023,0.104
+162,ForecastBench,Google DeepMind,gemini-3-pro-preview,60.0,8313,"[59.7, 60.3]",Yes,<0.001,Likely,0.08,0.0,0.0,0.051,0.111
+162,Cenva Intelligence,Cenva Intelligence,norma-market-v2,60.0,2143,"[59.4, 60.6]",Yes,<0.001,Likely,0.09,0.0,0.0,0.019,0.116
+162,Cenva Intelligence,Cenva Intelligence,norma-v2,60.0,2143,"[59.4, 60.6]",Yes,<0.001,Likely,0.09,0.0,0.0,0.019,0.116
+,Yhat Labs,Yhat Labs,vani,60.0,1813,"[59.5, 60.6]",Yes,<0.001,Likely,0.09,0.0,0.0,0.018,0.12
+162,ForecastBench,OpenAI,o3-2025-04-16-scratchpad-with-freeze-values,60.0,1467,"[59.3, 60.6]",Yes,<0.001,No,0.11,0.0,0.0,0.051,0.106
+,Kerem Delikoyun,none,f4-stats-freeze,60.0,1466,"[59.3, 60.6]",Yes,<0.001,No,0.10,0.0,0.0,0.02,0.113
 162,ForecastBench,Anthropic,claude-haiku-5-5-low-web-search-128k,60.0,1418,"[59.5, 60.5]",Yes,<0.001,Likely,0.09,0.0,0.0,0.007,0.062
-162,ForecastBench,OpenAI,gpt-5.6-terra-pro-high-web-search,60.0,1418,"[59.2, 60.7]",Yes,<0.001,No,0.12,0.0,0.0,0.006,0.061
-,Yhat Labs,Yhat Labs,trikal,60.0,1132,"[59.4, 60.7]",Yes,<0.001,Likely,0.09,0.0,0.0,0.014,0.108
+162,ForecastBench,OpenAI,gpt-5.6-terra-pro-high-web-search,60.0,1418,"[59.2, 60.7]",Yes,<0.001,No,0.10,0.0,0.0,0.006,0.061
 162,ForecastBench,Google DeepMind,gemini-3.8-flash-high-web-search,60.0,985,"[59.1, 60.9]",Yes,<0.001,No,0.11,0.0,0.0,0.01,0.072
 162,ForecastBench,Google DeepMind,gemini-3.8-flash-low-web-search,60.0,977,"[59.4, 60.7]",Yes,<0.001,Likely,0.10,0.0,0.0,0.007,0.063
-162,WAIKER,WAIKER,ensemble,60.0,977,"[59.5, 60.6]",Yes,<0.001,Likely,0.09,0.0,0.0,0.008,0.063
-162,ForecastBench,Meta,muse-wonder-1.0-medium-web-search-128k,60.0,931,"[59.3, 60.7]",Yes,<0.001,No,0.10,0.0,0.0,0.006,0.072
-162,Google,Google,Black Bear,60.0,637,"[59.2, 60.8]",Yes,<0.001,No,0.11,0.0,0.0,0.014,0.144
-,Anonymous 45,Anonymous 45,gloucester-arden,60.0,495,"[59.4, 60.7]",Yes,<0.001,Likely,0.09,0.0,0.0,0.014,0.06
-175,ForecastBench,OpenAI,gpt-4.1-2025-04-14-scratchpad-with-freeze-values,59.9,7100,"[59.4, 60.3]",Yes,<0.001,No,0.12,0.0,0.0,0.066,0.112
-175,ForecastBench,xAI,grok-4.20-0309-reasoning,59.9,5762,"[59.6, 60.2]",Yes,<0.001,No,0.10,0.0,0.0,0.019,0.102
-175,ForecastBench,Moonshot AI,kimi-k3-max-128k,59.9,5432,"[59.6, 60.2]",Yes,<0.001,No,0.11,0.0,0.0,0.014,0.099
-,Mantic,Mantic,mantic-2026-01-16,59.9,2877,"[59.3, 60.4]",Yes,<0.001,No,0.12,0.0,0.0,0.053,0.113
+162,WAIKER,WAIKER,ensemble,60.0,977,"[59.4, 60.6]",Yes,<0.001,Likely,0.09,0.0,0.0,0.008,0.063
+162,ForecastBench,Meta,muse-wonder-1.0-medium-web-search-128k,60.0,931,"[59.3, 60.7]",Yes,<0.001,Likely,0.09,0.0,0.0,0.006,0.072
+,Anonymous 29,Anonymous 29,debate-v1,60.0,637,"[59.4, 60.8]",Yes,<0.001,Likely,0.09,0.0,0.0,0.015,0.145
+174,ForecastBench,OpenAI,gpt-4.1-2025-04-14-scratchpad-with-freeze-values,59.9,7100,"[59.4, 60.3]",Yes,<0.001,No,0.11,0.0,0.0,0.066,0.112
+174,ForecastBench,xAI,grok-4.20-0309-reasoning,59.9,5762,"[59.6, 60.2]",Yes,<0.001,Likely,0.10,0.0,0.0,0.019,0.102
+174,ForecastBench,Moonshot AI,kimi-k3-max-128k,59.9,5432,"[59.6, 60.2]",Yes,<0.001,No,0.11,0.0,0.0,0.014,0.099
+,Mantic,Mantic,mantic-2026-01-16,59.9,2877,"[59.4, 60.4]",Yes,<0.001,No,0.12,0.0,0.0,0.053,0.113
 ,LightningRodLabs,LightningRodLabs,foresight-v3-05-2026,59.9,1961,"[59.4, 60.4]",Yes,<0.001,No,0.11,0.0,0.0,0.04,0.118
-,Kerem Delikoyun,none,f4-stats-freeze,59.9,1466,"[59.3, 60.6]",Yes,<0.001,No,0.11,0.0,0.0,0.02,0.113
-175,ForecastBench,Anthropic,claude-sonnet-5-5-low-web-search-128k,59.9,1418,"[59.5, 60.4]",Yes,<0.001,Likely,0.10,0.0,0.0,0.006,0.061
-175,ForecastBench,OpenAI,gpt-6-luna-pro-max-web-search,59.9,1418,"[59.0, 60.8]",Yes,<0.001,No,0.14,0.0,0.0,0.005,0.061
-,Anonymous 1,Anonymous 1,capella,59.9,1220,"[59.2, 60.7]",Yes,<0.001,No,0.12,0.0,0.0,0.041,0.089
-175,ForecastBench,Anthropic,claude-opus-5-5-low-web-search-128k,59.9,931,"[59.4, 60.4]",Yes,<0.001,No,0.10,0.0,0.0,0.005,0.072
+174,ForecastBench,Anthropic,claude-sonnet-5-5-low-web-search-128k,59.9,1418,"[59.5, 60.4]",Yes,<0.001,No,0.10,0.0,0.0,0.006,0.061
+174,ForecastBench,OpenAI,gpt-6-luna-pro-max-web-search,59.9,1418,"[59.1, 60.8]",Yes,<0.001,No,0.14,0.0,0.0,0.005,0.061
+,Anonymous 1,Anonymous 1,capella,59.9,1220,"[59.2, 60.6]",Yes,<0.001,No,0.12,0.0,0.0,0.041,0.089
+174,ForecastBench,Anthropic,claude-opus-5-5-low-web-search-128k,59.9,931,"[59.4, 60.4]",Yes,<0.001,No,0.11,0.0,0.0,0.005,0.072
 ,Anonymous 106,Anonymous 106,claude-opus-5-5 (control),59.9,441,"[59.1, 60.7]",Yes,<0.001,No,0.12,0.0,0.0,0.004,0.059
-181,ForecastBench,Anthropic,claude-3-7-sonnet-20250219-scratchpad-with-freeze-values,59.8,10067,"[59.5, 60.1]",Yes,<0.001,No,0.12,0.0,0.0,0.059,0.115
-181,ForecastBench,OpenAI,o3-2025-04-16,59.8,8369,"[59.5, 60.0]",Yes,<0.001,No,0.13,0.0,0.0,0.045,0.102
-181,ForecastBench,Google DeepMind,gemini-3.5-flash,59.8,7803,"[59.5, 60.1]",Yes,<0.001,No,0.13,0.0,0.0,0.025,0.113
+180,ForecastBench,Anthropic,claude-3-7-sonnet-20250219-scratchpad-with-freeze-values,59.8,10067,"[59.5, 60.1]",Yes,<0.001,No,0.12,0.0,0.0,0.059,0.115
+180,ForecastBench,OpenAI,o3-2025-04-16,59.8,8369,"[59.5, 60.0]",Yes,<0.001,No,0.14,0.0,0.0,0.045,0.102
+180,ForecastBench,Google DeepMind,gemini-3.5-flash,59.8,7803,"[59.5, 60.1]",Yes,<0.001,No,0.13,0.0,0.0,0.025,0.113
 ,Anonymous 1,Anonymous 1,Ensemble,59.8,4484,"[59.4, 60.3]",Yes,<0.001,No,0.12,0.0,0.0,0.045,0.109
-,calibralabs,calibralabs,calibra,59.8,2910,"[59.3, 60.3]",Yes,<0.001,No,0.14,0.0,0.0,0.046,0.111
-181,ForecastBench,Z.ai,glm-5,59.8,1893,"[59.4, 60.3]",Yes,<0.001,No,0.12,0.0,0.0,0.045,0.128
-181,ForecastBench,Meta,muse-wonder-1.0-low-web-search-128k,59.8,1418,"[59.2, 60.4]",Yes,<0.001,No,0.13,0.0,0.0,0.005,0.06
-181,ForecastBench,OpenAI,gpt-5.6-luna-standard-max-web-search,59.8,1418,"[59.1, 60.5]",Yes,<0.001,No,0.15,0.0,0.0,0.005,0.06
-181,ForecastBench,OpenAI,gpt-6-luna-pro-high-web-search,59.8,1418,"[59.0, 60.6]",Yes,<0.001,No,0.15,0.0,0.0,0.005,0.06
-181,ForecastBench,OpenAI,gpt-6-sol-standard-low-web-search,59.8,1418,"[59.1, 60.5]",Yes,<0.001,No,0.14,0.0,0.0,0.005,0.06
-181,LiveFuture,LiveFuture,ensemble (AI set 1),59.8,985,"[59.3, 60.4]",Yes,<0.001,No,0.14,0.0,0.0,0.009,0.07
-181,ForecastBench,Z.ai,glm-5.3-max-web-search,59.8,928,"[59.3, 60.3]",Yes,<0.001,No,0.13,0.0,0.0,0.005,0.049
+,calibralabs,calibralabs,calibra,59.8,2910,"[59.3, 60.2]",Yes,<0.001,No,0.14,0.0,0.0,0.046,0.111
+180,ForecastBench,Z.ai,glm-5,59.8,1893,"[59.4, 60.3]",Yes,<0.001,No,0.12,0.0,0.0,0.045,0.128
+180,ForecastBench,Meta,muse-wonder-1.0-low-web-search-128k,59.8,1418,"[59.2, 60.5]",Yes,<0.001,No,0.12,0.0,0.0,0.005,0.06
+180,ForecastBench,OpenAI,gpt-5.6-luna-standard-max-web-search,59.8,1418,"[59.1, 60.5]",Yes,<0.001,No,0.15,0.0,0.0,0.005,0.06
+180,ForecastBench,OpenAI,gpt-6-luna-pro-high-web-search,59.8,1418,"[59.0, 60.7]",Yes,<0.001,No,0.13,0.0,0.0,0.005,0.06
+180,ForecastBench,OpenAI,gpt-6-sol-standard-low-web-search,59.8,1418,"[59.1, 60.5]",Yes,<0.001,No,0.14,0.0,0.0,0.005,0.06
+180,LiveFuture,LiveFuture,ensemble (AI set 1),59.8,985,"[59.3, 60.4]",Yes,<0.001,No,0.14,0.0,0.0,0.009,0.07
+180,ForecastBench,Z.ai,glm-5.3-max-web-search,59.8,928,"[59.3, 60.4]",Yes,<0.001,No,0.12,0.0,0.0,0.005,0.049
 ,Anonymous 10,Anonymous 10,alice-s,59.8,876,"[58.9, 60.7]",Yes,<0.001,No,0.15,0.0,0.0,0.037,0.113
-,Anthral Labs,Ensemble,anthral-2026-08-16,59.8,732,"[59.0, 60.6]",Yes,<0.001,No,0.15,0.0,0.0,0.02,0.105
-,Anonymous 45,Anonymous 45,gloucester-elsinore,59.8,490,"[59.1, 60.4]",Yes,<0.001,No,0.14,0.0,0.0,0.005,0.082
-181,ForecastBench,Anthropic,claude-sonnet-5-medium-web-search-128k,59.8,490,"[58.8, 60.8]",Yes,<0.001,No,0.15,0.0,0.0,0.006,0.082
-181,DeepStack,DeepStack,deepstack-ensemble-v1,59.8,441,"[59.1, 60.5]",Yes,<0.001,No,0.14,0.0,0.0,0.003,0.058
+,Anthral Labs,Ensemble,anthral-2026-08-16,59.8,732,"[58.9, 60.6]",Yes,<0.001,No,0.15,0.0,0.0,0.02,0.105
+180,Google,Google,Black Bear,59.8,637,"[59.1, 60.7]",Yes,<0.001,No,0.14,0.0,0.0,0.013,0.143
+,Anonymous 45,Anonymous 45,gloucester-elsinore,59.8,490,"[59.1, 60.4]",Yes,<0.001,No,0.15,0.0,0.0,0.005,0.082
+180,ForecastBench,Anthropic,claude-sonnet-5-medium-web-search-128k,59.8,490,"[58.8, 60.9]",Yes,<0.001,No,0.16,0.0,0.0,0.006,0.082
+180,DeepStack,DeepStack,deepstack-ensemble-v1,59.8,441,"[59.1, 60.6]",Yes,<0.001,No,0.14,0.0,0.0,0.003,0.058
 193,ForecastBench,Anthropic,claude-opus-4-1-20250805,59.7,14052,"[59.5, 60.0]",Yes,<0.001,No,0.14,0.0,0.0,0.047,0.108
-193,ForecastBench,xAI,grok-4-1-fast-reasoning,59.7,12155,"[59.4, 59.9]",Yes,<0.001,No,0.16,0.0,0.0,0.047,0.109
+193,ForecastBench,xAI,grok-4-1-fast-reasoning,59.7,12155,"[59.4, 59.9]",Yes,<0.001,No,0.17,0.0,0.0,0.047,0.109
 193,ForecastBench,Google DeepMind,gemini-3-flash-preview,59.7,8660,"[59.4, 60.0]",Yes,<0.001,No,0.15,0.0,0.0,0.046,0.116
-193,ForecastBench,Google DeepMind,gemini-3.1-pro-preview-high,59.7,6894,"[59.3, 60.0]",Yes,<0.001,No,0.16,0.0,0.0,0.016,0.101
-193,Phinomial Labs,Phinomial Labs,phinomial-forecaster,59.7,2780,"[59.1, 60.2]",Yes,<0.001,No,0.16,0.0,0.0,0.015,0.12
-193,ForecastBench,Meta,muse-spark-1.3-medium-web-search,59.7,1418,"[59.0, 60.5]",Yes,<0.001,No,0.18,0.0,0.0,0.004,0.059
-193,ForecastBench,Moonshot AI,kimi-k3.1-pro-high-128k,59.7,1418,"[59.2, 60.2]",Yes,<0.001,No,0.15,0.0,0.0,0.004,0.059
+193,ForecastBench,Google DeepMind,gemini-3.1-pro-preview-high,59.7,6894,"[59.4, 60.0]",Yes,<0.001,No,0.16,0.0,0.0,0.016,0.101
+193,Phinomial Labs,Phinomial Labs,phinomial-forecaster,59.7,2780,"[59.1, 60.3]",Yes,<0.001,No,0.16,0.0,0.0,0.015,0.12
+193,ForecastBench,Meta,muse-spark-1.3-medium-web-search,59.7,1418,"[59.0, 60.5]",Yes,<0.001,No,0.17,0.0,0.0,0.004,0.059
+193,ForecastBench,Moonshot AI,kimi-k3.1-pro-high-128k,59.7,1418,"[59.2, 60.2]",Yes,<0.001,No,0.16,0.0,0.0,0.004,0.059
 193,ForecastBench,Moonshot AI,kimi-k3.1-pro-max-128k,59.7,1418,"[59.2, 60.2]",Yes,<0.001,No,0.15,0.0,0.0,0.004,0.06
-193,PolyHelper,PolyHelper,ensemble (Poly World-10),59.7,1418,"[59.2, 60.2]",Yes,<0.001,No,0.16,0.0,0.0,0.004,0.059
-193,ForecastBench,xAI,grok-4.20-beta-0309-reasoning,59.7,981,"[59.3, 60.1]",Yes,<0.001,No,0.15,0.0,0.0,0.044,0.095
-,Google DeepMind,Google DeepMind,bronze-hat,59.7,979,"[58.2, 61.4]",Yes,<0.001,No,0.22,0.0,0.0,0.041,0.124
+193,PolyHelper,PolyHelper,ensemble (Poly World-10),59.7,1418,"[59.2, 60.2]",Yes,<0.001,No,0.17,0.0,0.0,0.004,0.059
+193,ForecastBench,xAI,grok-4.20-beta-0309-reasoning,59.7,981,"[59.3, 60.2]",Yes,<0.001,No,0.17,0.0,0.0,0.044,0.095
+,Google DeepMind,Google DeepMind,bronze-hat,59.7,979,"[58.1, 61.3]",Yes,<0.001,No,0.22,0.0,0.0,0.041,0.124
+193,WAIKER,WAIKER,ensemble (WAISOD),59.7,977,"[59.1, 60.3]",Yes,<0.001,No,0.18,0.0,0.0,0.004,0.06
+193,WAIKER,WAIKER,ensemble (statistical),59.7,977,"[59.1, 60.3]",Yes,<0.001,No,0.18,0.0,0.0,0.004,0.06
 ,sirbayes,sirbayes,gemini-3-1-pro_thk-high_srch-brave-long_crwd-1_data-tool-1_market-tool-0_tries-1,59.7,967,"[58.8, 60.5]",Yes,<0.001,No,0.19,0.0,0.0,0.044,0.107
 ,Anonymous 5,Anonymous 5,cosmic,59.7,951,"[59.1, 60.3]",Yes,<0.001,No,0.16,0.0,0.0,0.046,0.124
 193,ForecastBench,Z.ai,glm-5.3-flash-max-web-search,59.7,928,"[59.1, 60.2]",Yes,<0.001,No,0.17,0.0,0.0,0.004,0.048
-,Anthral Labs,Ensemble,anthral-2026-10-11,59.7,495,"[58.8, 60.5]",Yes,<0.001,No,0.20,0.0,0.0,0.011,0.057
-,Anthral Labs,Ensemble,anthral-2026-10-11-cq,59.7,495,"[58.8, 60.5]",Yes,<0.001,No,0.20,0.0,0.0,0.011,0.057
-193,Gougu,OpenAI,Polaris v3,59.7,495,"[58.9, 60.4]",Yes,<0.001,No,0.18,0.0,0.0,0.011,0.058
-193,ForecastBench,OpenAI,gpt-6-astra-standard-medium-web-search,59.7,490,"[58.8, 60.6]",Yes,<0.001,No,0.17,0.0,0.0,0.005,0.081
-193,PathFi,PathFi,PathFi-F7,59.7,490,"[58.8, 60.6]",Yes,<0.001,No,0.19,0.0,0.0,0.005,0.081
-207,ForecastBench,xAI,grok-4-fast-reasoning,59.6,11708,"[59.3, 59.8]",Yes,<0.001,No,0.18,0.0,0.0,0.045,0.106
-,Anonymous 1,Anonymous 1,orion,59.6,2157,"[59.0, 60.3]",Yes,<0.001,No,0.19,0.0,0.0,0.046,0.106
-207,ForecastBench,Meta,muse-spark-1.3-high-web-search,59.6,1418,"[58.8, 60.4]",Yes,<0.001,No,0.20,0.0,0.0,0.003,0.059
-207,ForecastBench,OpenAI,gpt-6-luna-pro-xhigh-web-search,59.6,1418,"[58.8, 60.4]",Yes,<0.001,No,0.20,0.0,0.0,0.003,0.059
-207,WAIKER,WAIKER,ensemble (WAISOD),59.6,977,"[59.1, 60.2]",Yes,<0.001,No,0.18,0.0,0.0,0.004,0.06
-207,WAIKER,WAIKER,ensemble (statistical),59.6,977,"[59.1, 60.2]",Yes,<0.001,No,0.18,0.0,0.0,0.004,0.06
-,Torchcast AI,Torchcast AI,taffy-mouse-nano,59.6,732,"[58.6, 60.6]",Yes,<0.001,No,0.21,0.0,0.0,0.019,0.104
+,Anthral Labs,Ensemble,anthral-2026-10-11,59.7,495,"[58.8, 60.5]",Yes,<0.001,No,0.19,0.0,0.0,0.011,0.057
+,Anthral Labs,Ensemble,anthral-2026-10-11-cq,59.7,495,"[58.8, 60.5]",Yes,<0.001,No,0.19,0.0,0.0,0.011,0.057
+193,Gougu,OpenAI,Polaris v3,59.7,495,"[58.9, 60.5]",Yes,<0.001,No,0.18,0.0,0.0,0.011,0.058
+193,ForecastBench,OpenAI,gpt-6-astra-standard-medium-web-search,59.7,490,"[58.9, 60.6]",Yes,<0.001,No,0.16,0.0,0.0,0.005,0.081
+193,PathFi,PathFi,PathFi-F7,59.7,490,"[58.8, 60.7]",Yes,<0.001,No,0.18,0.0,0.0,0.005,0.081
+209,ForecastBench,xAI,grok-4-fast-reasoning,59.6,11708,"[59.3, 59.9]",Yes,<0.001,No,0.19,0.0,0.0,0.045,0.106
+,Anonymous 1,Anonymous 1,orion,59.6,2157,"[59.0, 60.3]",Yes,<0.001,No,0.18,0.0,0.0,0.046,0.106
+209,ForecastBench,Meta,muse-spark-1.3-high-web-search,59.6,1418,"[58.9, 60.4]",Yes,<0.001,No,0.20,0.0,0.0,0.003,0.059
+209,ForecastBench,OpenAI,gpt-6-luna-pro-xhigh-web-search,59.6,1418,"[58.8, 60.4]",Yes,<0.001,No,0.20,0.0,0.0,0.003,0.059
+,Torchcast AI,Torchcast AI,taffy-mouse-nano,59.6,732,"[58.6, 60.6]",Yes,<0.001,No,0.20,0.0,0.0,0.019,0.104
 ,Anonymous 29,Anonymous 29,mars-debate-v1,59.6,681,"[59.1, 60.2]",Yes,<0.001,No,0.17,0.0,0.0,0.02,0.139
-,Google,Google,Polar Bear,59.6,637,"[58.6, 60.6]",Yes,<0.001,No,0.21,0.0,0.0,0.011,0.141
-207,Gougu,OpenAI,Polaris v2,59.6,495,"[58.9, 60.4]",Yes,<0.001,No,0.19,0.0,0.0,0.011,0.057
-,Anonymous 59,Anonymous 59,Anonymous 59-2,59.6,490,"[58.4, 60.8]",Yes,<0.001,No,0.24,0.0,0.0,0.003,0.08
-207,Future Principle,Future Principle,dyor-council-ensemble,59.6,490,"[58.5, 60.8]",Yes,<0.001,No,0.22,0.0,0.0,0.004,0.08
-207,LightningRodLabs,LightningRodLabs,Lachesis,59.6,490,"[58.7, 60.5]",Yes,<0.001,No,0.22,0.0,0.0,0.003,0.08
-,Anonymous 124,Anonymous 124,ainvest-beacon,59.6,441,"[58.2, 61.0]",Yes,<0.001,No,0.22,0.0,0.0,0.002,0.057
-,LightningRodLabs,LightningRodLabs,foresight-v3,59.5,4787,"[59.0, 59.9]",Yes,<0.001,No,0.23,0.0,0.0,0.043,0.118
-215,ForecastBench,OpenAI,gpt-4.5-preview-2025-02-27,59.5,2885,"[59.1, 59.8]",Yes,<0.001,No,0.22,0.0,0.0,0.062,0.109
-,Anonymous 1,Anonymous 1,orcas,59.5,2070,"[58.6, 60.4]",Yes,<0.001,No,0.23,0.0,0.0,0.045,0.099
-,Anthral Labs,Anthral Labs,blf-ensemble-opus45-gpt55,59.5,1961,"[58.8, 60.2]",Yes,<0.001,No,0.22,0.0,0.0,0.037,0.115
+209,Gougu,OpenAI,Polaris v2,59.6,495,"[58.9, 60.4]",Yes,<0.001,No,0.20,0.0,0.0,0.011,0.057
+,Anonymous 59,Anonymous 59,Anonymous 59-2,59.6,490,"[58.3, 60.9]",Yes,<0.001,No,0.24,0.0,0.0,0.003,0.08
+209,Future Principle,Future Principle,dyor-council-ensemble,59.6,490,"[58.5, 60.7]",Yes,<0.001,No,0.22,0.0,0.0,0.004,0.08
+209,LightningRodLabs,LightningRodLabs,Lachesis,59.6,490,"[58.7, 60.5]",Yes,<0.001,No,0.21,0.0,0.0,0.003,0.08
+,Anonymous 124,Anonymous 124,ainvest-beacon,59.6,441,"[58.3, 61.0]",Yes,<0.001,No,0.23,0.0,0.0,0.002,0.057
+,LightningRodLabs,LightningRodLabs,foresight-v3,59.5,4787,"[59.1, 59.9]",Yes,<0.001,No,0.24,0.0,0.0,0.043,0.118
+215,ForecastBench,OpenAI,gpt-4.5-preview-2025-02-27,59.5,2885,"[59.1, 59.8]",Yes,<0.001,No,0.23,0.0,0.0,0.062,0.109
+,Anonymous 1,Anonymous 1,orcas,59.5,2070,"[58.6, 60.4]",Yes,<0.001,No,0.24,0.0,0.0,0.045,0.099
+,Anthral Labs,Anthral Labs,blf-ensemble-opus45-gpt55,59.5,1961,"[58.8, 60.1]",Yes,<0.001,No,0.22,0.0,0.0,0.037,0.115
 215,Google Cloud,Google Cloud,NanoForecaster-MTV,59.5,732,"[58.7, 60.4]",Yes,<0.001,No,0.23,0.0,0.0,0.018,0.103
-,Google DeepMind,DeepMind,gold-anchor,59.5,726,"[57.9, 61.1]",Yes,<0.001,No,0.30,0.0,0.0,0.027,0.103
-,Google,Google,Grizzly Bear,59.5,637,"[58.7, 60.3]",Yes,<0.001,No,0.22,0.0,0.0,0.011,0.141
-217,ForecastBench,OpenAI,gpt-5-mini-2025-08-07,59.4,26186,"[59.2, 59.6]",Yes,<0.001,No,0.26,0.0,0.0,0.035,0.104
-217,ForecastBench,Anthropic,claude-opus-4-7-1024,59.4,9716,"[59.1, 59.7]",Yes,<0.001,No,0.24,0.0,0.0,0.019,0.099
-217,ForecastBench,xAI,grok-4-0709,59.4,7862,"[59.1, 59.8]",Yes,<0.001,No,0.23,0.0,0.0,0.042,0.099
-217,ForecastBench,Moonshot AI,kimi-k3.1-pro-low-128k,59.4,1418,"[58.9, 59.9]",Yes,<0.001,No,0.27,0.0,0.0,0.001,0.057
-217,ForecastBench,OpenAI,gpt-5.6-terra-pro-medium-web-search,59.4,1418,"[58.6, 60.0]",Yes,<0.001,No,0.27,0.0,0.0,0.001,0.057
-217,ForecastBench,Anthropic,claude-opus-4-1-20250805-scratchpad-with-freeze-values,59.4,1403,"[58.8, 59.9]",Yes,<0.001,No,0.27,0.0,0.0,0.056,0.1
+,Google DeepMind,DeepMind,gold-anchor,59.5,726,"[57.8, 61.2]",Yes,<0.001,No,0.28,0.0,0.0,0.027,0.103
+,Google,Google,Grizzly Bear,59.5,637,"[58.8, 60.3]",Yes,<0.001,No,0.24,0.0,0.0,0.01,0.14
+215,LightningRodLabs,LightningRodLabs,Atropos,59.5,490,"[58.6, 60.3]",Yes,<0.001,No,0.27,0.0,0.0,0.002,0.079
+218,ForecastBench,OpenAI,gpt-5-mini-2025-08-07,59.4,26186,"[59.2, 59.6]",Yes,<0.001,No,0.26,0.0,0.0,0.035,0.104
+218,ForecastBench,Anthropic,claude-sonnet-4-6-1024,59.4,15004,"[59.1, 59.6]",Yes,<0.001,No,0.27,0.0,0.0,0.027,0.106
+218,ForecastBench,Anthropic,claude-opus-4-7-1024,59.4,9716,"[59.1, 59.7]",Yes,<0.001,No,0.26,0.0,0.0,0.019,0.099
+218,ForecastBench,xAI,grok-4-0709,59.4,7862,"[59.1, 59.8]",Yes,<0.001,No,0.24,0.0,0.0,0.042,0.099
+218,ForecastBench,Moonshot AI,kimi-k3.1-pro-low-128k,59.4,1418,"[58.9, 59.9]",Yes,<0.001,No,0.28,0.0,0.0,0.001,0.057
+218,ForecastBench,OpenAI,gpt-5.6-terra-pro-medium-web-search,59.4,1418,"[58.7, 60.1]",Yes,<0.001,No,0.28,0.0,0.0,0.001,0.057
+218,ForecastBench,Anthropic,claude-opus-4-1-20250805-scratchpad-with-freeze-values,59.4,1403,"[58.9, 59.9]",Yes,<0.001,No,0.28,0.0,0.0,0.056,0.1
 ,Anonymous 1,Anonymous 1,deneb,59.4,960,"[58.4, 60.5]",Yes,<0.001,No,0.27,0.0,0.0,0.046,0.094
-,Google,Google,Ghost Memory,59.4,732,"[58.5, 60.2]",Yes,<0.001,No,0.27,0.0,0.0,0.017,0.102
-,Anonymous 39,Anonymous 39,stat-v1 (calibrated market anchor + dataset base rates),59.4,637,"[58.5, 60.2]",Yes,<0.001,No,0.28,0.0,0.0,0.009,0.139
-217,ForecastBench,OpenAI,gpt-5.6-sol-standard-high-web-search,59.4,490,"[57.8, 61.0]",Yes,<0.001,No,0.32,0.0,0.0,0.002,0.079
-217,LightningRodLabs,LightningRodLabs,Atropos,59.4,490,"[58.6, 60.3]",Yes,<0.001,No,0.26,0.0,0.0,0.002,0.079
-225,ForecastBench,Anthropic,claude-sonnet-4-5-20250929-1024,59.3,23817,"[59.1, 59.5]",Yes,<0.001,No,0.29,0.0,0.0,0.032,0.104
-225,ForecastBench,Anthropic,claude-sonnet-4-6-1024,59.3,15004,"[59.1, 59.6]",Yes,<0.001,No,0.26,0.0,0.0,0.027,0.106
-225,ForecastBench,Qwen,qwen3-235b-a22b-fp8-tput,59.3,9265,"[59.0, 59.6]",Yes,<0.001,No,0.30,0.0,0.0,0.043,0.097
-225,ForecastBench,OpenAI,gpt-5.2-2025-12-11,59.3,8660,"[59.0, 59.6]",Yes,<0.001,No,0.29,0.0,0.0,0.043,0.112
-225,ForecastBench,Anthropic,claude-sonnet-4-6-adaptive-thinking-16000,59.3,6894,"[59.0, 59.6]",Yes,<0.001,No,0.28,0.0,0.0,0.013,0.098
-225,ForecastBench,Anthropic,claude-opus-4-6-1024,59.3,5755,"[59.0, 59.7]",Yes,<0.001,No,0.28,0.0,0.0,0.042,0.114
-225,ForecastBench,Anthropic,claude-opus-4-5-20251101,59.3,4236,"[59.0, 59.7]",Yes,<0.001,No,0.27,0.0,0.0,0.044,0.1
-225,ForecastBench,Google DeepMind,gemini-3.1-flash-lite-preview,59.3,3854,"[58.8, 59.7]",Yes,<0.001,No,0.30,0.0,0.0,0.039,0.113
-225,ForecastBench,Meta,muse-spark-1.3-low-web-search,59.3,1418,"[58.6, 60.1]",Yes,<0.001,No,0.29,0.0,0.0,0.001,0.056
-225,PolyHelper,PolyHelper,ensemble (Poly China-5),59.3,977,"[58.7, 59.8]",Yes,<0.001,No,0.32,0.0,0.0,0.001,0.057
-225,Valory,Valory,Olas-Predict-Qwen3.8-27B,59.3,931,"[58.7, 60.0]",Yes,<0.001,No,0.30,0.0,0.0,0.0,0.067
-225,Quotient,Thinking Machines Lab,q-inkling-v0,59.3,732,"[58.7, 59.9]",Yes,<0.001,No,0.30,0.0,0.0,0.016,0.101
-237,ForecastBench,Google DeepMind,gemini-2.5-pro,59.2,15986,"[58.9, 59.5]",Yes,<0.001,No,0.33,0.0,0.0,0.043,0.104
-237,ForecastBench,xAI,grok-4.3,59.2,6681,"[59.0, 59.5]",Yes,<0.001,No,0.31,0.0,0.0,0.023,0.096
-237,ForecastBench,MiniMax,minimax-m3-adaptive-thinking-12000,59.2,2933,"[58.8, 59.6]",Yes,<0.001,No,0.33,0.0,0.0,0.02,0.107
-237,ForecastBench,OpenAI,gpt-5.6-terra-standard-high-web-search,59.2,1418,"[58.6, 59.9]",Yes,<0.001,No,0.32,0.0,0.0,0.0,0.056
-237,ForecastBench,OpenAI,gpt-5.6-terra-standard-low-web-search,59.2,1418,"[58.6, 59.8]",Yes,<0.001,No,0.34,0.0,0.0,-0.0,0.055
-237,ForecastBench,OpenAI,gpt-5.6-terra-standard-max-web-search,59.2,1418,"[58.3, 60.1]",Yes,<0.001,No,0.35,0.0,0.0,0.0,0.055
-237,PolyHelper,PolyHelper,ensemble (Poly US-5),59.2,977,"[58.7, 59.8]",Yes,<0.001,No,0.34,0.0,0.0,0.001,0.057
+,Google,Google,Ghost Memory,59.4,732,"[58.6, 60.3]",Yes,<0.001,No,0.28,0.0,0.0,0.017,0.102
+,Anonymous 39,Anonymous 39,stat-v1 (calibrated market anchor + dataset base rates),59.4,637,"[58.6, 60.1]",Yes,<0.001,No,0.29,0.0,0.0,0.009,0.139
+,Google,Google,Polar Bear,59.4,637,"[58.4, 60.4]",Yes,<0.001,No,0.32,0.0,0.0,0.009,0.139
+218,ForecastBench,OpenAI,gpt-5.6-sol-standard-high-web-search,59.4,490,"[57.9, 61.0]",Yes,<0.001,No,0.29,0.0,0.0,0.002,0.079
+226,ForecastBench,Anthropic,claude-sonnet-4-5-20250929-1024,59.3,23817,"[59.1, 59.5]",Yes,<0.001,No,0.30,0.0,0.0,0.032,0.104
+226,ForecastBench,Qwen,qwen3-235b-a22b-fp8-tput,59.3,9265,"[59.0, 59.6]",Yes,<0.001,No,0.31,0.0,0.0,0.043,0.097
+226,ForecastBench,OpenAI,gpt-5.2-2025-12-11,59.3,8660,"[59.0, 59.6]",Yes,<0.001,No,0.29,0.0,0.0,0.043,0.112
+226,ForecastBench,Anthropic,claude-sonnet-4-6-adaptive-thinking-16000,59.3,6894,"[59.0, 59.6]",Yes,<0.001,No,0.29,0.0,0.0,0.013,0.098
+226,ForecastBench,Anthropic,claude-opus-4-6-1024,59.3,5755,"[59.0, 59.7]",Yes,<0.001,No,0.28,0.0,0.0,0.042,0.114
+226,ForecastBench,Anthropic,claude-opus-4-5-20251101,59.3,4236,"[59.0, 59.7]",Yes,<0.001,No,0.28,0.0,0.0,0.044,0.1
+226,ForecastBench,Google DeepMind,gemini-3.1-flash-lite-preview,59.3,3854,"[58.8, 59.7]",Yes,<0.001,No,0.31,0.0,0.0,0.039,0.113
+226,ForecastBench,Meta,muse-spark-1.3-low-web-search,59.3,1418,"[58.6, 60.1]",Yes,<0.001,No,0.29,0.0,0.0,0.001,0.056
+226,PolyHelper,PolyHelper,ensemble (Poly China-5),59.3,977,"[58.7, 59.9]",Yes,<0.001,No,0.31,0.0,0.0,0.001,0.057
+226,Valory,Valory,Olas-Predict-Qwen3.8-27B,59.3,931,"[58.7, 60.0]",Yes,<0.001,No,0.29,0.0,0.0,0.0,0.067
+226,Quotient,Thinking Machines Lab,q-inkling-v0,59.3,732,"[58.7, 59.9]",Yes,<0.001,No,0.31,0.0,0.0,0.016,0.101
+237,ForecastBench,Google DeepMind,gemini-2.5-pro,59.2,15986,"[58.9, 59.4]",Yes,<0.001,No,0.34,0.0,0.0,0.043,0.104
+237,ForecastBench,xAI,grok-4.3,59.2,6681,"[59.0, 59.6]",Yes,<0.001,No,0.31,0.0,0.0,0.023,0.096
+237,ForecastBench,MiniMax,minimax-m3-adaptive-thinking-12000,59.2,2933,"[58.8, 59.6]",Yes,<0.001,No,0.35,0.0,0.0,0.02,0.107
+237,ForecastBench,OpenAI,gpt-5.6-terra-standard-high-web-search,59.2,1418,"[58.6, 59.8]",Yes,<0.001,No,0.34,0.0,0.0,0.0,0.056
+237,ForecastBench,OpenAI,gpt-5.6-terra-standard-low-web-search,59.2,1418,"[58.6, 59.7]",Yes,<0.001,No,0.35,0.0,0.0,-0.0,0.055
+237,ForecastBench,OpenAI,gpt-5.6-terra-standard-max-web-search,59.2,1418,"[58.3, 60.1]",Yes,<0.001,No,0.34,0.0,0.0,0.0,0.055
+237,PolyHelper,PolyHelper,ensemble (Poly US-5),59.2,977,"[58.6, 59.8]",Yes,<0.001,No,0.32,0.0,0.0,0.001,0.057
 ,Voicetree,Voicetree,voicetree-decisionflow-v0,59.2,926,"[58.4, 60.1]",Yes,<0.001,No,0.33,0.0,0.0,0.04,0.142
-237,Quotient,Thinking Machines Lab,Q Inkling,59.2,736,"[58.5, 60.0]",Yes,<0.001,No,0.33,0.0,0.0,0.024,0.12
-,Google,Google,Velvet Dragon,59.2,730,"[57.8, 60.5]",Yes,<0.001,No,0.39,0.0,0.0,0.004,0.094
-,Anonymous 10,Anonymous 10,bob,59.2,726,"[58.5, 59.8]",Yes,<0.001,No,0.35,0.0,0.0,0.024,0.101
-,Anonymous 10,Anonymous 10,rc7-s,59.2,490,"[58.3, 60.0]",Yes,<0.001,No,0.35,0.0,0.0,0.001,0.077
-,Anonymous 32,Anonymous 32,Elijah Newshaw 0.3,59.2,490,"[58.2, 60.1]",Yes,<0.001,No,0.36,0.0,0.0,0.0,0.077
-,Anonymous 32,Anonymous 32,Elijah Newshaw 0.3 Ensemble,59.2,490,"[58.2, 60.1]",Yes,<0.001,No,0.37,0.0,0.0,0.0,0.077
-245,ForecastBench,OpenAI,gpt-5.4-2026-03-05,59.1,13570,"[58.8, 59.4]",Yes,<0.001,No,0.37,0.0,0.0,0.022,0.101
-245,ForecastBench,Anthropic,claude-sonnet-5-adaptive-thinking-16000,59.1,6894,"[58.8, 59.4]",Yes,<0.001,No,0.36,0.0,0.0,0.011,0.096
-,Anonymous 18,Anonymous 18,blind-36b1beb99820,59.1,2645,"[58.6, 59.6]",Yes,<0.001,No,0.39,0.0,0.0,0.005,0.067
-,Anonymous 18,Anonymous 18,blind-36b1beb99820+platt209,59.1,2645,"[58.6, 59.6]",Yes,<0.001,No,0.39,0.0,0.0,0.005,0.067
-245,51FoldsAI,51FoldsAI,51folds_ai,59.1,1418,"[58.6, 59.6]",Yes,<0.001,No,0.37,0.0,0.0,-0.001,0.055
-245,ForecastBench,OpenAI,gpt-5.6-terra-pro-low-web-search,59.1,1418,"[58.4, 59.7]",Yes,<0.001,No,0.39,0.0,0.0,-0.001,0.054
-245,ForecastBench,OpenAI,gpt-5.6-terra-standard-xhigh-web-search,59.1,1418,"[58.4, 59.8]",Yes,<0.001,No,0.38,0.0,0.0,-0.001,0.055
-245,ForecastBench,OpenAI,gpt-6-luna-pro-medium-web-search,59.1,1418,"[58.4, 59.9]",Yes,<0.001,No,0.37,0.0,0.0,-0.0,0.055
-245,ForecastBench,OpenAI,gpt-6-sol-non-reasoning-web-search,59.1,1418,"[58.2, 59.9]",Yes,<0.001,No,0.40,0.0,0.0,-0.001,0.054
-,Anonymous 8,Anonymous 8,ensemble,59.1,979,"[58.1, 60.1]",Yes,<0.001,No,0.38,0.0,0.0,0.037,0.119
-,Mantic,Mantic,mantic-2026-03-01,59.1,962,"[58.3, 60.0]",Yes,<0.001,No,0.37,0.0,0.0,0.045,0.125
-,LightningRodLabs,LightningRodLabs,foresight-v4,59.1,726,"[58.2, 59.9]",Yes,<0.001,No,0.39,0.0,0.0,0.023,0.1
+237,Quotient,Thinking Machines Lab,Q Inkling,59.2,736,"[58.5, 60.0]",Yes,<0.001,No,0.34,0.0,0.0,0.024,0.12
+,Google,Google,Velvet Dragon,59.2,730,"[57.8, 60.5]",Yes,<0.001,No,0.38,0.0,0.0,0.004,0.094
+,Anonymous 10,Anonymous 10,bob,59.2,726,"[58.5, 59.9]",Yes,<0.001,No,0.36,0.0,0.0,0.024,0.101
+,Anonymous 10,Anonymous 10,rc7-s,59.2,490,"[58.4, 60.1]",Yes,<0.001,No,0.34,0.0,0.0,0.001,0.077
+,Anonymous 32,Anonymous 32,Elijah Newshaw 0.3,59.2,490,"[58.3, 60.2]",Yes,<0.001,No,0.35,0.0,0.0,0.0,0.077
+,Anonymous 32,Anonymous 32,Elijah Newshaw 0.3 Ensemble,59.2,490,"[58.2, 60.2]",Yes,<0.001,No,0.36,0.0,0.0,0.0,0.077
+245,ForecastBench,OpenAI,gpt-5.4-2026-03-05,59.1,13570,"[58.8, 59.4]",Yes,<0.001,No,0.39,0.0,0.0,0.022,0.101
+245,ForecastBench,Anthropic,claude-sonnet-5-adaptive-thinking-16000,59.1,6894,"[58.8, 59.4]",Yes,<0.001,No,0.38,0.0,0.0,0.011,0.096
+,Anonymous 18,Anonymous 18,blind-36b1beb99820,59.1,2645,"[58.7, 59.5]",Yes,<0.001,No,0.38,0.0,0.0,0.005,0.067
+,Anonymous 18,Anonymous 18,blind-36b1beb99820+platt209,59.1,2645,"[58.7, 59.5]",Yes,<0.001,No,0.38,0.0,0.0,0.005,0.067
+245,51FoldsAI,51FoldsAI,51folds_ai,59.1,1418,"[58.7, 59.6]",Yes,<0.001,No,0.37,0.0,0.0,-0.001,0.055
+245,ForecastBench,OpenAI,gpt-5.6-terra-pro-low-web-search,59.1,1418,"[58.4, 59.8]",Yes,<0.001,No,0.40,0.0,0.0,-0.001,0.054
+245,ForecastBench,OpenAI,gpt-5.6-terra-standard-xhigh-web-search,59.1,1418,"[58.5, 59.8]",Yes,<0.001,No,0.39,0.0,0.0,-0.001,0.055
+245,ForecastBench,OpenAI,gpt-6-luna-pro-medium-web-search,59.1,1418,"[58.4, 59.8]",Yes,<0.001,No,0.36,0.0,0.0,-0.0,0.055
+245,ForecastBench,OpenAI,gpt-6-sol-non-reasoning-web-search,59.1,1418,"[58.3, 59.9]",Yes,<0.001,No,0.40,0.0,0.0,-0.001,0.054
+,Anonymous 8,Anonymous 8,ensemble,59.1,979,"[58.2, 60.1]",Yes,<0.001,No,0.38,0.0,0.0,0.037,0.119
+,Mantic,Mantic,mantic-2026-03-01,59.1,962,"[58.3, 60.0]",Yes,<0.001,No,0.38,0.0,0.0,0.045,0.125
+,LightningRodLabs,LightningRodLabs,foresight-v4,59.1,726,"[58.2, 59.9]",Yes,<0.001,No,0.41,0.0,0.0,0.023,0.1
+,Anonymous 10,Anonymous 10,rc7,59.1,490,"[58.2, 59.8]",Yes,<0.001,No,0.43,0.0,0.0,-0.001,0.076
 245,Google,Google,H Camel,59.1,490,"[58.1, 60.2]",Yes,<0.001,No,0.38,0.0,0.0,-0.0,0.076
 245,ForecastBench,Z.ai,glm-5.3-flashx-max-web-search,59.1,441,"[58.3, 59.9]",Yes,<0.001,No,0.40,0.0,0.0,-0.003,0.052
-,Anonymous 1,Anonymous 1,canopus,59.0,2428,"[58.3, 59.7]",Yes,<0.001,No,0.43,0.0,0.0,0.032,0.095
-254,ForecastBench,Anthropic,claude-sonnet-5-low-web-search-128k,59.0,1418,"[58.4, 59.5]",Yes,<0.001,No,0.44,0.0,0.0,-0.002,0.053
-,Anthral Labs,Anthral Labs,Anton,59.0,982,"[58.0, 59.9]",Yes,<0.001,No,0.44,0.0,0.0,0.03,0.103
-254,PRIORI.SH,Google,Gemini 3.7 Flash + PRIORI.SH Matched Control,59.0,732,"[58.3, 59.7]",Yes,<0.001,No,0.41,0.0,0.0,0.014,0.099
-,Afterflow,Afterflow,e12-competition-portfolio-v1-state,59.0,681,"[58.3, 59.6]",Yes,<0.001,No,0.44,0.0,0.0,0.015,0.133
-,Afterflow,Afterflow,e12-competition-portfolio-v1-state_research,59.0,681,"[58.3, 59.6]",Yes,<0.001,No,0.44,0.0,0.0,0.015,0.133
-,Anonymous 10,Anonymous 10,rc7,59.0,490,"[58.2, 59.8]",Yes,<0.001,No,0.43,0.0,0.0,-0.001,0.076
-254,Google,Google,G Rat,59.0,490,"[58.0, 60.0]",Yes,<0.001,No,0.45,0.0,0.0,-0.001,0.075
-,Anonymous 14,Anonymous 14,ensemble-scaffold-v0.4,58.9,2207,"[58.4, 59.5]",Yes,<0.001,No,0.45,0.0,0.0,0.017,0.107
-257,ForecastBench,OpenAI,gpt-5.6-luna-standard-xhigh-web-search,58.9,1418,"[58.2, 59.5]",Yes,<0.001,No,0.49,0.0,0.0,-0.003,0.053
-257,ForecastBench,OpenAI,gpt-6-luna-pro-low-web-search,58.9,1418,"[58.3, 59.6]",Yes,<0.001,No,0.47,0.0,0.0,-0.002,0.053
-257,ForecastBench,Z.ai,glm-5.3-flash-high-web-search,58.9,928,"[58.3, 59.6]",Yes,<0.001,No,0.46,0.0,0.0,-0.002,0.042
-257,ForecastBench,Z.ai,glm-5.3-high-web-search,58.9,928,"[58.3, 59.4]",Yes,<0.001,No,0.49,0.0,0.0,-0.003,0.041
-,Anonymous 10,Anonymous 10,dave-s,58.9,736,"[58.1, 59.6]",Yes,<0.001,No,0.48,0.0,0.0,0.021,0.117
-,Kerem Delikoyun,Anthropic,claude-sonnet-5,58.9,736,"[58.2, 59.7]",Yes,<0.001,No,0.46,0.0,0.0,0.021,0.117
-257,LightningRodLabs,LightningRodLabs,Clotho,58.9,490,"[57.9, 59.9]",Yes,<0.001,No,0.48,0.0,0.0,-0.002,0.075
-262,ForecastBench,Anthropic,claude-3-7-sonnet-20250219,58.8,17929,"[58.6, 59.0]",Yes,<0.001,No,0.51,0.0,0.0,0.045,0.101
-262,ForecastBench,OpenAI,gpt-6-luna-standard-high-web-search,58.8,2550,"[58.3, 59.4]",Yes,<0.001,No,0.51,0.0,0.0,0.0,0.073
-262,Thinking Machines Lab,Thinking Machines Lab,eve-s,58.8,637,"[57.4, 60.2]",Yes,<0.001,No,0.51,0.0,0.0,0.005,0.135
-262,ForecastBench,ForecastBench,Public median forecast,58.8,521,"[57.4, 60.5]",Yes,<0.001,—,—,0.0,0.0,0.059,0.124
-262,Yhat Labs,Yhat Labs,trikal-3,58.8,487,"[57.8, 59.8]",Yes,<0.001,No,0.52,0.0,0.0,-0.002,0.032
-,Anonymous 29,Anonymous 29,Mantou,58.8,441,"[57.4, 60.2]",Yes,<0.001,No,0.52,0.0,0.0,-0.005,0.05
-,Anonymous 11,Anonymous 11,jforecast-router-v1,58.7,2780,"[58.1, 59.3]",Yes,<0.001,No,0.58,0.0,0.0,0.007,0.112
-267,ForecastBench,xAI,grok-4.7-xhigh-web-x-search,58.7,1913,"[57.8, 59.6]",Yes,<0.001,No,0.56,0.0,0.0,-0.002,0.051
-267,ForecastBench,OpenAI,gpt-5.6-sol-standard-low-web-search,58.7,1418,"[58.0, 59.6]",Yes,<0.001,No,0.55,0.0,0.0,-0.004,0.052
-267,limeforecast,limeforecast,megaflash,58.7,968,"[57.5, 59.9]",Yes,<0.001,No,0.56,0.0,0.0,0.033,0.095
-,Anonymous 10,Anonymous 10,carol,58.7,736,"[58.1, 59.4]",Yes,<0.001,No,0.56,0.0,0.0,0.019,0.116
-,Anonymous 10,Anonymous 10,carol-s,58.7,736,"[58.0, 59.3]",Yes,<0.001,No,0.57,0.0,0.0,0.019,0.115
-,Anonymous 1,Anonymous 1,arcturus,58.6,2428,"[58.0, 59.3]",Yes,<0.001,No,0.60,0.0,0.0,0.029,0.092
-270,PathFi,PathFi,PathFi-F6,58.6,1666,"[58.0, 59.3]",Yes,<0.001,No,0.59,0.0,0.0,0.005,0.089
-270,ForecastBench,OpenAI,gpt-6-luna-standard-medium-web-search,58.6,1418,"[58.0, 59.3]",Yes,<0.001,No,0.60,0.0,0.0,-0.005,0.051
-270,ForecastBench,OpenAI,gpt-6-luna-standard-xhigh-web-search,58.6,1418,"[57.9, 59.4]",Yes,<0.001,No,0.61,0.0,0.0,-0.005,0.05
-,LightningRodLabs,LightningRodLabs,foresight-32b-V2,58.6,951,"[57.7, 59.5]",Yes,<0.001,No,0.61,0.0,0.0,0.038,0.089
-270,ForecastBench,Z.ai,glm-5.3-flash-low-web-search,58.6,928,"[57.8, 59.5]",Yes,<0.001,No,0.60,0.0,0.0,-0.005,0.039
-270,Hunchfox,Hunchfox,hunchfox_ensemble_lite_2026-08-16,58.6,732,"[57.6, 59.5]",Yes,<0.001,No,0.62,0.0,0.0,0.01,0.095
-275,ForecastBench,DeepSeek,deepseek-r1-scratchpad-with-freeze-values,58.5,7237,"[58.1, 58.8]",Yes,<0.001,No,0.68,0.0,0.0,0.049,0.102
-275,ForecastBench,Anthropic,claude-sonnet-4-20250514,58.5,6946,"[58.2, 58.8]",Yes,<0.001,No,0.67,0.0,0.0,0.039,0.095
-275,ForecastBench,OpenAI,o3-mini-2025-01-31,58.5,5795,"[58.1, 58.9]",Yes,<0.001,No,0.69,0.0,0.0,0.048,0.102
-275,ForecastBench,OpenAI,gpt-6-luna-standard-low-web-search,58.5,1418,"[57.9, 59.2]",Yes,<0.001,No,0.64,0.0,0.0,-0.006,0.05
-,Voicetree,Voicetree,voicetree-decisionflow-v1,58.5,968,"[57.3, 59.7]",Yes,<0.001,No,0.64,0.0,0.0,0.031,0.093
-275,ForecastBench,Z.ai,glm-5.3-low-web-search,58.5,928,"[58.0, 59.2]",Yes,<0.001,No,0.64,0.0,0.0,-0.006,0.038
-,Anonymous 29,Anonymous 29,Youtiao,58.5,441,"[57.3, 59.6]",Yes,<0.001,No,0.64,0.0,0.0,-0.007,0.047
-280,ForecastBench,DeepSeek,deepseek-v3-scratchpad-with-freeze-values,58.4,7237,"[58.0, 58.7]",Yes,<0.001,No,0.73,0.0,0.0,0.048,0.101
-,Vaticinus,Vaticinus,vati-2.0,58.4,2338,"[57.6, 59.1]",Yes,<0.001,No,0.71,0.0,0.0,0.02,0.103
-,Voicetree,Voicetree,voicetree-decisionflow-v1_scurve,58.4,968,"[57.3, 59.6]",Yes,<0.001,No,0.68,0.0,0.0,0.031,0.092
-280,Thinking Machines Lab,Thinking Machines Lab,Inkling with search,58.4,739,"[57.7, 59.1]",Yes,<0.001,No,0.70,0.0,0.0,0.011,0.101
-,Anonymous 9,Anonymous 9,auric-llm-2026-10-11,58.4,495,"[57.4, 59.3]",Yes,<0.001,No,0.70,0.0,0.0,0.001,0.047
-,Anonymous 40,Anonymous 40,ghost_5,58.4,490,"[56.9, 59.8]",Yes,<0.001,No,0.67,0.0,0.0,-0.006,0.07
-282,ForecastBench,Anthropic,claude-3-5-sonnet-20241022-scratchpad-with-freeze-values,58.3,10067,"[57.9, 58.6]",Yes,<0.001,No,0.77,0.0,0.0,0.046,0.102
-282,ForecastBench,OpenAI,o3-mini-2025-01-31-scratchpad-with-freeze-values,58.3,5795,"[57.9, 58.7]",Yes,<0.001,No,0.76,0.0,0.0,0.046,0.1
+,Anonymous 1,Anonymous 1,canopus,59.0,2428,"[58.3, 59.7]",Yes,<0.001,No,0.44,0.0,0.0,0.032,0.095
+254,ForecastBench,Anthropic,claude-sonnet-5-low-web-search-128k,59.0,1418,"[58.5, 59.5]",Yes,<0.001,No,0.43,0.0,0.0,-0.002,0.053
+,Anthral Labs,Anthral Labs,Anton,59.0,982,"[58.1, 59.9]",Yes,<0.001,No,0.44,0.0,0.0,0.03,0.103
+254,ForecastBench,Z.ai,glm-5.3-flash-high-web-search,59.0,928,"[58.3, 59.6]",Yes,<0.001,No,0.45,0.0,0.0,-0.002,0.042
+254,PRIORI.SH,Google,Gemini 3.7 Flash + PRIORI.SH Matched Control,59.0,732,"[58.2, 59.7]",Yes,<0.001,No,0.44,0.0,0.0,0.014,0.099
+,Afterflow,Afterflow,e12-competition-portfolio-v1-state,59.0,681,"[58.4, 59.6]",Yes,<0.001,No,0.45,0.0,0.0,0.015,0.133
+,Afterflow,Afterflow,e12-competition-portfolio-v1-state_research,59.0,681,"[58.4, 59.6]",Yes,<0.001,No,0.45,0.0,0.0,0.015,0.133
+254,Google,Google,G Rat,59.0,490,"[58.0, 60.0]",Yes,<0.001,No,0.44,0.0,0.0,-0.001,0.075
+258,ForecastBench,OpenAI,gpt-6-luna-standard-high-web-search,58.9,2550,"[58.3, 59.4]",Yes,<0.001,No,0.49,0.0,0.0,0.001,0.073
+,Anonymous 14,Anonymous 14,ensemble-scaffold-v0.4,58.9,2207,"[58.3, 59.5]",Yes,<0.001,No,0.46,0.0,0.0,0.017,0.107
+258,ForecastBench,OpenAI,gpt-5.6-luna-standard-xhigh-web-search,58.9,1418,"[58.3, 59.5]",Yes,<0.001,No,0.49,0.0,0.0,-0.003,0.053
+258,ForecastBench,OpenAI,gpt-6-luna-pro-low-web-search,58.9,1418,"[58.3, 59.6]",Yes,<0.001,No,0.45,0.0,0.0,-0.002,0.053
+258,ForecastBench,Z.ai,glm-5.3-high-web-search,58.9,928,"[58.3, 59.5]",Yes,<0.001,No,0.48,0.0,0.0,-0.003,0.041
+,Anonymous 10,Anonymous 10,dave-s,58.9,736,"[58.1, 59.7]",Yes,<0.001,No,0.47,0.0,0.0,0.021,0.117
+,Kerem Delikoyun,Anthropic,claude-sonnet-5,58.9,736,"[58.2, 59.6]",Yes,<0.001,No,0.47,0.0,0.0,0.021,0.117
+258,LightningRodLabs,LightningRodLabs,Clotho,58.9,490,"[57.9, 59.9]",Yes,<0.001,No,0.47,0.0,0.0,-0.002,0.075
+263,ForecastBench,Anthropic,claude-3-7-sonnet-20250219,58.8,17929,"[58.6, 59.0]",Yes,<0.001,No,0.51,0.0,0.0,0.045,0.101
+263,ForecastBench,OpenAI,gpt-5.6-sol-standard-low-web-search,58.8,1418,"[58.0, 59.6]",Yes,<0.001,No,0.53,0.0,0.0,-0.004,0.052
+263,Thinking Machines Lab,Thinking Machines Lab,eve-s,58.8,637,"[57.4, 60.2]",Yes,<0.001,No,0.52,0.0,0.0,0.004,0.135
+263,ForecastBench,ForecastBench,Public median forecast,58.8,521,"[57.3, 60.4]",Yes,<0.001,—,—,0.0,0.0,0.059,0.124
+263,Yhat Labs,Yhat Labs,trikal-3,58.8,487,"[57.9, 59.8]",Yes,<0.001,No,0.50,0.0,0.0,-0.002,0.032
+,Anonymous 29,Anonymous 29,Mantou,58.8,441,"[57.5, 60.2]",Yes,<0.001,No,0.52,0.0,0.0,-0.005,0.05
+,Anonymous 11,Anonymous 11,jforecast-router-v1,58.7,2780,"[58.1, 59.3]",Yes,<0.001,No,0.55,0.0,0.0,0.007,0.112
+268,ForecastBench,xAI,grok-4.7-xhigh-web-x-search,58.7,1913,"[57.9, 59.6]",Yes,<0.001,No,0.53,0.0,0.0,-0.002,0.051
+268,PathFi,PathFi,PathFi-F6,58.7,1666,"[58.0, 59.3]",Yes,<0.001,No,0.58,0.0,0.0,0.005,0.089
+268,limeforecast,limeforecast,megaflash,58.7,968,"[57.5, 59.8]",Yes,<0.001,No,0.56,0.0,0.0,0.033,0.095
+268,ForecastBench,Z.ai,glm-5.3-flash-low-web-search,58.7,928,"[57.9, 59.5]",Yes,<0.001,No,0.56,0.0,0.0,-0.005,0.039
+,Anonymous 10,Anonymous 10,carol,58.7,736,"[58.1, 59.3]",Yes,<0.001,No,0.54,0.0,0.0,0.019,0.116
+,Anonymous 10,Anonymous 10,carol-s,58.7,736,"[58.1, 59.3]",Yes,<0.001,No,0.57,0.0,0.0,0.019,0.115
+,Anonymous 1,Anonymous 1,arcturus,58.6,2428,"[58.0, 59.3]",Yes,<0.001,No,0.59,0.0,0.0,0.029,0.092
+272,ForecastBench,OpenAI,gpt-6-luna-standard-medium-web-search,58.6,1418,"[58.0, 59.3]",Yes,<0.001,No,0.60,0.0,0.0,-0.005,0.051
+272,ForecastBench,OpenAI,gpt-6-luna-standard-xhigh-web-search,58.6,1418,"[57.9, 59.3]",Yes,<0.001,No,0.59,0.0,0.0,-0.005,0.05
+,LightningRodLabs,LightningRodLabs,foresight-32b-V2,58.6,951,"[57.7, 59.4]",Yes,<0.001,No,0.60,0.0,0.0,0.038,0.089
+272,ForecastBench,Z.ai,glm-5.3-low-web-search,58.6,928,"[58.0, 59.2]",Yes,<0.001,No,0.63,0.0,0.0,-0.006,0.038
+272,Hunchfox,Hunchfox,hunchfox_ensemble_lite_2026-08-16,58.6,732,"[57.6, 59.5]",Yes,<0.001,No,0.62,0.0,0.0,0.01,0.095
+276,ForecastBench,DeepSeek,deepseek-r1-scratchpad-with-freeze-values,58.5,7237,"[58.1, 58.8]",Yes,<0.001,No,0.66,0.0,0.0,0.049,0.102
+276,ForecastBench,Anthropic,claude-sonnet-4-20250514,58.5,6946,"[58.2, 58.8]",Yes,<0.001,No,0.65,0.0,0.0,0.039,0.095
+276,ForecastBench,OpenAI,o3-mini-2025-01-31,58.5,5795,"[58.1, 58.8]",Yes,<0.001,No,0.68,0.0,0.0,0.048,0.102
+276,ForecastBench,OpenAI,gpt-6-luna-standard-low-web-search,58.5,1418,"[57.9, 59.2]",Yes,<0.001,No,0.63,0.0,0.0,-0.006,0.05
+,Voicetree,Voicetree,voicetree-decisionflow-v1,58.5,968,"[57.2, 59.7]",Yes,<0.001,No,0.65,0.0,0.0,0.031,0.093
+,Anonymous 29,Anonymous 29,Youtiao,58.5,441,"[57.4, 59.7]",Yes,<0.001,No,0.63,0.0,0.0,-0.007,0.047
+280,ForecastBench,DeepSeek,deepseek-v3-scratchpad-with-freeze-values,58.4,7237,"[58.0, 58.7]",Yes,<0.001,No,0.72,0.0,0.0,0.048,0.101
+,Vaticinus,Vaticinus,vati-2.0,58.4,2338,"[57.6, 59.1]",Yes,<0.001,No,0.70,0.0,0.0,0.02,0.103
+,Voicetree,Voicetree,voicetree-decisionflow-v1_scurve,58.4,968,"[57.2, 59.5]",Yes,<0.001,No,0.69,0.0,0.0,0.031,0.092
+280,Thinking Machines Lab,Thinking Machines Lab,Inkling with search,58.4,739,"[57.7, 59.0]",Yes,<0.001,No,0.71,0.0,0.0,0.011,0.101
+,Anonymous 9,Anonymous 9,auric-llm-2026-10-11,58.4,495,"[57.4, 59.4]",Yes,<0.001,No,0.67,0.0,0.0,0.001,0.047
+,Anonymous 40,Anonymous 40,ghost_5,58.4,490,"[56.9, 59.9]",Yes,<0.001,No,0.65,0.0,0.0,-0.006,0.07
+282,ForecastBench,Anthropic,claude-3-5-sonnet-20241022-scratchpad-with-freeze-values,58.3,10067,"[58.0, 58.6]",Yes,<0.001,No,0.77,0.0,0.0,0.046,0.102
+282,ForecastBench,OpenAI,o3-mini-2025-01-31-scratchpad-with-freeze-values,58.3,5795,"[57.9, 58.6]",Yes,<0.001,No,0.75,0.0,0.0,0.046,0.1
+,Anonymous 44,Anonymous 44,intel-store-forecaster-v1,58.3,985,"[57.7, 58.8]",Yes,<0.001,No,0.74,0.0,0.0,-0.004,0.057
 282,ForecastBench,xAI,grok-4.3-high-web-x-search,58.3,985,"[57.3, 59.3]",Yes,<0.001,No,0.72,0.0,0.0,-0.004,0.058
-282,PRIORI.SH,Google,Gemini 3.7 Flash + PRIORI.SH Full,58.3,732,"[57.4, 59.1]",Yes,<0.001,No,0.74,0.0,0.0,0.008,0.093
-,Google DeepMind,Google DeepMind,tungsten-feather,58.3,726,"[56.6, 60.0]",Yes,<0.001,No,0.68,0.0,0.0,0.017,0.093
-282,Future Principle,Future Principle,dyor-ensemble,58.3,490,"[57.0, 59.6]",Yes,<0.001,No,0.69,0.0,0.0,-0.007,0.07
-287,ForecastBench,Anthropic,claude-3-5-sonnet-20240620,58.2,18473,"[57.9, 58.4]",Yes,<0.001,No,0.79,0.0,0.0,0.053,0.1
+282,PRIORI.SH,Google,Gemini 3.7 Flash + PRIORI.SH Full,58.3,732,"[57.4, 59.1]",Yes,<0.001,No,0.72,0.0,0.0,0.008,0.093
+,Google DeepMind,Google DeepMind,tungsten-feather,58.3,726,"[56.6, 60.0]",Yes,<0.001,No,0.67,0.0,0.0,0.017,0.093
+282,Future Principle,Future Principle,dyor-ensemble,58.3,490,"[57.1, 59.6]",Yes,<0.001,No,0.68,0.0,0.0,-0.007,0.07
+287,ForecastBench,Anthropic,claude-3-5-sonnet-20240620,58.2,18473,"[58.0, 58.4]",Yes,<0.001,No,0.79,0.0,0.0,0.053,0.1
 287,ForecastBench,Anthropic,claude-3-5-sonnet-20240620-scratchpad-with-freeze-values,58.2,17085,"[57.9, 58.5]",Yes,<0.001,No,0.79,0.0,0.0,0.051,0.101
-287,ForecastBench,Anthropic,claude-3-5-sonnet-20241022,58.2,10067,"[57.9, 58.5]",Yes,<0.001,No,0.80,0.0,0.0,0.045,0.102
-287,ForecastBench,Moonshot AI,kimi-k2-instruct-0905,58.2,9779,"[57.9, 58.5]",Yes,<0.001,No,0.80,0.0,0.0,0.033,0.092
-287,ForecastBench,Google DeepMind,gemini-3.1-flash-lite,58.2,9716,"[57.9, 58.6]",Yes,<0.001,No,0.78,0.0,0.0,0.009,0.09
-,Anonymous 11,Anonymous 11,fs-panel-v1,58.2,1411,"[57.3, 59.2]",Yes,<0.001,No,0.73,0.0,0.0,0.003,0.106
-,Anonymous 1,Anonymous 1,bigdipper,58.2,1220,"[57.1, 59.2]",Yes,<0.001,No,0.76,0.0,0.0,0.027,0.075
-,Anonymous 44,Anonymous 44,intel-store-forecaster-v1,58.2,985,"[57.7, 58.8]",Yes,<0.001,No,0.77,0.0,0.0,-0.004,0.057
-,Voicetree,Voicetree,voicetree-decisionflow-v1_scurve_inverse,58.2,968,"[57.1, 59.4]",Yes,<0.001,No,0.73,0.0,0.0,0.029,0.091
-,Anonymous 10,Anonymous 10,bob-s,58.2,726,"[57.3, 59.0]",Yes,<0.001,No,0.76,0.0,0.0,0.016,0.093
-,Yhat Labs,Yhat Labs,8-ball,58.2,681,"[57.1, 59.4]",Yes,<0.001,No,0.75,0.0,0.0,0.008,0.127
-287,Future Principle,Future Principle,dyor,58.2,490,"[56.9, 59.5]",Yes,<0.001,No,0.73,0.0,0.0,-0.008,0.069
-293,ForecastBench,Anthropic,claude-haiku-4-5-20251001-1024,58.1,24783,"[57.9, 58.3]",Yes,<0.001,No,0.83,0.0,0.0,0.023,0.094
-293,ForecastBench,Qwen,qwen3-235b-a22b-fp8-tput-scratchpad-with-freeze-values,58.1,8437,"[57.7, 58.4]",Yes,<0.001,No,0.84,0.0,0.0,0.055,0.099
-293,ForecastBench,Anthropic,claude-opus-4-8-1024,58.1,7602,"[57.8, 58.5]",Yes,<0.001,No,0.81,0.0,0.0,0.008,0.088
-293,ForecastBench,Anthropic,claude-opus-4-8-adaptive-thinking-high-24000,58.1,5762,"[57.7, 58.5]",Yes,<0.001,No,0.80,0.0,0.0,0.004,0.087
-293,OracleMarkets,OracleMarkets,ensemble,58.1,5032,"[57.7, 58.6]",Yes,<0.001,No,0.80,0.0,0.0,0.017,0.091
-293,ForecastBench,OpenAI,gpt-4o-2024-11-20-web-search-scratchpad-with-freeze-values,58.1,1442,"[57.1, 59.0]",Yes,<0.001,No,0.80,0.0,0.0,0.051,0.096
-293,ForecastBench,OpenAI,gpt-5.6-luna-standard-high-web-search,58.1,1418,"[57.5, 58.7]",Yes,<0.001,No,0.80,0.0,0.0,-0.009,0.046
-293,ForecastBench,Anthropic,claude-3-5-sonnet-20240620-scratchpad-with-news,58.1,1384,"[57.4, 58.9]",Yes,<0.001,No,0.81,0.0,0.0,0.053,0.111
-293,ForecastBench,Anthropic,claude-3-5-sonnet-20240620-scratchpad-with-news-with-freeze-values,58.1,1384,"[57.4, 58.9]",Yes,<0.001,No,0.81,0.0,0.0,0.053,0.111
+287,ForecastBench,Anthropic,claude-3-5-sonnet-20241022,58.2,10067,"[57.9, 58.5]",Yes,<0.001,No,0.79,0.0,0.0,0.045,0.102
+287,ForecastBench,Moonshot AI,kimi-k2-instruct-0905,58.2,9779,"[57.9, 58.5]",Yes,<0.001,No,0.79,0.0,0.0,0.033,0.092
+287,ForecastBench,Google DeepMind,gemini-3.1-flash-lite,58.2,9716,"[57.9, 58.6]",Yes,<0.001,No,0.76,0.0,0.0,0.009,0.09
+,Anonymous 11,Anonymous 11,fs-panel-v1,58.2,1411,"[57.3, 59.2]",Yes,<0.001,No,0.72,0.0,0.0,0.003,0.106
+,Anonymous 1,Anonymous 1,bigdipper,58.2,1220,"[57.2, 59.2]",Yes,<0.001,No,0.75,0.0,0.0,0.027,0.075
+,Voicetree,Voicetree,voicetree-decisionflow-v1_scurve_inverse,58.2,968,"[57.1, 59.3]",Yes,<0.001,No,0.73,0.0,0.0,0.029,0.091
+,Anonymous 10,Anonymous 10,bob-s,58.2,726,"[57.3, 59.0]",Yes,<0.001,No,0.75,0.0,0.0,0.016,0.093
+,Yhat Labs,Yhat Labs,8-ball,58.2,681,"[57.1, 59.4]",Yes,<0.001,No,0.73,0.0,0.0,0.008,0.127
+287,Future Principle,Future Principle,dyor,58.2,490,"[56.9, 59.5]",Yes,<0.001,No,0.71,0.0,0.0,-0.008,0.069
+293,ForecastBench,Anthropic,claude-haiku-4-5-20251001-1024,58.1,24783,"[57.9, 58.3]",Yes,<0.001,No,0.82,0.0,0.0,0.023,0.094
+293,ForecastBench,Qwen,qwen3-235b-a22b-fp8-tput-scratchpad-with-freeze-values,58.1,8437,"[57.8, 58.4]",Yes,<0.001,No,0.83,0.0,0.0,0.055,0.099
+293,ForecastBench,Anthropic,claude-opus-4-8-1024,58.1,7602,"[57.8, 58.5]",Yes,<0.001,No,0.79,0.0,0.0,0.008,0.088
+293,ForecastBench,Anthropic,claude-opus-4-8-adaptive-thinking-high-24000,58.1,5762,"[57.7, 58.6]",Yes,<0.001,No,0.80,0.0,0.0,0.004,0.087
+293,OracleMarkets,OracleMarkets,ensemble,58.1,5032,"[57.8, 58.6]",Yes,<0.001,No,0.79,0.0,0.0,0.017,0.091
+293,ForecastBench,OpenAI,gpt-4o-2024-11-20-web-search-scratchpad-with-freeze-values,58.1,1442,"[57.2, 58.9]",Yes,<0.001,No,0.80,0.0,0.0,0.051,0.096
+293,ForecastBench,OpenAI,gpt-5.6-luna-standard-high-web-search,58.1,1418,"[57.5, 58.7]",Yes,<0.001,No,0.79,0.0,0.0,-0.009,0.046
+293,ForecastBench,Anthropic,claude-3-5-sonnet-20240620-scratchpad-with-news,58.1,1384,"[57.4, 58.8]",Yes,<0.001,No,0.80,0.0,0.0,0.053,0.111
+293,ForecastBench,Anthropic,claude-3-5-sonnet-20240620-scratchpad-with-news-with-freeze-values,58.1,1384,"[57.4, 58.8]",Yes,<0.001,No,0.80,0.0,0.0,0.053,0.111
 293,ForecastBench,Anthropic,claude-3-5-sonnet-20240620-superforecaster-with-news-1,58.1,1384,"[57.3, 58.9]",Yes,<0.001,No,0.82,0.0,0.0,0.053,0.111
-,LightningRodLabs,LightningRodLabs,foresight-v4 (low effort),58.1,726,"[57.2, 59.1]",Yes,<0.001,No,0.78,0.0,0.0,0.015,0.092
-,Anonymous 29,Anonymous 29,calibrated-baseline-v1,58.1,637,"[57.2, 59.0]",Yes,<0.001,No,0.78,0.0,0.0,-0.001,0.129
-,LightningRodLabs,LightningRodLabs,foresight-v5-indigo,58.1,495,"[57.2, 58.9]",Yes,<0.001,No,0.81,0.0,0.0,-0.002,0.044
-,Anonymous 62,Anonymous 62,loopy laplace fs,58.1,490,"[56.7, 59.4]",Yes,<0.001,No,0.76,0.0,0.0,-0.009,0.068
-293,OracleMarkets,OracleMarkets,ensemble_v3,58.1,487,"[56.9, 59.3]",Yes,<0.001,No,0.76,0.0,0.0,-0.008,0.026
-304,ForecastBench,OpenAI,gpt-4.1-2025-04-14,58.0,23086,"[57.8, 58.3]",Yes,<0.001,No,0.85,0.0,0.0,0.038,0.095
-304,ForecastBench,xAI,grok-beta,58.0,2885,"[57.6, 58.5]",Yes,<0.001,No,0.84,0.0,0.0,0.046,0.102
-304,ForecastBench,OpenAI,gpt-5.6-sol-non-reasoning-web-search,58.0,1418,"[57.0, 59.0]",Yes,<0.001,No,0.82,0.0,0.0,-0.01,0.045
-304,ForecastBench,OpenAI,gpt-5.6-terra-non-reasoning-web-search,58.0,1418,"[57.2, 58.7]",Yes,<0.001,No,0.84,0.0,0.0,-0.01,0.045
+,Google,Google,Golden Pumpkin,58.1,732,"[56.8, 59.2]",Yes,<0.001,No,0.78,0.0,0.0,0.006,0.091
+,LightningRodLabs,LightningRodLabs,foresight-v4 (low effort),58.1,726,"[57.2, 59.0]",Yes,<0.001,No,0.78,0.0,0.0,0.015,0.092
+,LightningRodLabs,LightningRodLabs,foresight-v5-indigo,58.1,495,"[57.2, 59.0]",Yes,<0.001,No,0.79,0.0,0.0,-0.002,0.044
+,Anonymous 62,Anonymous 62,loopy laplace fs,58.1,490,"[56.8, 59.5]",Yes,<0.001,No,0.74,0.0,0.0,-0.009,0.068
+293,OracleMarkets,OracleMarkets,ensemble_v3,58.1,487,"[57.0, 59.4]",Yes,<0.001,No,0.75,0.0,0.0,-0.008,0.026
+304,ForecastBench,OpenAI,gpt-4.1-2025-04-14,58.0,23086,"[57.7, 58.3]",Yes,<0.001,No,0.85,0.0,0.0,0.038,0.095
+304,ForecastBench,xAI,grok-beta,58.0,2885,"[57.6, 58.5]",Yes,<0.001,No,0.83,0.0,0.0,0.046,0.102
+304,ForecastBench,OpenAI,gpt-5.6-sol-non-reasoning-web-search,58.0,1418,"[57.0, 59.0]",Yes,<0.001,No,0.79,0.0,0.0,-0.01,0.045
+304,ForecastBench,OpenAI,gpt-5.6-terra-non-reasoning-web-search,58.0,1418,"[57.2, 58.8]",Yes,<0.001,No,0.83,0.0,0.0,-0.01,0.045
 ,Anonymous 1,Anonymous 1,bootis,58.0,1208,"[57.1, 58.9]",Yes,<0.001,No,0.83,0.0,0.0,0.022,0.101
-,Anonymous 10,Anonymous 10,alice,58.0,876,"[57.3, 58.6]",Yes,<0.001,No,0.84,0.0,0.0,0.022,0.098
-,Thinking Machines Lab,Thinking Machines Lab,Inkling-Small with search,58.0,739,"[57.0, 58.9]",Yes,<0.001,No,0.83,0.0,0.0,0.008,0.097
-,Google,Google,Golden Pumpkin,58.0,732,"[56.8, 59.4]",Yes,<0.001,No,0.78,0.0,0.0,0.006,0.091
-,Anonymous 49,Anonymous 49,debate-v1,58.0,495,"[57.0, 59.0]",Yes,<0.001,No,0.82,0.0,0.0,-0.003,0.043
-,Anonymous 56,Anonymous 56,S-lean v3 with research and dataset simulations (set 1),58.0,490,"[56.9, 59.1]",Yes,<0.001,No,0.82,0.0,0.0,-0.009,0.067
-,Anonymous 56,Anonymous 56,S-lean v3 with research and dataset simulations (set 2),58.0,490,"[56.9, 59.1]",Yes,<0.001,No,0.82,0.0,0.0,-0.009,0.067
-,Anonymous 56,Anonymous 56,S-lean v3 with research and dataset simulations (set 3),58.0,490,"[56.9, 59.1]",Yes,<0.001,No,0.82,0.0,0.0,-0.009,0.067
-,Anonymous 90,Anonymous 90,ensemble_v3,58.0,441,"[56.7, 59.3]",Yes,<0.001,No,0.81,0.0,0.0,-0.012,0.043
-308,ForecastBench,Google DeepMind,gemini-2.5-flash,57.9,8305,"[57.5, 58.3]",Yes,<0.001,No,0.88,0.0,0.0,0.032,0.087
+,Anonymous 10,Anonymous 10,alice,58.0,876,"[57.4, 58.6]",Yes,<0.001,No,0.83,0.0,0.0,0.022,0.098
+,Thinking Machines Lab,Thinking Machines Lab,Inkling-Small with search,58.0,739,"[57.0, 58.9]",Yes,<0.001,No,0.81,0.0,0.0,0.008,0.097
+,Anonymous 29,Anonymous 29,calibrated-baseline-v1,58.0,637,"[57.0, 59.0]",Yes,<0.001,No,0.81,0.0,0.0,-0.002,0.128
+,Anonymous 49,Anonymous 49,debate-v1,58.0,495,"[57.0, 59.0]",Yes,<0.001,No,0.81,0.0,0.0,-0.003,0.043
+,Anonymous 56,Anonymous 56,S-lean v3 with research and dataset simulations (set 1),58.0,490,"[56.9, 59.0]",Yes,<0.001,No,0.80,0.0,0.0,-0.009,0.067
+,Anonymous 56,Anonymous 56,S-lean v3 with research and dataset simulations (set 2),58.0,490,"[56.9, 59.0]",Yes,<0.001,No,0.80,0.0,0.0,-0.009,0.067
+,Anonymous 56,Anonymous 56,S-lean v3 with research and dataset simulations (set 3),58.0,490,"[56.9, 59.0]",Yes,<0.001,No,0.80,0.0,0.0,-0.009,0.067
+,Anonymous 90,Anonymous 90,ensemble_v3,58.0,441,"[56.7, 59.2]",Yes,<0.001,No,0.80,0.0,0.0,-0.012,0.043
+308,ForecastBench,Google DeepMind,gemini-2.5-flash,57.9,8305,"[57.5, 58.3]",Yes,<0.001,No,0.87,0.0,0.0,0.032,0.087
 308,ForecastBench,Anthropic,claude-3-opus-20240229,57.9,7030,"[57.5, 58.3]",Yes,<0.001,No,0.88,0.0,0.0,0.051,0.104
-308,ForecastBench,OpenAI,gpt-5.6-luna-standard-medium-web-search,57.9,1418,"[57.3, 58.4]",Yes,<0.001,No,0.88,0.0,0.0,-0.011,0.044
-,Thinking Machines Lab,Thinking Machines Lab,Inkling-Small,57.9,739,"[56.9, 58.8]",Yes,<0.001,No,0.85,0.0,0.0,0.007,0.097
+308,ForecastBench,OpenAI,gpt-5.6-luna-standard-medium-web-search,57.9,1418,"[57.3, 58.4]",Yes,<0.001,No,0.86,0.0,0.0,-0.011,0.044
+,Thinking Machines Lab,Thinking Machines Lab,Inkling-Small,57.9,739,"[57.0, 58.9]",Yes,<0.001,No,0.83,0.0,0.0,0.007,0.097
 ,Afterflow,Afterflow,e12-competition-portfolio-v1-conservative,57.9,681,"[57.3, 58.6]",Yes,<0.001,No,0.85,0.0,0.0,0.006,0.125
 ,Anonymous 153,Anonymous 153,xumi-guided,57.9,441,"[56.5, 59.3]",Yes,<0.001,No,0.81,0.0,0.0,-0.012,0.042
 ,Anonymous 153,Anonymous 153,xumi-stat,57.9,441,"[56.5, 59.3]",Yes,<0.001,No,0.81,0.0,0.0,-0.012,0.042
 308,Renlab,Renlab,xumi-stat,57.9,441,"[56.5, 59.3]",Yes,<0.001,No,0.81,0.0,0.0,-0.012,0.042
-,Anonymous 1,Anonymous 1,vega,57.8,3533,"[57.2, 58.4]",Yes,<0.001,No,0.89,0.0,0.0,0.027,0.095
-312,limeforecast,limeforecast,limeforecast ensemble_crowdadj,57.8,967,"[56.6, 59.0]",Yes,<0.001,No,0.86,0.0,0.0,0.029,0.092
+,Anonymous 1,Anonymous 1,vega,57.8,3533,"[57.2, 58.4]",Yes,<0.001,No,0.88,0.0,0.0,0.027,0.095
+312,limeforecast,limeforecast,limeforecast ensemble_crowdadj,57.8,967,"[56.6, 58.9]",Yes,<0.001,No,0.84,0.0,0.0,0.029,0.092
 ,Anonymous 49,Anonymous 49,calibrated-baseline-v1,57.8,495,"[56.6, 58.9]",Yes,<0.001,No,0.86,0.0,0.0,-0.005,0.042
-,Anonymous 90,Anonymous 90,ensemble_v2,57.8,441,"[56.7, 59.0]",Yes,<0.001,No,0.85,0.0,0.0,-0.013,0.042
-313,ForecastBench,OpenAI,gpt-5.1-2025-11-13,57.7,10949,"[57.4, 58.0]",Yes,<0.001,No,0.93,0.0,0.0,0.03,0.092
-314,ForecastBench,Anthropic,claude-sonnet-4-20250514-scratchpad-with-freeze-values,57.6,2818,"[57.0, 58.0]",Yes,<0.001,No,0.94,0.0,0.0,0.049,0.086
+,Anonymous 90,Anonymous 90,ensemble_v2,57.8,441,"[56.6, 59.0]",Yes,<0.001,No,0.84,0.0,0.0,-0.013,0.042
+313,ForecastBench,OpenAI,gpt-5.1-2025-11-13,57.7,10949,"[57.4, 58.0]",Yes,<0.001,No,0.92,0.0,0.0,0.03,0.092
+314,ForecastBench,Anthropic,claude-sonnet-4-20250514-scratchpad-with-freeze-values,57.6,2818,"[57.0, 58.1]",Yes,<0.001,No,0.93,0.0,0.0,0.049,0.086
 ,Anonymous 1,Anonymous 1,rigel,57.6,1208,"[56.7, 58.6]",Yes,<0.001,No,0.90,0.0,0.0,0.019,0.098
-,Anonymous 32,Anonymous 32,Elijah Newshaw 0.1,57.6,495,"[56.4, 58.8]",Yes,<0.001,No,0.91,0.0,0.0,-0.006,0.04
-,Anonymous 32,Anonymous 32,Elijah Newshaw TS 0.1,57.6,495,"[56.4, 58.8]",Yes,<0.001,No,0.91,0.0,0.0,-0.006,0.04
-315,ForecastBench,OpenAI,gpt-4-turbo-2024-04-09,57.5,7030,"[57.1, 57.9]",Yes,<0.001,No,0.96,0.0,0.0,0.048,0.101
-,Anonymous 51,Anonymous 51,openclaw-plaincode-v1,57.5,1418,"[56.7, 58.4]",Yes,<0.001,No,0.93,0.0,0.0,-0.014,0.041
-,Anonymous 1,Anonymous 1,polaris,57.5,1208,"[56.6, 58.5]",Yes,<0.001,No,0.92,0.0,0.0,0.018,0.097
-316,ForecastBench,Meta,meta-llama-3.1-405b-instruct-turbo,57.4,2830,"[57.0, 57.8]",Yes,<0.001,No,0.97,0.0,0.0,0.035,0.102
-,Cenva Intelligence,Cenva Intelligence,cenva-experimental-v1,57.4,1475,"[56.4, 58.4]",Yes,<0.001,No,0.93,0.0,0.0,0.006,0.099
-316,ForecastBench,OpenAI,gpt-4o-2024-11-20-web-search,57.4,1442,"[56.4, 58.3]",Yes,<0.001,No,0.95,0.0,0.0,0.045,0.09
-316,ForecastBench,Google DeepMind,gemini-1.5-pro-scratchpad-with-freeze-values,57.4,1384,"[56.6, 58.1]",Yes,<0.001,No,0.96,0.0,0.0,0.047,0.105
-,Anonymous 1,Anonymous 1,centauri,57.4,1208,"[56.5, 58.4]",Yes,<0.001,No,0.94,0.0,0.0,0.017,0.095
-,Anonymous 1,Anonymous 1,sirius,57.4,1208,"[56.4, 58.4]",Yes,<0.001,No,0.93,0.0,0.0,0.017,0.096
-,Yhat Labs,Yhat Labs,bitmodel,57.4,730,"[56.2, 58.6]",Yes,<0.001,No,0.93,0.0,0.0,-0.01,0.079
-316,Thinking Machines Lab,Thinking Machines Lab,eve,57.4,637,"[55.8, 58.9]",Yes,<0.001,No,0.90,0.0,0.0,-0.007,0.123
-320,PolyLedger,PolyLedger,polyledger-core,57.3,2143,"[56.8, 57.9]",Yes,<0.001,No,0.97,0.0,0.0,-0.004,0.094
-320,PolyLedger,PolyLedger,polyledger-pure,57.3,2143,"[56.8, 57.9]",Yes,<0.001,No,0.97,0.0,0.0,-0.004,0.094
-320,PRIORI.SH,Anthropic,Claude Sonnet 5 + PRIORI.SH Full,57.3,732,"[56.5, 58.1]",Yes,<0.001,No,0.96,0.0,0.0,-0.0,0.085
-,Anonymous 29,Anonymous 29,reference-class-v1,57.3,637,"[56.2, 58.2]",Yes,<0.001,No,0.96,0.0,0.0,-0.008,0.122
-323,ForecastBench,Qwen,qwen3-235b-a22b-thinking-2507,57.2,6902,"[56.8, 57.7]",Yes,<0.001,No,0.98,0.0,0.0,0.023,0.081
-323,ForecastBench,Moonshot AI,kimi-k2-instruct,57.2,6634,"[56.9, 57.6]",Yes,<0.001,No,0.98,0.0,0.0,0.04,0.082
-325,ForecastBench,Meta,meta-llama-3.1-405b-instruct-turbo-scratchpad-with-freeze-values,57.1,2830,"[56.6, 57.4]",Yes,<0.001,No,0.99,0.0,0.0,0.032,0.099
-,LightningRodLabs,LightningRodLabs,ensemble,57.1,1917,"[56.4, 57.8]",Yes,<0.001,No,0.98,0.0,0.0,0.031,0.098
-325,Kala,Kala,Kala-1 8B,57.1,490,"[55.9, 58.3]",Yes,<0.001,No,0.96,0.0,0.0,-0.017,0.06
-,Cenva Intelligence,Cenva Intelligence,cenva-engine-v1,57.0,1475,"[56.0, 58.1]",Yes,<0.001,No,0.97,0.0,0.0,0.003,0.095
-,Cenva Intelligence,Cenva Intelligence,cenva-market-v1,57.0,1475,"[56.0, 58.1]",Yes,<0.001,No,0.97,0.0,0.0,0.003,0.095
-327,ForecastBench,OpenAI,gpt-5.6-luna-standard-low-web-search,57.0,1418,"[56.4, 57.7]",Yes,<0.001,No,0.99,0.0,0.0,-0.018,0.037
-327,ForecastBench,Z.ai,glm-4.5-air-fp8-scratchpad-with-freeze-values,57.0,1403,"[56.1, 57.8]",Yes,<0.001,No,0.98,0.0,0.0,0.036,0.08
+,Anonymous 32,Anonymous 32,Elijah Newshaw 0.1,57.6,495,"[56.4, 58.8]",Yes,<0.001,No,0.90,0.0,0.0,-0.006,0.04
+,Anonymous 32,Anonymous 32,Elijah Newshaw TS 0.1,57.6,495,"[56.4, 58.8]",Yes,<0.001,No,0.90,0.0,0.0,-0.006,0.04
+315,ForecastBench,OpenAI,gpt-4-turbo-2024-04-09,57.5,7030,"[57.1, 57.8]",Yes,<0.001,No,0.95,0.0,0.0,0.048,0.101
+,Anonymous 51,Anonymous 51,openclaw-plaincode-v1,57.5,1418,"[56.7, 58.4]",Yes,<0.001,No,0.92,0.0,0.0,-0.014,0.041
+,Anonymous 1,Anonymous 1,polaris,57.5,1208,"[56.7, 58.5]",Yes,<0.001,No,0.91,0.0,0.0,0.018,0.097
+316,ForecastBench,Meta,meta-llama-3.1-405b-instruct-turbo,57.4,2830,"[57.0, 57.8]",Yes,<0.001,No,0.96,0.0,0.0,0.035,0.102
+,Cenva Intelligence,Cenva Intelligence,cenva-experimental-v1,57.4,1475,"[56.5, 58.4]",Yes,<0.001,No,0.92,0.0,0.0,0.006,0.099
+316,ForecastBench,OpenAI,gpt-4o-2024-11-20-web-search,57.4,1442,"[56.5, 58.2]",Yes,<0.001,No,0.95,0.0,0.0,0.045,0.09
+316,ForecastBench,Google DeepMind,gemini-1.5-pro-scratchpad-with-freeze-values,57.4,1384,"[56.6, 58.0]",Yes,<0.001,No,0.96,0.0,0.0,0.047,0.105
+,Anonymous 1,Anonymous 1,centauri,57.4,1208,"[56.4, 58.3]",Yes,<0.001,No,0.94,0.0,0.0,0.017,0.095
+,Anonymous 1,Anonymous 1,sirius,57.4,1208,"[56.4, 58.4]",Yes,<0.001,No,0.92,0.0,0.0,0.017,0.096
+,Yhat Labs,Yhat Labs,bitmodel,57.4,730,"[56.2, 58.5]",Yes,<0.001,No,0.93,0.0,0.0,-0.01,0.079
+316,Thinking Machines Lab,Thinking Machines Lab,eve,57.4,637,"[55.7, 59.0]",Yes,<0.001,No,0.90,0.0,0.0,-0.007,0.123
+320,PolyLedger,PolyLedger,polyledger-core,57.3,2143,"[56.8, 57.8]",Yes,<0.001,No,0.96,0.0,0.0,-0.004,0.094
+320,PolyLedger,PolyLedger,polyledger-pure,57.3,2143,"[56.8, 57.8]",Yes,<0.001,No,0.96,0.0,0.0,-0.004,0.094
+320,PRIORI.SH,Anthropic,Claude Sonnet 5 + PRIORI.SH Full,57.3,732,"[56.5, 58.1]",Yes,<0.001,No,0.95,0.0,0.0,-0.0,0.085
+323,ForecastBench,Qwen,qwen3-235b-a22b-thinking-2507,57.2,6902,"[56.8, 57.7]",Yes,<0.001,No,0.97,0.0,0.0,0.023,0.081
+323,ForecastBench,Moonshot AI,kimi-k2-instruct,57.2,6634,"[56.8, 57.6]",Yes,<0.001,No,0.97,0.0,0.0,0.04,0.082
+,Anonymous 29,Anonymous 29,reference-class-v1,57.2,637,"[56.2, 58.2]",Yes,<0.001,No,0.95,0.0,0.0,-0.009,0.121
+325,ForecastBench,Meta,meta-llama-3.1-405b-instruct-turbo-scratchpad-with-freeze-values,57.1,2830,"[56.6, 57.5]",Yes,<0.001,No,0.99,0.0,0.0,0.032,0.099
+,LightningRodLabs,LightningRodLabs,ensemble,57.1,1917,"[56.5, 57.8]",Yes,<0.001,No,0.98,0.0,0.0,0.031,0.098
+325,ForecastBench,OpenAI,gpt-5.6-luna-standard-low-web-search,57.1,1418,"[56.4, 57.7]",Yes,<0.001,No,0.98,0.0,0.0,-0.018,0.037
+325,Kala,Kala,Kala-1 8B,57.1,490,"[56.0, 58.2]",Yes,<0.001,No,0.96,0.0,0.0,-0.017,0.06
+,Cenva Intelligence,Cenva Intelligence,cenva-engine-v1,57.0,1475,"[56.1, 58.1]",Yes,<0.001,No,0.97,0.0,0.0,0.003,0.095
+,Cenva Intelligence,Cenva Intelligence,cenva-market-v1,57.0,1475,"[56.1, 58.1]",Yes,<0.001,No,0.97,0.0,0.0,0.003,0.095
+328,ForecastBench,Z.ai,glm-4.5-air-fp8-scratchpad-with-freeze-values,57.0,1403,"[56.1, 57.8]",Yes,<0.001,No,0.98,0.0,0.0,0.036,0.08
 329,ForecastBench,DeepSeek,deepseek-v3.1,56.9,15562,"[56.6, 57.1]",Yes,<0.001,No,0.99,0.0,0.0,0.022,0.086
-329,ForecastBench,DeepSeek,deepseek-v3,56.9,7237,"[56.6, 57.2]",Yes,<0.001,No,1.00,0.0,0.0,0.036,0.088
+329,ForecastBench,DeepSeek,deepseek-v3,56.9,7237,"[56.6, 57.2]",Yes,<0.001,No,0.99,0.0,0.0,0.036,0.088
 ,Anonymous 8,Anonymous 8,ensemble (critique-5-95),56.9,982,"[55.8, 58.0]",Yes,<0.001,No,0.98,0.0,0.0,0.012,0.086
 ,Google,Google,Dark Rose,56.9,732,"[55.7, 58.2]",Yes,<0.001,No,0.97,0.0,0.0,-0.004,0.081
 329,PathFi,PathFi,PathFi-F5-XL,56.9,732,"[56.1, 57.8]",Yes,<0.001,No,0.98,0.0,0.0,-0.004,0.081
 332,ForecastBench,xAI,grok-4.20-0309-non-reasoning,56.8,10531,"[56.6, 57.1]",Yes,<0.001,No,0.99,0.0,0.0,0.002,0.08
-332,ForecastBench,Anthropic,claude-3-opus-20240229-scratchpad-with-freeze-values,56.8,7030,"[56.5, 57.2]",Yes,<0.001,No,1.00,0.0,0.0,0.042,0.095
+332,ForecastBench,Anthropic,claude-3-opus-20240229-scratchpad-with-freeze-values,56.8,7030,"[56.5, 57.2]",Yes,<0.001,No,0.99,0.0,0.0,0.042,0.095
 ,Anonymous 8,Anonymous 8,ensemble (critique-1-99),56.8,982,"[55.7, 57.9]",Yes,<0.001,No,0.98,0.0,0.0,0.012,0.085
 ,Anonymous 8,Anonymous 8,ensemble (nocritique-1-99),56.8,982,"[55.7, 57.9]",Yes,<0.001,No,0.98,0.0,0.0,0.012,0.085
-332,Zeno Vision,Zeno Vision,Zeno Divergent,56.8,977,"[56.1, 57.4]",Yes,<0.001,No,0.99,0.0,0.0,-0.02,0.036
-,Anonymous 73,Anonymous 73,A73-1,56.8,441,"[55.6, 58.1]",Yes,<0.001,No,0.98,0.0,0.0,-0.022,0.033
-,Anonymous 4,Anonymous 4,excited-seal,56.7,12723,"[56.4, 57.1]",Yes,<0.001,No,1.00,0.0,0.0,0.015,0.089
+332,Zeno Vision,Zeno Vision,Zeno Divergent,56.8,977,"[56.2, 57.4]",Yes,<0.001,No,0.99,0.0,0.0,-0.02,0.036
+,Anonymous 73,Anonymous 73,A73-1,56.8,441,"[55.6, 58.0]",Yes,<0.001,No,0.98,0.0,0.0,-0.022,0.033
+,Anonymous 4,Anonymous 4,excited-seal,56.7,12723,"[56.4, 57.1]",Yes,<0.001,No,0.99,0.0,0.0,0.015,0.089
 335,ForecastBench,Meta,llama-4-maverick-17b-128e-instruct-fp8-scratchpad-with-freeze-values,56.7,5734,"[56.3, 57.0]",Yes,<0.001,No,1.00,0.0,0.0,0.029,0.088
 336,ForecastBench,OpenAI,gpt-5-nano-2025-08-07,56.6,26186,"[56.3, 56.9]",Yes,<0.001,No,1.00,0.0,0.0,0.012,0.081
 336,ForecastBench,Mistral AI,magistral-medium-2506-scratchpad-with-freeze-values,56.6,1415,"[55.8, 57.4]",Yes,<0.001,No,0.99,0.0,0.0,0.049,0.079
 338,ForecastBench,Google DeepMind,gemini-1.5-pro-scratchpad-with-news,56.5,1384,"[55.7, 57.4]",Yes,<0.001,No,1.00,0.0,0.0,0.04,0.097
 338,ForecastBench,Google DeepMind,gemini-1.5-pro-scratchpad-with-news-with-freeze-values,56.5,1384,"[55.7, 57.4]",Yes,<0.001,No,1.00,0.0,0.0,0.04,0.097
-338,ForecastBench,Qwen,qwen1.5-110b-chat-scratchpad-with-freeze-values,56.5,1384,"[55.8, 57.2]",Yes,<0.001,No,1.00,0.0,0.0,0.039,0.097
+338,ForecastBench,Qwen,qwen1.5-110b-chat-scratchpad-with-freeze-values,56.5,1384,"[55.7, 57.2]",Yes,<0.001,No,1.00,0.0,0.0,0.039,0.097
 341,ForecastBench,OpenAI,gpt-4-turbo-2024-04-09-scratchpad-with-freeze-values,56.4,7030,"[56.0, 56.7]",Yes,<0.001,No,1.00,0.0,0.0,0.038,0.091
-341,ForecastBench,OpenAI,gpt-5.4-mini-2026-03-17,56.4,6676,"[55.9, 56.8]",Yes,<0.001,No,1.00,0.0,0.0,0.011,0.083
-341,ForecastBench,Qwen,qwq-32b-preview-scratchpad-with-freeze-values,56.4,4352,"[55.8, 57.0]",Yes,<0.001,No,1.00,0.0,0.0,0.028,0.084
+341,ForecastBench,OpenAI,gpt-5.4-mini-2026-03-17,56.4,6676,"[56.0, 56.8]",Yes,<0.001,No,1.00,0.0,0.0,0.011,0.083
+341,ForecastBench,Qwen,qwq-32b-preview-scratchpad-with-freeze-values,56.4,4352,"[55.7, 57.0]",Yes,<0.001,No,1.00,0.0,0.0,0.028,0.084
 341,ForecastBench,Anthropic,claude-3-opus-20240229-superforecaster-with-news-1,56.4,1384,"[55.6, 57.2]",Yes,<0.001,No,1.00,0.0,0.0,0.039,0.096
-341,Valory,Valory,Olas-Predict-R1-14B,56.4,1132,"[55.4, 57.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.016,0.077
-,PathFi,PathFi,PathFi-F5,56.4,732,"[55.6, 57.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.008,0.077
-,Google,Google,Crimson Owl,56.4,730,"[55.2, 57.7]",Yes,<0.001,No,0.99,0.0,0.0,-0.018,0.071
-,Google,Google,Silver Fox,56.4,730,"[55.0, 58.0]",Yes,<0.001,No,0.98,0.0,0.0,-0.018,0.071
-,Anonymous 33,Anonymous 33,agentic-v1,56.4,681,"[55.7, 57.2]",Yes,<0.001,No,1.00,0.0,0.0,-0.007,0.111
+341,Valory,Valory,Olas-Predict-R1-14B,56.4,1132,"[55.4, 57.4]",Yes,<0.001,No,0.99,0.0,0.0,-0.016,0.077
+,PathFi,PathFi,PathFi-F5,56.4,732,"[55.6, 57.4]",Yes,<0.001,No,0.99,0.0,0.0,-0.008,0.077
+,Google,Google,Crimson Owl,56.4,730,"[55.1, 57.8]",Yes,<0.001,No,0.99,0.0,0.0,-0.018,0.071
+,Google,Google,Silver Fox,56.4,730,"[54.9, 58.0]",Yes,<0.001,No,0.98,0.0,0.0,-0.018,0.071
+,Anonymous 33,Anonymous 33,agentic-v1,56.4,681,"[55.7, 57.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.007,0.111
 346,ForecastBench,Meta,llama-3.3-70b-instruct-turbo-scratchpad-with-freeze-values,56.3,10067,"[56.0, 56.6]",Yes,<0.001,No,1.00,0.0,0.0,0.029,0.085
 346,ForecastBench,Google DeepMind,gemini-2.0-flash-lite-001-scratchpad-with-freeze-values,56.3,2885,"[55.6, 56.9]",Yes,<0.001,No,1.00,0.0,0.0,0.031,0.087
-,LightningRodLabs,LightningRodLabs,foresight-v5-amber,56.3,495,"[55.1, 57.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.017,0.029
-348,OracleMarkets,OracleMarkets,ensemble_v2,56.2,1472,"[55.3, 57.2]",Yes,<0.001,No,1.00,0.0,0.0,-0.022,0.03
-,Anonymous 29,Anonymous 29,Tangyuan,56.2,490,"[54.6, 57.8]",Yes,<0.001,No,0.99,0.0,0.0,-0.025,0.051
-,Google DeepMind,Google DeepMind,copper-teapot,56.1,979,"[54.1, 58.0]",Yes,<0.001,No,0.99,0.0,0.0,0.01,0.093
+346,OracleMarkets,OracleMarkets,ensemble_v2,56.3,1472,"[55.3, 57.3]",Yes,<0.001,No,0.99,0.0,0.0,-0.022,0.03
+,LightningRodLabs,LightningRodLabs,foresight-v5-amber,56.3,495,"[55.2, 57.4]",Yes,<0.001,No,0.99,0.0,0.0,-0.017,0.029
+,Anonymous 29,Anonymous 29,Tangyuan,56.2,490,"[54.6, 57.7]",Yes,<0.001,No,0.99,0.0,0.0,-0.025,0.051
+,Google DeepMind,Google DeepMind,copper-teapot,56.1,979,"[54.1, 58.0]",Yes,<0.001,No,0.98,0.0,0.0,0.01,0.093
 349,ForecastBench,Qwen,qwen2.5-72b-instruct-turbo,56.0,2830,"[55.5, 56.5]",Yes,<0.001,No,1.00,0.0,0.0,0.023,0.09
 349,ForecastBench,DeepSeek,deepseek-v4-pro,56.0,1840,"[55.2, 56.9]",Yes,<0.001,No,1.00,0.0,0.0,0.001,0.07
 349,ForecastBench,Google DeepMind,gemma-4-31b-it,56.0,982,"[55.0, 57.0]",Yes,<0.001,No,1.00,0.0,0.0,0.005,0.078
 ,Anonymous 40,Anonymous 40,ghost_3,56.0,495,"[54.2, 57.7]",Yes,<0.001,No,0.99,0.0,0.0,-0.02,0.026
 352,ForecastBench,OpenAI,gpt-4-0613,55.9,1384,"[55.1, 56.7]",Yes,<0.001,No,1.00,0.0,0.0,0.035,0.092
 353,ForecastBench,Z.ai,glm-4.5-air-fp8,55.8,3831,"[55.3, 56.4]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.069
-353,ForecastBench,OpenAI,gpt-4o-2024-05-13-scratchpad-with-news,55.8,1384,"[54.9, 56.7]",Yes,<0.001,No,1.00,0.0,0.0,0.033,0.091
-353,ForecastBench,OpenAI,gpt-4o-2024-05-13-scratchpad-with-news-with-freeze-values,55.8,1384,"[54.9, 56.7]",Yes,<0.001,No,1.00,0.0,0.0,0.033,0.091
+353,ForecastBench,OpenAI,gpt-4o-2024-05-13-scratchpad-with-news,55.8,1384,"[54.8, 56.6]",Yes,<0.001,No,1.00,0.0,0.0,0.033,0.091
+353,ForecastBench,OpenAI,gpt-4o-2024-05-13-scratchpad-with-news-with-freeze-values,55.8,1384,"[54.8, 56.6]",Yes,<0.001,No,1.00,0.0,0.0,0.033,0.091
 356,ForecastBench,Mistral AI,mistral-large-2407,55.7,9998,"[55.3, 56.0]",Yes,<0.001,No,1.00,0.0,0.0,0.027,0.081
-356,ForecastBench,Qwen,qwen1.5-110b-chat-scratchpad-with-news,55.7,1384,"[54.9, 56.6]",Yes,<0.001,No,1.00,0.0,0.0,0.033,0.09
-356,ForecastBench,Qwen,qwen1.5-110b-chat-scratchpad-with-news-with-freeze-values,55.7,1384,"[54.9, 56.6]",Yes,<0.001,No,1.00,0.0,0.0,0.033,0.09
+356,ForecastBench,Qwen,qwen1.5-110b-chat-scratchpad-with-news,55.7,1384,"[54.9, 56.5]",Yes,<0.001,No,1.00,0.0,0.0,0.033,0.09
+356,ForecastBench,Qwen,qwen1.5-110b-chat-scratchpad-with-news-with-freeze-values,55.7,1384,"[54.9, 56.5]",Yes,<0.001,No,1.00,0.0,0.0,0.033,0.09
 356,DIADE,DIADE,DIADE-1,55.7,977,"[54.8, 56.7]",Yes,<0.001,No,1.00,0.0,0.0,-0.029,0.027
 360,DIADE,DIADE,DIADE-0,55.6,1418,"[54.9, 56.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.031,0.025
-360,ForecastBench,Mistral AI,mistral-large-latest-scratchpad-with-freeze-values,55.6,1384,"[54.9, 56.4]",Yes,<0.001,No,1.00,0.0,0.0,0.032,0.089
+360,ForecastBench,Mistral AI,mistral-large-latest-scratchpad-with-freeze-values,55.6,1384,"[54.8, 56.3]",Yes,<0.001,No,1.00,0.0,0.0,0.032,0.089
 360,ForecastBench,OpenAI,gpt-4-0613-scratchpad-with-freeze-values,55.6,1384,"[54.9, 56.4]",Yes,<0.001,No,1.00,0.0,0.0,0.032,0.09
-363,ForecastBench,Mistral AI,mistral-large-2411,55.5,4206,"[55.1, 56.0]",Yes,<0.001,No,1.00,0.0,0.0,0.039,0.068
+363,ForecastBench,Mistral AI,mistral-large-2411,55.5,4206,"[55.0, 56.0]",Yes,<0.001,No,1.00,0.0,0.0,0.039,0.068
 ,Anonymous 11,Anonymous 11,jforecast-router,55.5,2201,"[55.0, 56.0]",Yes,<0.001,No,1.00,0.0,0.0,-0.01,0.078
-364,Predictiverse,Predictiverse,Predictiverse Hybrid v5,55.4,985,"[54.3, 56.5]",Yes,<0.001,No,1.00,0.0,0.0,-0.029,0.033
-364,Predictiverse,Predictiverse,Predictiverse Typed Specialists v1,55.4,985,"[54.3, 56.5]",Yes,<0.001,No,1.00,0.0,0.0,-0.029,0.033
+364,Predictiverse,Predictiverse,Predictiverse Hybrid v5,55.4,985,"[54.3, 56.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.029,0.033
+364,Predictiverse,Predictiverse,Predictiverse Typed Specialists v1,55.4,985,"[54.3, 56.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.029,0.033
 366,ForecastBench,OpenAI,gpt-5.4-nano-2026-03-17,55.3,6676,"[54.9, 55.7]",Yes,<0.001,No,1.00,0.0,0.0,0.001,0.074
 366,ForecastBench,OpenAI,gpt-6-luna-non-reasoning-web-search,55.3,1418,"[54.4, 56.2]",Yes,<0.001,No,1.00,0.0,0.0,-0.033,0.022
 366,Predictiverse,Predictiverse,Predictiverse Hybrid v3,55.3,985,"[54.2, 56.5]",Yes,<0.001,No,1.00,0.0,0.0,-0.029,0.032
-,Anonymous 29,Anonymous 29,claude-sonnet-5,55.3,681,"[54.3, 56.2]",Yes,<0.001,No,1.00,0.0,0.0,-0.017,0.101
+,Anonymous 29,Anonymous 29,claude-sonnet-5,55.3,681,"[54.3, 56.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.017,0.101
 366,Kala,Kala,ensemble,55.3,487,"[54.3, 56.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.032,0.002
-,LightningRodLabs,LightningRodLabs,foresight-v5,55.2,495,"[54.0, 56.5]",Yes,<0.001,No,1.00,0.0,0.0,-0.027,0.02
+,LightningRodLabs,LightningRodLabs,foresight-v5,55.2,495,"[53.9, 56.5]",Yes,<0.001,No,1.00,0.0,0.0,-0.027,0.02
 370,ForecastBench,OpenAI,gpt-4o-2024-05-13,55.1,11382,"[54.7, 55.5]",Yes,<0.001,No,1.00,0.0,0.0,0.023,0.077
 370,ForecastBench,OpenAI,gpt-4-turbo-2024-04-09-scratchpad-with-news,55.1,1384,"[54.3, 56.0]",Yes,<0.001,No,1.00,0.0,0.0,0.028,0.085
 370,ForecastBench,OpenAI,gpt-4-turbo-2024-04-09-scratchpad-with-news-with-freeze-values,55.1,1384,"[54.3, 56.0]",Yes,<0.001,No,1.00,0.0,0.0,0.028,0.085
 373,ForecastBench,Meta,llama-3-70b-chat-hf,55.0,4200,"[54.4, 55.5]",Yes,<0.001,No,1.00,0.0,0.0,0.033,0.077
-373,ForecastBench,Anthropic,claude-3-opus-20240229-superforecaster-with-news-2,55.0,1384,"[54.2, 55.9]",Yes,<0.001,No,1.00,0.0,0.0,0.027,0.084
+373,ForecastBench,Anthropic,claude-3-opus-20240229-superforecaster-with-news-2,55.0,1384,"[54.2, 55.8]",Yes,<0.001,No,1.00,0.0,0.0,0.027,0.084
 373,ForecastBench,Qwen,qwen1.5-110b-chat,55.0,1384,"[54.2, 55.7]",Yes,<0.001,No,1.00,0.0,0.0,0.026,0.084
 376,ForecastBench,Google DeepMind,gemini-1.5-pro,54.9,1384,"[54.1, 55.7]",Yes,<0.001,No,1.00,0.0,0.0,0.026,0.083
-377,ForecastBench,OpenAI,gpt-4o-2024-05-13-scratchpad-with-freeze-values,54.8,11382,"[54.4, 55.1]",Yes,<0.001,No,1.00,0.0,0.0,0.02,0.074
-377,ForecastBench,Meta,llama-3.3-70b-instruct-turbo,54.8,10067,"[54.4, 55.2]",Yes,<0.001,No,1.00,0.0,0.0,0.016,0.072
-377,ForecastBench,Meta,llama-3-8b-chat-hf,54.8,2788,"[54.1, 55.5]",Yes,<0.001,No,1.00,0.0,0.0,0.031,0.075
-377,ForecastBench,Mistral AI,mixtral-8x22b-instruct-v0.1-scratchpad-with-freeze-values,54.8,1384,"[54.1, 55.5]",Yes,<0.001,No,1.00,0.0,0.0,0.025,0.082
+377,ForecastBench,OpenAI,gpt-4o-2024-05-13-scratchpad-with-freeze-values,54.8,11382,"[54.5, 55.1]",Yes,<0.001,No,1.00,0.0,0.0,0.02,0.074
+377,ForecastBench,Meta,llama-3.3-70b-instruct-turbo,54.8,10067,"[54.5, 55.1]",Yes,<0.001,No,1.00,0.0,0.0,0.016,0.072
+377,ForecastBench,Meta,llama-3-8b-chat-hf,54.8,2788,"[54.0, 55.5]",Yes,<0.001,No,1.00,0.0,0.0,0.031,0.075
+377,ForecastBench,Mistral AI,mixtral-8x22b-instruct-v0.1-scratchpad-with-freeze-values,54.8,1384,"[54.0, 55.5]",Yes,<0.001,No,1.00,0.0,0.0,0.025,0.082
 ,Vaticinus,Vaticinus,vati-2.0-opus,54.8,726,"[53.3, 56.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.013,0.063
 381,PolyLedger,PolyLedger,polyledger-quant,54.7,3618,"[54.2, 55.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.023,0.073
-381,ForecastBench,Google DeepMind,gemini-1.5-pro-superforecaster-with-news-3,54.7,1384,"[53.9, 55.6]",Yes,<0.001,No,1.00,0.0,0.0,0.024,0.081
-383,ForecastBench,Mistral AI,mistral-large-2407-scratchpad-with-freeze-values,54.6,5747,"[54.3, 55.0]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.071
-,Anonymous 38,Anonymous 38,desk-v2,54.5,490,"[53.3, 55.7]",Yes,<0.001,No,1.00,0.0,0.0,-0.04,0.036
-384,ForecastBench,Anthropic,claude-3-opus-20240229-scratchpad-with-news,54.3,1384,"[53.5, 55.2]",Yes,<0.001,No,1.00,0.0,0.0,0.02,0.078
-384,ForecastBench,Anthropic,claude-3-opus-20240229-scratchpad-with-news-with-freeze-values,54.3,1384,"[53.5, 55.2]",Yes,<0.001,No,1.00,0.0,0.0,0.02,0.078
+381,ForecastBench,Google DeepMind,gemini-1.5-pro-superforecaster-with-news-3,54.7,1384,"[53.8, 55.5]",Yes,<0.001,No,1.00,0.0,0.0,0.024,0.081
+383,ForecastBench,Mistral AI,mistral-large-2407-scratchpad-with-freeze-values,54.6,5747,"[54.2, 55.0]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.071
+,Anonymous 38,Anonymous 38,desk-v2,54.5,490,"[53.4, 55.8]",Yes,<0.001,No,1.00,0.0,0.0,-0.04,0.036
+384,ForecastBench,Anthropic,claude-3-opus-20240229-scratchpad-with-news,54.3,1384,"[53.4, 55.3]",Yes,<0.001,No,1.00,0.0,0.0,0.02,0.078
+384,ForecastBench,Anthropic,claude-3-opus-20240229-scratchpad-with-news-with-freeze-values,54.3,1384,"[53.4, 55.3]",Yes,<0.001,No,1.00,0.0,0.0,0.02,0.078
 384,ForecastBench,Qwen,qwen1.5-110b-chat-superforecaster-with-news-1,54.3,1384,"[53.4, 55.4]",Yes,<0.001,No,1.00,0.0,0.0,0.02,0.078
-387,ForecastBench,Mistral AI,mistral-large-latest,54.2,1384,"[53.3, 55.2]",Yes,<0.001,No,1.00,0.0,0.0,0.019,0.077
-,Anonymous 33,Anonymous 33,fvb,54.2,681,"[53.2, 55.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.026,0.092
-388,ForecastBench,OpenAI,gpt-5.6-luna-non-reasoning-web-search,54.1,1418,"[53.3, 54.9]",Yes,<0.001,No,1.00,0.0,0.0,-0.044,0.011
-388,ForecastBench,OpenAI,gpt-4-turbo-2024-04-09-superforecaster-with-news-1,54.1,1384,"[53.2, 55.1]",Yes,<0.001,No,1.00,0.0,0.0,0.018,0.076
-390,Outbound OS,Outbound OS,codex-no-llm-router-v1,54.0,2937,"[53.4, 54.7]",Yes,<0.001,No,1.00,0.0,0.0,-0.029,0.061
+,Anonymous 33,Anonymous 33,fvb,54.3,681,"[53.3, 55.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.026,0.092
+387,ForecastBench,Mistral AI,mistral-large-latest,54.2,1384,"[53.2, 55.1]",Yes,<0.001,No,1.00,0.0,0.0,0.019,0.077
+388,ForecastBench,OpenAI,gpt-5.6-luna-non-reasoning-web-search,54.1,1418,"[53.4, 54.9]",Yes,<0.001,No,1.00,0.0,0.0,-0.044,0.011
+388,ForecastBench,OpenAI,gpt-4-turbo-2024-04-09-superforecaster-with-news-1,54.1,1384,"[53.2, 55.0]",Yes,<0.001,No,1.00,0.0,0.0,0.018,0.076
+390,Outbound OS,Outbound OS,codex-no-llm-router-v1,54.0,2937,"[53.4, 54.8]",Yes,<0.001,No,1.00,0.0,0.0,-0.029,0.061
 390,ForecastBench,Anthropic,claude-3-5-sonnet-20240620-superforecaster-with-news-2,54.0,1384,"[53.0, 54.9]",Yes,<0.001,No,1.00,0.0,0.0,0.017,0.075
-392,ForecastBench,xAI,grok-4.20-beta-0309-non-reasoning,53.8,1907,"[53.4, 54.2]",Yes,<0.001,No,1.00,0.0,0.0,-0.007,0.069
+392,ForecastBench,xAI,grok-4.20-beta-0309-non-reasoning,53.8,1907,"[53.4, 54.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.007,0.069
 392,ForecastBench,Meta,llama-3-70b-chat-hf-scratchpad-with-freeze-values,53.8,1384,"[53.0, 54.5]",Yes,<0.001,No,1.00,0.0,0.0,0.015,0.073
-392,ForecastBench,Mistral AI,mixtral-8x22b-instruct-v0.1,53.8,1384,"[53.0, 54.7]",Yes,<0.001,No,1.00,0.0,0.0,0.015,0.073
-,Anonymous 35,Anonymous 35,Kalshifu transparent baseline v0.1,53.8,637,"[53.0, 54.7]",Yes,<0.001,No,1.00,0.0,0.0,-0.039,0.091
-395,ForecastBench,Mistral AI,mistral-large-latest-superforecaster-with-news-2,53.7,1384,"[52.8, 54.8]",Yes,<0.001,No,1.00,0.0,0.0,0.015,0.072
+392,ForecastBench,Mistral AI,mixtral-8x22b-instruct-v0.1,53.8,1384,"[53.0, 54.6]",Yes,<0.001,No,1.00,0.0,0.0,0.015,0.073
+,Anonymous 35,Anonymous 35,Kalshifu transparent baseline v0.1,53.8,637,"[52.9, 54.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.039,0.091
+395,ForecastBench,Mistral AI,mistral-large-latest-superforecaster-with-news-2,53.7,1384,"[52.8, 54.7]",Yes,<0.001,No,1.00,0.0,0.0,0.015,0.072
 395,ForecastBench,Mistral AI,mixtral-8x22b-instruct-v0.1-scratchpad-with-news,53.7,1384,"[52.8, 54.5]",Yes,<0.001,No,1.00,0.0,0.0,0.014,0.072
 395,ForecastBench,Mistral AI,mixtral-8x22b-instruct-v0.1-scratchpad-with-news-with-freeze-values,53.7,1384,"[52.8, 54.5]",Yes,<0.001,No,1.00,0.0,0.0,0.014,0.072
-,sirbayes,sirbayes,pro-high-brave-c1-t1,53.7,926,"[52.6, 54.9]",Yes,<0.001,No,1.00,0.0,0.0,-0.009,0.094
-398,ForecastBench,Mistral AI,mistral-large-latest-scratchpad-with-news,53.6,1384,"[52.8, 54.4]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.071
-398,ForecastBench,Mistral AI,mistral-large-latest-scratchpad-with-news-with-freeze-values,53.6,1384,"[52.8, 54.4]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.071
-398,ForecastBench,Mistral AI,mixtral-8x22b-instruct-v0.1-superforecaster-with-news-1,53.6,1384,"[52.8, 54.5]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.071
-401,ForecastBench,Google DeepMind,gemini-1.5-pro-superforecaster-with-news-1,53.5,1384,"[52.6, 54.5]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.07
+,sirbayes,sirbayes,pro-high-brave-c1-t1,53.7,926,"[52.5, 54.9]",Yes,<0.001,No,1.00,0.0,0.0,-0.009,0.094
+398,ForecastBench,Mistral AI,mistral-large-latest-scratchpad-with-news,53.6,1384,"[52.7, 54.4]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.071
+398,ForecastBench,Mistral AI,mistral-large-latest-scratchpad-with-news-with-freeze-values,53.6,1384,"[52.7, 54.4]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.071
+398,ForecastBench,Mistral AI,mixtral-8x22b-instruct-v0.1-superforecaster-with-news-1,53.6,1384,"[52.7, 54.5]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.071
+401,ForecastBench,Google DeepMind,gemini-1.5-pro-superforecaster-with-news-1,53.5,1384,"[52.5, 54.5]",Yes,<0.001,No,1.00,0.0,0.0,0.013,0.07
 402,ForecastBench,Google DeepMind,gemini-1.5-flash,53.4,1384,"[52.5, 54.4]",Yes,<0.001,No,1.00,0.0,0.0,0.012,0.07
 403,ForecastBench,Anthropic,claude-3-5-sonnet-20240620-scratchpad-with-second-news,53.3,1384,"[52.7, 54.0]",Yes,<0.001,No,1.00,0.0,0.0,0.011,0.069
-403,ForecastBench,OpenAI,gpt-4o-2024-05-13-superforecaster-with-news-1,53.3,1384,"[52.2, 54.2]",Yes,<0.001,No,1.00,0.0,0.0,0.011,0.068
-405,DL Solutions,DL Solutions,dl-superforecaster-v2,53.2,681,"[51.7, 54.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.036,0.082
+403,ForecastBench,OpenAI,gpt-4o-2024-05-13-superforecaster-with-news-1,53.3,1384,"[52.2, 54.3]",Yes,<0.001,No,1.00,0.0,0.0,0.011,0.068
+405,DL Solutions,DL Solutions,dl-superforecaster-v2,53.2,681,"[51.7, 54.7]",Yes,<0.001,No,1.00,0.0,0.0,-0.036,0.082
 406,ForecastBench,Meta,llama-4-scout-17b-16e-instruct-scratchpad-with-freeze-values,53.1,4299,"[52.7, 53.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.004,0.053
-,Anonymous 11,Anonymous 11,fs-panel,53.1,1475,"[52.5, 53.8]",Yes,<0.001,No,1.00,0.0,0.0,-0.032,0.06
+,Anonymous 11,Anonymous 11,fs-panel,53.1,1475,"[52.4, 53.8]",Yes,<0.001,No,1.00,0.0,0.0,-0.032,0.06
 406,ForecastBench,Google DeepMind,gemini-1.5-flash-scratchpad-with-freeze-values,53.1,1384,"[52.1, 54.2]",Yes,<0.001,No,1.00,0.0,0.0,0.009,0.067
 406,ForecastBench,Mistral AI,mixtral-8x7b-instruct-v0.1,53.1,1384,"[51.9, 54.4]",Yes,<0.001,No,1.00,0.0,0.0,0.009,0.066
 409,ForecastBench,Meta,llama-4-scout-17b-16e-instruct,53.0,7149,"[52.6, 53.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.0,0.053
-409,ForecastBench,Mistral AI,mistral-large-latest-superforecaster-with-news-1,53.0,1384,"[52.1, 53.9]",Yes,<0.001,No,1.00,0.0,0.0,0.008,0.066
-411,mohamedlotfy50,mohamedlotfy50,Sifr 0.8B v3.3 + market anchor,52.6,495,"[50.7, 54.5]",Yes,<0.001,No,1.00,0.0,0.0,-0.051,-0.004
-412,ForecastBench,Anthropic,claude-2.1,52.5,1384,"[51.8, 53.2]",Yes,<0.001,No,1.00,0.0,0.0,0.003,0.061
-413,ForecastBench,Google DeepMind,gemini-2.0-flash-lite-001,52.3,2885,"[51.6, 53.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.005,0.051
-414,ForecastBench,Google DeepMind,gemini-1.5-pro-superforecaster-with-news-2,52.2,1384,"[51.1, 53.3]",Yes,<0.001,No,1.00,0.0,0.0,0.0,0.058
-,GS-AI-superforecaster,GS-AI-superforecaster,ensemble,51.9,951,"[50.8, 53.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.023,0.055
-415,ForecastBench,OpenAI,gpt-4-turbo-2024-04-09-superforecaster-with-news-2,51.7,1384,"[50.8, 52.8]",Yes,<0.001,No,1.00,0.0,0.0,-0.004,0.054
+409,ForecastBench,Mistral AI,mistral-large-latest-superforecaster-with-news-1,53.0,1384,"[52.1, 54.0]",Yes,<0.001,No,1.00,0.0,0.0,0.008,0.066
+411,mohamedlotfy50,mohamedlotfy50,Sifr 0.8B v3.3 + market anchor,52.6,495,"[50.6, 54.7]",Yes,<0.001,No,1.00,0.0,0.0,-0.051,-0.004
+412,ForecastBench,Anthropic,claude-2.1,52.5,1384,"[51.8, 53.1]",Yes,<0.001,No,1.00,0.0,0.0,0.003,0.061
+413,ForecastBench,Google DeepMind,gemini-2.0-flash-lite-001,52.3,2885,"[51.6, 53.0]",Yes,<0.001,No,1.00,0.0,0.0,-0.005,0.051
+414,ForecastBench,Google DeepMind,gemini-1.5-pro-superforecaster-with-news-2,52.2,1384,"[51.0, 53.3]",Yes,<0.001,No,1.00,0.0,0.0,0.0,0.058
+,GS-AI-superforecaster,GS-AI-superforecaster,ensemble,51.9,951,"[50.8, 53.0]",Yes,<0.001,No,1.00,0.0,0.0,-0.023,0.055
+415,ForecastBench,OpenAI,gpt-4-turbo-2024-04-09-superforecaster-with-news-2,51.7,1384,"[50.7, 52.8]",Yes,<0.001,No,1.00,0.0,0.0,-0.004,0.054
 416,ForecastBench,Google DeepMind,gemini-1.5-flash-scratchpad-with-news,51.6,1384,"[50.6, 52.7]",Yes,<0.001,No,1.00,0.0,0.0,-0.005,0.053
 416,ForecastBench,Google DeepMind,gemini-1.5-flash-scratchpad-with-news-with-freeze-values,51.6,1384,"[50.6, 52.7]",Yes,<0.001,No,1.00,0.0,0.0,-0.005,0.053
 418,ForecastBench,Mistral AI,mixtral-8x22b-instruct-v0.1-superforecaster-with-news-2,51.4,1384,"[50.5, 52.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.007,0.051
-419,ForecastBench,Anthropic,claude-3-haiku-20240307,50.8,7030,"[50.3, 51.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.014,0.039
+419,ForecastBench,Anthropic,claude-3-haiku-20240307,50.8,7030,"[50.3, 51.2]",Yes,<0.001,No,1.00,0.0,0.0,-0.014,0.039
 ,Anonymous 19,Anonymous 19,ASA ForecastBench Shadow (routed_market_dataset_hybrid),50.6,2882,"[50.2, 51.0]",Yes,<0.001,No,1.00,0.0,0.0,-0.064,0.031
-420,ForecastBench,Meta,llama-3-8b-chat-hf-scratchpad-with-freeze-values,50.6,1384,"[49.9, 51.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.015,0.042
+420,ForecastBench,Meta,llama-3-8b-chat-hf-scratchpad-with-freeze-values,50.6,1384,"[49.8, 51.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.015,0.042
 421,ForecastBench,ForecastBench,"LLM Crowd (gpt-4o, claude-3.5-sonnet, gemini-1.5-pro) geometric mean with news",50.5,1384,"[49.8, 51.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.016,0.041
 421,ForecastBench,ForecastBench,"LLM Crowd (gpt-4o, claude-3.5-sonnet, gemini-1.5-pro) median with news",50.5,1384,"[49.8, 51.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.017,0.041
-,Mantic,Mantic,mantic-light-2025-10-testing,50.4,5682,"[49.7, 51.0]",Yes,<0.001,No,1.00,0.0,0.0,-0.039,0.02
-423,ForecastBench,ForecastBench,"LLM Crowd (gpt-4o, claude-3.5-sonnet, gemini-1.5-pro) geometric mean log odds with news",50.4,1384,"[49.8, 51.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.017,0.041
-424,ForecastBench,OpenAI,gpt-4o-2024-05-13-superforecaster-with-news-2,50.1,1384,"[49.0, 51.2]",Yes,<0.001,No,1.00,0.0,0.0,-0.021,0.037
-424,Kala,Kala,ensemble (Kala + market price),50.1,490,"[47.5, 52.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.082,-0.006
-,Kala,Kala,ensemble (Kala),50.1,490,"[47.5, 52.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.082,-0.006
+,Mantic,Mantic,mantic-light-2025-10-testing,50.4,5682,"[49.6, 51.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.039,0.02
+423,ForecastBench,ForecastBench,"LLM Crowd (gpt-4o, claude-3.5-sonnet, gemini-1.5-pro) geometric mean log odds with news",50.4,1384,"[49.7, 51.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.017,0.041
+424,ForecastBench,OpenAI,gpt-4o-2024-05-13-superforecaster-with-news-2,50.1,1384,"[48.9, 51.2]",Yes,<0.001,No,1.00,0.0,0.0,-0.021,0.037
+424,Kala,Kala,ensemble (Kala + market price),50.1,490,"[47.6, 52.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.082,-0.006
+,Kala,Kala,ensemble (Kala),50.1,490,"[47.6, 52.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.082,-0.006
 426,ForecastBench,ForecastBench,Always 0.5,50.0,43751,"[50.0, 50.0]",Yes,<0.001,No,1.00,0.0,0.0,-0.039,0.021
 426,ForecastBench,ForecastBench,Imputed Forecaster,50.0,43751,"[50.0, 50.0]",Yes,<0.001,No,1.00,0.0,0.0,-0.039,0.021
-426,ForecastBench,Anthropic,claude-3-haiku-20240307-scratchpad-with-freeze-values,50.0,1384,"[49.2, 50.9]",Yes,<0.001,No,1.00,0.0,0.0,-0.021,0.037
+426,ForecastBench,Anthropic,claude-3-haiku-20240307-scratchpad-with-freeze-values,50.0,1384,"[49.2, 50.8]",Yes,<0.001,No,1.00,0.0,0.0,-0.021,0.037
 426,ForecastBench,Anthropic,claude-3-haiku-20240307-superforecaster-with-news-2,50.0,1384,"[49.1, 50.9]",Yes,<0.001,No,1.00,0.0,0.0,-0.021,0.036
 430,ForecastBench,Google DeepMind,gemini-1.5-flash-superforecaster-with-news-1,49.9,1384,"[48.8, 50.9]",Yes,<0.001,No,1.00,0.0,0.0,-0.023,0.035
 431,ForecastBench,Meta,llama-2-70b-chat-hf-scratchpad-with-freeze-values,49.8,1384,"[49.1, 50.5]",Yes,<0.001,No,1.00,0.0,0.0,-0.023,0.035
-432,ForecastBench,Google DeepMind,gemini-1.5-flash-superforecaster-with-news-2,49.7,1384,"[48.6, 50.8]",Yes,<0.001,No,1.00,0.0,0.0,-0.024,0.033
-433,ForecastBench,Meta,llama-2-70b-chat-hf,49.3,1384,"[48.3, 50.2]",Yes,<0.001,No,1.00,0.0,0.0,-0.028,0.029
-,ARC,ARC,PAUL,49.3,968,"[48.1, 50.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.053,0.008
-434,ForecastBench,OpenAI,gpt-3.5-turbo-0125-scratchpad-with-freeze-values,48.2,1384,"[47.5, 49.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.039,0.018
+432,ForecastBench,Google DeepMind,gemini-1.5-flash-superforecaster-with-news-2,49.7,1384,"[48.6, 50.9]",Yes,<0.001,No,1.00,0.0,0.0,-0.024,0.033
+433,ForecastBench,Meta,llama-2-70b-chat-hf,49.3,1384,"[48.3, 50.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.028,0.029
+,ARC,ARC,PAUL,49.3,968,"[48.0, 50.6]",Yes,<0.001,No,1.00,0.0,0.0,-0.053,0.008
+434,ForecastBench,OpenAI,gpt-3.5-turbo-0125-scratchpad-with-freeze-values,48.2,1384,"[47.4, 49.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.039,0.018
 435,ForecastBench,ForecastBench,Naive Forecaster,47.9,43751,"[47.7, 48.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.061,0.0
-436,ForecastBench,Anthropic,claude-3-haiku-20240307-scratchpad-with-news,46.5,1384,"[45.6, 47.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.058,-0.0
-436,ForecastBench,Anthropic,claude-3-haiku-20240307-scratchpad-with-news-with-freeze-values,46.5,1384,"[45.6, 47.3]",Yes,<0.001,No,1.00,0.0,0.0,-0.058,-0.0
-438,ForecastBench,Anthropic,claude-3-haiku-20240307-superforecaster-with-news-1,44.5,1384,"[43.5, 45.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.08,-0.022
+436,ForecastBench,Anthropic,claude-3-haiku-20240307-scratchpad-with-news,46.5,1384,"[45.6, 47.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.058,-0.0
+436,ForecastBench,Anthropic,claude-3-haiku-20240307-scratchpad-with-news-with-freeze-values,46.5,1384,"[45.6, 47.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.058,-0.0
+438,ForecastBench,Anthropic,claude-3-haiku-20240307-superforecaster-with-news-1,44.5,1384,"[43.5, 45.5]",Yes,<0.001,No,1.00,0.0,0.0,-0.08,-0.022
 439,ForecastBench,ForecastBench,Random Uniform,42.1,43751,"[41.9, 42.4]",Yes,<0.001,No,1.00,0.0,0.0,-0.124,-0.064
 440,ForecastBench,ForecastBench,Always 0,37.8,43751,"[37.5, 38.1]",Yes,<0.001,No,1.00,0.0,0.0,-0.176,-0.116
-441,ForecastBench,OpenAI,gpt-3.5-turbo-0125,34.9,1384,"[33.9, 35.8]",Yes,<0.001,No,1.00,0.0,0.0,-0.195,-0.138
+441,ForecastBench,OpenAI,gpt-3.5-turbo-0125,34.9,1384,"[33.9, 35.9]",Yes,<0.001,No,1.00,0.0,0.0,-0.195,-0.138
 442,ForecastBench,ForecastBench,Always 1,21.7,43751,"[21.4, 22.0]",Yes,<0.001,No,1.00,0.0,0.0,-0.402,-0.342
